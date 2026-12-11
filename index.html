@@ -3,62 +3,62 @@
 <head>
   <meta charset="UTF-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Djaka Sako — Portfolio</title>
+  <title>Djaka Sako — Portfolio BTS SIO SLAM</title>
+  <meta name="description" content="Portfolio de Djaka Philomène Sako, étudiante en 2e année de BTS SIO option SLAM à MyDigitalSchool Paris, à la recherche d’une alternance en développement."/>
+  <meta name="author" content="Djaka Philomène Sako"/>
+  <meta property="og:title" content="Djaka Sako — Portfolio BTS SIO SLAM"/>
+  <meta property="og:description" content="Portfolio de Djaka Philomène Sako, étudiante en 2e année de BTS SIO option SLAM à MyDigitalSchool Paris, à la recherche d’une alternance en développement."/>
+  <link rel="alternate" type="application/rss+xml" title="Veille technologique de Djaka Sako" href="rss.xml"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700;1,900&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&family=Cormorant+Garamond:ital,wght@0,300;0,600;1,300;1,600&display=swap" rel="stylesheet"/>
-    <link rel="stylesheet" href="styles.css"/>
+  <link rel="stylesheet" href="assets/css/styles.css"/>
 </head>
 <body>
+<a class="skip-link" href="#contenu">Aller au contenu</a>
 
-<!-- NAV -->
 <nav id="navbar">
-  <a href="#" class="nav-logo">Djaka Sako</a>
-  <ul>
-    <li><a href="#about">À propos</a></li>
-    <li><a href="#parcours">Parcours</a></li>
-    <li><a href="#projects">Projets</a></li>
-    <li><a href="#contact" class="nav-cta">Me contacter</a></li>
+  <a href="index.html" class="nav-logo">Djaka Sako</a>
+  <button class="nav-toggle" aria-expanded="false" aria-controls="menu">Menu</button>
+  <ul id="menu">
+    <li><a href="index.html" class="active" aria-current="page">Accueil</a></li>
+    <li><a href="bts-sio.html">BTS SIO</a></li>
+    <li><a href="projets.html">Projets</a></li>
+    <li><a href="veille.html">Veille</a></li>
+    <li><a href="tableau-synthese.html">Compétences</a></li>
+    <li><a href="index.html#contact" class="nav-cta">Me contacter</a></li>
   </ul>
 </nav>
 
+<main id="contenu">
 <!-- ═══ HERO ═══ -->
 <section id="hero">
   <div class="hero-left">
-    <div class="hero-tag">Portfolio · 2025</div>
-    <div class="hero-name">
-      Djaka<br>
-      <em>Sako.</em>
-    </div>
+    <div class="hero-tag">Portfolio · BTS SIO · Session 2027</div>
+    <h1 class="hero-name">Djaka<br><em>Sako.</em></h1>
     <div class="hero-left-bottom">
       <div>
-        <p>Étudiante en développement web — 1ère année.</p>
+        <p>Étudiante en BTS SIO, option SLAM (développement d’applications).</p>
         <div class="typing-wrap">
           <span class="typing-text" id="typing"></span>
           <span class="cursor"></span>
         </div>
       </div>
-      <div class="scroll-indicator">scroll</div>
     </div>
   </div>
 
   <div class="hero-right">
-    <p class="intro-label">Qui suis-je ?</p>
-    <h2 class="intro-big">
-      Je code des<br>
-      <span>expériences</span><br>
-      qui comptent.
-    </h2>
-    <p class="intro-text">
-      Passionnée par le design et le développement, je transforme des idées en interfaces élégantes. En première année de formation web, je construis mes premiers projets avec curiosité et détermination.
-    </p>
-    <div class="hero-chips">
-      <span class="chip">HTML & CSS</span>
-      <span class="chip">JavaScript</span>
-      <span class="chip">Python</span>
-      <span class="chip">UI Design</span>
-      <span class="chip">Cybersécurité</span>
-    </div>
+    <span class="search-badge">Je cherche une alternance en développement</span>
+    <h2 class="intro-big">Je code des<br><span>applications</span><br>qui servent.</h2>
+    <dl class="id-card">
+      <div><dt>Nom</dt><dd>SAKO</dd></div>
+      <div><dt>Prénom</dt><dd>Djaka Philomène</dd></div>
+      <div><dt>Diplôme préparé</dt><dd>BTS SIO, option SLAM</dd></div>
+      <div><dt>Établissement</dt><dd>MyDigitalSchool Paris</dd></div>
+      <div><dt>Session d’examen</dt><dd>2027</dd></div>
+      <div><dt>Contact</dt><dd><a href="#contact" style="color:var(--burgundy)">Me contacter ↓</a></dd></div>
+    </dl>
     <div class="hero-right-bottom">
-      <a href="#projects" class="btn-bourg">Voir mes projets</a>
+      <a href="projets.html" class="btn-bourg">Voir mes projets</a>
       <a href="#contact" class="btn-outline">Me contacter</a>
     </div>
   </div>
@@ -66,82 +66,31 @@
 
 <div class="stripe"></div>
 
-<!-- ═══ ABOUT ═══ -->
+<!-- ═══ À PROPOS ═══ -->
 <section id="about">
   <div class="section-wrap">
     <div class="section-header reveal">
       <span class="section-num">01</span>
       <h2 class="section-title">À propos <em>de moi.</em></h2>
     </div>
-
     <div class="about-grid">
       <div class="about-photo-block reveal-left">
         <div class="photo-placeholder">
-          <div class="photo-placeholder-text">
-            <span class="icon">🖼</span>
-        <img src="IMG_3470.JPG" style="width:100%;height:100%;object-fit:cover;"> 
-            <p>Ta photo ici</p>
-          </div>
+          <img src="assets/img/photo-djaka.jpg" alt="Portrait de Djaka Sako"/>
         </div>
         <div class="photo-badge">
-          <span class="badge-num">1A</span>
-          <span class="badge-txt">Dev<br>Web</span>
+          <span class="badge-num">2A</span>
+          <span class="badge-txt">BTS<br>SIO</span>
         </div>
       </div>
-
       <div class="about-content reveal">
-        <p>
-          Je m'appelle <strong>Djaka Sako</strong>, étudiante en première année de développement web. Je suis attirée à la fois par la <strong>logique du code</strong> et l'aspect visuel et créatif du design.
-        </p>
-        <p>
-          Mon objectif : créer des interfaces qui allient <strong>fonctionnalité et esthétique</strong> — des produits que les gens aiment utiliser. Chaque projet est pour moi une occasion d'apprendre et de progresser.
-        </p>
-
-      // FUN FACTS
-
+        <p>Je m’appelle <strong>Djaka Philomène Sako</strong>. Je suis en deuxième année de <strong>BTS Services informatiques aux organisations</strong>, option <strong>SLAM</strong> (solutions logicielles et applications métiers), à MyDigitalSchool Paris.</p>
+        <p>J’aime à la fois la <strong>logique du code</strong> et le <strong>soin du design</strong>. Je conçois des applications web complètes : l’interface, l’API, la base de données et la mise en ligne. Mon objectif : des outils <strong>utiles, fiables et agréables</strong> à utiliser.</p>
         <div class="fun-facts">
-          <div class="fact-item">
-            <span class="fact-emoji">🎨</span>
-            <div class="fact-text">
-              <strong>Design & Code</strong>
-              J'aime quand les deux se rejoignent dans un même projet.
-            </div>
-          </div>
-          <div class="fact-item">
-            <span class="fact-emoji">📍</span>
-            <div class="fact-text">
-              <strong>Basée en France</strong>
-              Île-de-France, France.
-            </div>
-          </div>
-          <div class="fact-item">
-            <span class="fact-emoji">🔒</span>
-            <div class="fact-text">
-              <strong>Cybersécurité</strong>
-              Passionnée par la Blue Team & la sécurité réseau.
-            </div>
-          </div>
-          <div class="fact-item">
-            <span class="fact-emoji">🚀</span>
-            <div class="fact-text">
-              <strong>En progression</strong>
-              Chaque jour une nouvelle compétence.
-            </div>
-          </div>
-        </div>
-
-        <div class="about-skills">
-          <p class="skills-label">Compétences en cours</p>
-          <div class="skills-list">
-            <span class="skill-pill">HTML / CSS</span>
-            <span class="skill-pill">JavaScript</span>
-            <span class="skill-pill">Python</span>
-            <span class="skill-pill">Algèbre de Boole</span>
-            <span class="skill-pill">Cybersécurité</span>
-            <span class="skill-pill">Responsive Design</span>
-            <span class="skill-pill">Git & GitHub</span>
-            <span class="skill-pill">Figma</span>
-          </div>
+          <div class="fact-item"><span class="fact-emoji">💻</span><div class="fact-text"><strong>Développement</strong>Du front (React, Next.js) au back (Node.js, PostgreSQL).</div></div>
+          <div class="fact-item"><span class="fact-emoji">📍</span><div class="fact-text"><strong>Basée en Île-de-France</strong>Disponible pour une alternance.</div></div>
+          <div class="fact-item"><span class="fact-emoji">🔒</span><div class="fact-text"><strong>Cybersécurité</strong>Sécurité des applications web, OWASP, RGPD.</div></div>
+          <div class="fact-item"><span class="fact-emoji">🎨</span><div class="fact-text"><strong>Design & code</strong>J’aime quand les deux se rejoignent.</div></div>
         </div>
       </div>
     </div>
@@ -150,188 +99,180 @@
 
 <div class="stripe"></div>
 
-<!-- ═══ PARCOURS ═══ -->
-<section id="parcours">
+<!-- ═══ COMPÉTENCES ═══ -->
+<section id="competences" style="background:var(--warm-white)">
   <div class="section-wrap">
     <div class="section-header reveal">
       <span class="section-num">02</span>
-      <h2 class="section-title">Mon <em>parcours.</em></h2>
+      <h2 class="section-title">Mes <em>compétences.</em></h2>
     </div>
+    <div class="cards reveal">
+      <div class="card"><h3>Front-end</h3><p>Interfaces responsives et accessibles.</p><div class="pills"><span class="pill">HTML5</span><span class="pill">CSS3</span><span class="pill">JavaScript</span><span class="pill">React</span><span class="pill">Next.js</span><span class="pill">Tailwind CSS</span></div></div>
+      <div class="card"><h3>Back-end & données</h3><p>API REST, bases de données, comptes utilisateurs.</p><div class="pills"><span class="pill">Node.js</span><span class="pill">Express</span><span class="pill">API REST</span><span class="pill">Prisma</span><span class="pill">PostgreSQL</span><span class="pill">SQL</span></div></div>
+      <div class="card"><h3>Outils & méthodes</h3><p>Versionner, tester, déployer, travailler en mode projet.</p><div class="pills"><span class="pill">Git & GitHub</span><span class="pill">VS Code</span><span class="pill">Vercel</span><span class="pill">Tests unitaires</span><span class="pill">ESLint</span><span class="pill">Figma</span></div></div>
+      <div class="card"><h3>Cybersécurité</h3><p>Sécuriser une application et ses données.</p><div class="pills"><span class="pill">Hachage Argon2</span><span class="pill">OWASP Top 10</span><span class="pill">RGPD</span><span class="pill">Contrôle des entrées</span></div></div>
+      <div class="card"><h3>Bases théoriques</h3><p>Ce qui est derrière le code.</p><div class="pills"><span class="pill">Algorithmique (Python)</span><span class="pill">Algèbre de Boole</span><span class="pill">Réseaux</span></div></div>
+    </div>
+    <p class="reveal" style="margin-top:1.5rem;font-size:.95rem">Le lien entre mes réalisations et les compétences officielles du BTS est détaillé dans le <a href="tableau-synthese.html" style="color:var(--burgundy)">tableau des compétences</a>.</p>
+  </div>
+</section>
 
+<div class="stripe"></div>
+
+<!-- ═══ EXPÉRIENCE ═══ -->
+<section id="parcours">
+  <div class="section-wrap">
+    <div class="section-header reveal">
+      <span class="section-num">03</span>
+      <h2 class="section-title">Mon <em>expérience.</em></h2>
+    </div>
     <div class="timeline">
-
-<div class="timeline-item reveal">
-        <div class="tl-date">2025 — Maintenant</div>
-        <div class="tl-title">Formation Développement Web ( BTS SIO Option SLAM)</div>
-        <div class="tl-place">1ère année · My digital school </div>
-        <div class="tl-desc">
-          Apprentissage du développement front-end (HTML, CSS, JavaScript), de la cybersécurité (Blue Team, Red Team, triade CIA), de l'algorithmique (Python) et des mathématiques appliquées à l'informatique (Algèbre de Boole, Arithmétique).
-        </div>
-      </div>
-
-
-      <div class="timeline-item reveal">
-        <div class="tl-date">2024 — 2025</div>
-        <div class="tl-title">Formation Informatique et Réseaux (Licence ITER)</div>
-        <div class="tl-place">1ère année · IUA Abidjan </div>
-        <div class="tl-desc">
-         Apprentissage des bases de l'informatique et des réseaux, développement de compétences en programmation, cybersécurité et mathématiques appliquées.
-        </div>
-      </div>
-
-      <div class="timeline-item reveal">
-        <div class="tl-date">2023-2024</div>
-        <div class="tl-title">Baccalauréat</div>
-        <div class="tl-place">Lycée MAMIE FAITAI · Bingerville</div>
-        <div class="tl-desc">
-          Obtention du bac scientifique , premier contact avec l'informatique et le monde du numérique.
-        </div>
-      </div>
-
       <div class="timeline-item current reveal">
-        <div class="tl-date">En cours ✦</div>
-        <div class="tl-title">Portfolio & premiers projets</div>
-        <div class="tl-place">Apprentissage autonome · Projets personnels</div>
-        <div class="tl-desc">
-          Construction de ce portfolio, développement de projets web, exploration du design UI et de la cybersécurité.
-        </div>
+        <div class="tl-date">À partir de 2027 ✦</div>
+        <div class="tl-title">Recherche d’une alternance en développement</div>
+        <div class="tl-place">Développement web et applications métiers</div>
+        <div class="tl-desc">Je recherche une entreprise pour mettre en pratique mes compétences en développement d’applications.</div>
       </div>
-
+      <div class="timeline-item reveal">
+        <div class="tl-date">01/06/2026 — 01/08/2026</div>
+        <div class="tl-title">Stage : assistance au développement et support informatique</div>
+        <div class="tl-place">Stage de fin de 1re année · <span class="todo">nom de l’entreprise à compléter</span></div>
+        <div class="tl-desc">Participation aux tâches informatiques de l’entreprise : assistance au développement, support aux utilisateurs.</div>
+      </div>
+      <div class="timeline-item reveal">
+        <div class="tl-date">2025 — 2026</div>
+        <div class="tl-title">Projets en formation</div>
+        <div class="tl-place">MyDigitalSchool Paris · projets personnels</div>
+        <div class="tl-desc">Application d’avis (API + front + base de données), carte des prix des carburants en temps réel, quiz interactif, gestionnaire de tâches. <a href="projets.html" style="color:var(--burgundy)">Voir les projets →</a></div>
+      </div>
     </div>
   </div>
 </section>
 
 <div class="stripe"></div>
 
-<!-- ═══ PROJECTS ═══ -->
-<section id="projects">
+<!-- ═══ DIPLÔMES ═══ -->
+<section id="diplomes" style="background:var(--warm-white)">
   <div class="section-wrap">
     <div class="section-header reveal">
-      <span class="section-num">03</span>
-      <h2 class="section-title">Mes <em>projets.</em></h2>
+      <span class="section-num">04</span>
+      <h2 class="section-title">Diplômes <em>et formation.</em></h2>
     </div>
-
-    <div class="projects-editorial">
-
-      <!-- PROJET FEATURED -->
-      <div class="proj-card featured reveal">
-        <div class="proj-visual v1">
-          <div class="proj-visual-label">KC</div>
-          <span class="coming-soon-badge">En ligne </span>
-        </div>
-        <div class="proj-info">
-          <div class="proj-num">Projet 01</div>
-          <h3 class="proj-title">KnowCheck<br>Entreprises/Ecoles</h3>
-          <p class="proj-desc">
-             Une plateforme pour aider les entreprises et les ecoles à évaluer les compétences des candidats. Tests techniques, quiz interactifs et suivi des progrès.
-          </p>
-          <div class="proj-tags">
-            <span class="proj-tag">HTML</span>
-            <span class="proj-tag">CSS</span>
-            <span class="proj-tag">JavaScript</span>
-            <span class="proj-tag">ux design</span>
-          </div>
-          <span class="proj-link"> https://sakodjakaphilomene-lgtm.github.io/knowcheck/</span>
-        </div>
+    <div class="timeline">
+      <div class="timeline-item current reveal">
+        <div class="tl-date">2025 — 2027 (en cours)</div>
+        <div class="tl-title">BTS SIO, option SLAM</div>
+        <div class="tl-place">MyDigitalSchool Paris · 2e année</div>
+        <div class="tl-desc">Développement d’applications (front, back, bases de données), support et services informatiques, cybersécurité, mathématiques pour l’informatique. <a href="bts-sio.html" style="color:var(--burgundy)">En savoir plus sur le BTS SIO →</a></div>
       </div>
-
-      <!-- PROJET 2 -->
-      <div class="proj-card reveal">
-        <div class="proj-visual v2">
-          <div class="proj-visual-label">GT</div>
-          <span class="coming-soon-badge">En ligne</span>
-        </div>
-        <div class="proj-info">
-          <div class="proj-num">Projet 02</div>
-          <h3 class="proj-title">Gestionnaire de tâches</h3>
-          <p class="proj-desc">
-            Un gestionnaire de tâches simple et efficace pour organiser ta journée. Ajoute, modifie, supprime des tâches et visualise tes progrès avec des graphiques.
-          </p>
-          <div class="proj-tags">
-            <span class="proj-tag">JavaScript</span>
-            <span class="proj-tag">LocalStorage</span>
-            <span class="proj-tag">HTML</span>
-          </div>
-          <span class="proj-link"> https://sakodjakaphilomene-lgtm.github.io/task-manager/</span>
-        </div>
+      <div class="timeline-item reveal">
+        <div class="tl-date">2024 — 2025</div>
+        <div class="tl-title">Licence Informatique et Réseaux (ITER), 1re année</div>
+        <div class="tl-place">IUA · Abidjan</div>
+        <div class="tl-desc">Bases de l’informatique et des réseaux, programmation, cybersécurité et mathématiques appliquées.</div>
       </div>
-
-      <!-- PROJET 3 — ce portfolio ! -->
-      <div class="proj-card reveal">
-        <div class="proj-visual v3">
-          <div class="proj-visual-label">PF</div>
-        </div>
-        <div class="proj-info">
-          <div class="proj-num">Projet 03</div>
-          <h3 class="proj-title">Ce Portfolio</h3>
-          <p class="proj-desc">
-            Design et développement de mon portfolio personnel. Un exercice complet de HTML, CSS et JavaScript — animations, layout split-screen, responsive design.
-          </p>
-          <div class="proj-tags">
-            <span class="proj-tag">HTML</span>
-            <span class="proj-tag">CSS</span>
-            <span class="proj-tag">JavaScript</span>
-            <span class="proj-tag">Design</span>
-          </div>
-          <span class="proj-link">Tu le regardes ! →</span>
-        </div>
+      <div class="timeline-item reveal">
+        <div class="tl-date">2023 — 2024</div>
+        <div class="tl-title">Baccalauréat scientifique</div>
+        <div class="tl-place">Lycée Mamie Faitai · Bingerville</div>
+        <div class="tl-desc">Premier contact avec l’informatique et le monde du numérique.</div>
       </div>
-
     </div>
   </div>
 </section>
 
-<!-- ═══ CONTACT --->
+<div class="stripe"></div>
+
+<!-- ═══ PROJETS PHARES ═══ -->
+<section id="projects">
+  <div class="section-wrap">
+    <div class="section-header reveal">
+      <span class="section-num">05</span>
+      <h2 class="section-title">Projets <em>phares.</em></h2>
+    </div>
+    <div class="projects-editorial">
+      <div class="proj-card featured reveal">
+        <div class="proj-visual v1"><img src="assets/img/projets/carte-essence.jpg" alt="Capture du projet Carte Essence" style="width:100%;height:100%;object-fit:cover;object-position:top;position:absolute;inset:0"/></div>
+        <div class="proj-info">
+          <div class="proj-num">Projet de cours (v1), puis projet personnel (v2)</div>
+          <h3 class="proj-title">Carte Essence</h3>
+          <p class="proj-desc">Une carte interactive qui affiche les stations-service autour de soi avec les prix officiels, mis à jour toutes les 10 minutes.</p>
+          <div class="proj-tags"><span class="proj-tag">Next.js 16</span><span class="proj-tag">React 19</span><span class="proj-tag">Leaflet</span><span class="proj-tag">Tailwind CSS</span></div>
+          <a class="proj-link" href="projets/carte-essence.html">Voir la fiche du projet →</a>
+        </div>
+      </div>
+      <div class="proj-card reveal">
+        <div class="proj-visual v2"><div class="proj-visual-label">Avis</div></div>
+        <div class="proj-info">
+          <div class="proj-num">Projet de cours, MyDigitalSchool</div>
+          <h3 class="proj-title">Avis MyDigitalSchool</h3>
+          <p class="proj-desc">Les étudiants créent un compte, déposent un avis sur l’école, et chaque avis est validé avant d’être publié.</p>
+          <div class="proj-tags"><span class="proj-tag">Node.js</span><span class="proj-tag">Express 5</span><span class="proj-tag">Prisma</span><span class="proj-tag">PostgreSQL</span></div>
+          <a class="proj-link" href="projets/avis-mydigitalschool.html">Voir la fiche du projet →</a>
+        </div>
+      </div>
+      <div class="proj-card reveal">
+        <div class="proj-visual v2"><img src="assets/img/projets/knowcheck.jpg" alt="Capture du projet KnowCheck" style="width:100%;height:100%;object-fit:cover;object-position:top;position:absolute;inset:0"/></div>
+        <div class="proj-info">
+          <div class="proj-num">Projet de cours, 1re année</div>
+          <h3 class="proj-title">KnowCheck</h3>
+          <p class="proj-desc">21 questions sur le numérique, l’IA et le climat, avec la correction tout de suite et un score final.</p>
+          <div class="proj-tags"><span class="proj-tag">HTML5</span><span class="proj-tag">CSS3</span><span class="proj-tag">JavaScript</span></div>
+          <a class="proj-link" href="projets/knowcheck.html">Voir la fiche du projet →</a>
+        </div>
+      </div>
+    </div>
+    <p class="reveal" style="margin-top:2rem"><a href="projets.html" class="btn-bourg">Tous mes projets →</a></p>
+  </div>
+</section>
+
+<!-- ═══ CONTACT ═══ -->
 <section id="contact">
   <div class="contact-inner">
     <div class="contact-left reveal-left">
       <div class="section-header" style="margin-bottom:0;">
-        <span class="section-num">04</span>
+        <span class="section-num">06</span>
         <h2 class="section-title">Travaillons <em>ensemble.</em></h2>
       </div>
-      <p>
-        Vous etes intéressé par mon profil ou vous avez un projet en tête ? N'hésitez pas à me contacter ! Je suis toujours ouverte à de nouvelles opportunités, collaborations ou simplement à échanger sur le développement web et le design.
-      </p>
+      <p>Vous cherchez une alternante en développement, ou mon profil vous intéresse ? Écrivez-moi : je réponds rapidement.</p>
       <div class="contact-socials">
-        
-        <a href="https://github.com/sakodjakaphilomene-lgtm" class="social-link" target="_blank">GitHub</a>
-        <a href="https://www.linkedin.com/in/djaka-philomene-sako-3b908239b" class="social-link" target="_blank">LinkedIn</a>
-        <a href="mailto:Sakodjakaphilomene@gmail.com" class="social-link">Email</a>
+        <a href="https://github.com/sakodjakaphilomene-lgtm" class="social-link" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/djaka-philomene-sako-3b908239b" class="social-link" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="mailto:sakodjakaphilomene@gmail.com" class="social-link">E-mail</a>
       </div>
     </div>
 
-    <form action="https://public.herotofu.com/v1/36599ae0-33e7-11f1-b6b7-ef1083c99503" method="post" class="contact-form reveal" onsubmit="handleSubmit(event)">
+    <form action="https://public.herotofu.com/v1/36599ae0-33e7-11f1-b6b7-ef1083c99503" method="post" accept-charset="UTF-8" class="contact-form reveal">
       <div class="form-row">
         <div class="field">
-          <label>Prénom</label>
-          <input type="text" placeholder="Marie"/>
+          <label for="prenom">Prénom</label>
+          <input id="prenom" name="Prénom" type="text" placeholder="Marie" required/>
         </div>
         <div class="field">
-          <label>Nom</label>
-          <input type="text" placeholder="Dupont"/>
+          <label for="nom">Nom</label>
+          <input id="nom" name="Nom" type="text" placeholder="Dupont" required/>
         </div>
       </div>
       <div class="field">
-        <label>Email</label>
-        <input type="email" placeholder="marie@exemple.com"/>
+        <label for="email">E-mail</label>
+        <input id="email" name="Email" type="email" placeholder="marie@exemple.com" required/>
       </div>
       <div class="field">
-        <label>Message</label>
-        <textarea placeholder="Dis-moi tout…"></textarea>
+        <label for="message">Message</label>
+        <textarea id="message" name="Message" placeholder="Votre message…" required></textarea>
       </div>
       <button type="submit" class="form-submit">Envoyer →</button>
     </form>
   </div>
 </section>
+</main>
 
-<!-- FOOTER -->
 <footer>
-  <span>© 2025 Djaka Sako</span>
-  <span>Étudiante en développement web · 1ère année</span>
+  <span>© 2026 Djaka Sako · BTS SIO option SLAM</span>
+  <span><a href="https://github.com/sakodjakaphilomene-lgtm" target="_blank" rel="noopener">GitHub</a> · <a href="https://www.linkedin.com/in/djaka-philomene-sako-3b908239b" target="_blank" rel="noopener">LinkedIn</a> · <a href="rss.xml">Flux RSS</a></span>
   <a href="#" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">↑ Haut de page</a>
 </footer>
 
-
-<script src="script.js"></script>
+<script src="assets/js/main.js"></script>
 </body>
 </html>

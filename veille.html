@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Veille technologique — Djaka Sako</title>
+  <meta name="description" content="Veille technologique de Djaka Sako : intelligence artificielle et développement, cybersécurité des applications web, avec flux RSS."/>
+  <meta name="author" content="Djaka Philomène Sako"/>
+  <meta property="og:title" content="Veille technologique — Djaka Sako"/>
+  <meta property="og:description" content="Veille technologique de Djaka Sako : intelligence artificielle et développement, cybersécurité des applications web, avec flux RSS."/>
+  <link rel="alternate" type="application/rss+xml" title="Veille technologique de Djaka Sako" href="rss.xml"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700;1,900&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&family=Cormorant+Garamond:ital,wght@0,300;0,600;1,300;1,600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="assets/css/styles.css"/>
+</head>
+<body>
+<a class="skip-link" href="#contenu">Aller au contenu</a>
+
+<nav id="navbar">
+  <a href="index.html" class="nav-logo">Djaka Sako</a>
+  <button class="nav-toggle" aria-expanded="false" aria-controls="menu">Menu</button>
+  <ul id="menu">
+    <li><a href="index.html">Accueil</a></li>
+    <li><a href="bts-sio.html">BTS SIO</a></li>
+    <li><a href="projets.html">Projets</a></li>
+    <li><a href="veille.html" class="active" aria-current="page">Veille</a></li>
+    <li><a href="tableau-synthese.html">Compétences</a></li>
+    <li><a href="index.html#contact" class="nav-cta">Me contacter</a></li>
+  </ul>
+</nav>
+
+<header class="page-hero" data-watermark="VEILLE">
+  <div class="wrap">
+    <div class="breadcrumb"><a href="index.html">Accueil</a></div>
+    <h1>Veille <em>technologique.</em></h1>
+    <p class="lead">Deux sujets que je suis régulièrement, deux articles commentés par sujet, et un fil d’actualité mis à jour automatiquement chaque matin grâce aux flux RSS.</p>
+    <div class="meta-row"><a href="rss.xml">Mon flux RSS</a><a href="#fil">Fil d’actualité automatique ↓</a></div>
+  </div>
+</header>
+<main id="contenu" class="content">
+  <h2>Ma <em>méthode</em></h2>
+  <ul>
+    <li><strong>Flux RSS</strong> : un flux RSS est une adresse qui liste les derniers articles d’un site. Je m’abonne aux flux de sources fiables (CERT-FR, Le Monde Informatique, IT-Connect…) dans un lecteur de flux, et je les lis chaque semaine.</li>
+    <li><strong>Fil automatique</strong> : en bas de cette page, un petit programme (GitHub Actions) relit ces flux <strong>chaque matin</strong> et affiche les derniers articles de mes deux sujets.</li>
+    <li><strong>Sélection et synthèse</strong> : je garde les articles les plus utiles, je les résume avec mes mots et je note ce que j’en retiens pour mes projets.</li>
+    <li><strong>Partage</strong> : mes articles commentés sont publiés dans <a href="rss.xml">mon propre flux RSS</a>, et je relaie les plus intéressants sur LinkedIn.</li>
+  </ul>
+  <h2>Intelligence artificielle <em>et développement</em></h2>
+  <p>Pourquoi ce sujet : l’IA change la façon de coder. Je veux savoir ce qu’elle apporte vraiment, et ce qu’elle ne remplace pas.</p>
+
+  <article class="article reveal">
+    <span class="src">Le Monde Informatique · publié le 23/07/2025</span>
+    <h3><a href="https://www.lemondeinformatique.fr/actualites/lire-des-developpeurs-au-final-plus-lents-avec-la-genai-97502.html" target="_blank" rel="noopener">Des développeurs au final plus lents avec la GenAI ↗</a></h3>
+    <p><strong>Résumé.</strong> Une étude du laboratoire METR a suivi 16 développeurs expérimentés travaillant sur leurs propres projets. Ils pensaient gagner 24 % de temps grâce à l’IA générative, et même après coup ils estimaient en avoir gagné 20 %. En réalité, leurs tâches ont pris <strong>19 % de temps en plus</strong> : il fallait écrire les consignes, relire le code proposé et corriger ses erreurs, parfois des failles de sécurité.</p>
+    <p><strong>Mon avis.</strong> L’IA ne remplace pas la compréhension du code. Pour moi, c’est une raison de bien apprendre les bases et de <strong>toujours relire et tester</strong> ce qu’un assistant propose, comme je le fais avec les tests unitaires de la Carte Essence.</p>
+  </article>
+  <article class="article reveal">
+    <span class="src">Le Monde Informatique · Patrick Brebion · publié le 18/06/2026</span>
+    <h3><a href="https://www.lemondeinformatique.fr/actualites/lireamp-l-autonomie-des-agents-ia-de-codage-multiplie-les-risques-100479.html" target="_blank" rel="noopener">L’autonomie des agents IA de codage multiplie les risques ↗</a></h3>
+    <p><strong>Résumé.</strong> L’IA ne sert plus seulement à compléter le code : des « agents » prennent en charge des tâches entières. Les entreprises s’y prennent différemment : Bpifrance automatise beaucoup, BlaBlaCar limite les agents à des tâches bien cadrées avec une relecture humaine. Dans un bulletin du 13 avril 2026, le <strong>CERT-FR</strong> recommande de ne pas déployer d’agents IA autonomes en production, à cause des risques de sécurité. Le coût de ces outils est aussi difficile à prévoir.</p>
+    <p><strong>Mon avis.</strong> Cet article relie mes deux catégories de veille : l’IA et la sécurité. En entreprise, je retiens qu’un humain doit garder la main : <strong>revue de code, droits limités, contrôle de ce qui part en production</strong>.</p>
+  </article>
+  <h2>Cybersécurité <em>des applications web</em></h2>
+  <p>Pourquoi ce sujet : en option SLAM, la sécurité commence dès l’écriture du code. C’est aussi le programme du bloc 3 (épreuve E7).</p>
+
+  <article class="article reveal">
+    <span class="src">IT-Connect · Mickael Dorigny · publié le 25/11/2025</span>
+    <h3><a href="https://www.it-connect.fr/decouverte-du-nouveau-owasp-top-10-2025/" target="_blank" rel="noopener">Découverte du nouveau OWASP Top 10 (2025) ↗</a></h3>
+    <p><strong>Résumé.</strong> L’OWASP, la référence mondiale de la sécurité des applications web, a publié la nouvelle version de son classement des 10 risques principaux. Par rapport à 2021, des catégories sont fusionnées (les attaques SSRF rejoignent le « contrôle d’accès défaillant ») et <strong>deux nouvelles catégories</strong> apparaissent : la mauvaise gestion des erreurs et des cas exceptionnels, et les défaillances de la chaîne d’approvisionnement logicielle (les bibliothèques et dépendances qu’on utilise).</p>
+    <p><strong>Mon avis.</strong> Ce classement est directement utile pour mes projets. Dans l’API Avis MyDigitalSchool, je gère les erreurs de chaque route et j’utilise des dépendances npm : je dois donc <strong>surveiller leurs mises à jour</strong> (<code>npm audit</code>) et ne jamais renvoyer de message d’erreur qui donne trop d’informations.</p>
+  </article>
+  <article class="article reveal">
+    <span class="src">eSecurity Planet · Ken Underhill · publié le 07/11/2025</span>
+    <h3><a href="https://www.esecurityplanet.com/fr/threats/owasp-top-10-2025-est-publie-les-nouveautes-de-la-securite-des-applications-web/" target="_blank" rel="noopener">OWASP Top 10 2025 est publié : les nouveautés de la sécurité des applications web ↗</a></h3>
+    <p><strong>Résumé.</strong> L’article présente la liste complète 2025 : contrôle d’accès, mauvaises configurations, défaillances cryptographiques, injection, conception non sécurisée, authentification, journalisation… Le but de cette version est de <strong>traiter les causes des failles</strong> plutôt que leurs symptômes. La communauté a pu donner son avis jusqu’au 20 novembre 2025 avant la version finale.</p>
+    <p><strong>Mon avis.</strong> Je m’en sers comme liste de contrôle pour mes applications : par exemple, l’authentification (mots de passe hachés avec Argon2) et la conception (un avis n’est publié qu’après validation). Il me reste à ajouter une <strong>limite du nombre d’essais de connexion</strong> et une meilleure journalisation.</p>
+  </article>
+
+  <h2 id="fil">Fil d’actualité <em>automatique</em></h2>
+  <p id="fil-maj" style="font-size:.85rem;color:var(--muted)"></p>
+  <div class="two-col" id="fil-contenu">
+    <div><h3>Intelligence artificielle et développement</h3><ul class="flux" id="fil-ia"></ul></div>
+    <div><h3>Cybersécurité des applications web</h3><ul class="flux" id="fil-cyber"></ul></div>
+  </div>
+  <div class="page-nav"><a href="projets.html">← Mes projets</a><a href="tableau-synthese.html">Compétences →</a></div>
+</main>
+<script src="veille/flux.js"></script>
+<script>
+(function () {
+  var d = window.VEILLE_FLUX;
+  var maj = document.getElementById('fil-maj');
+  if (!d || !d.mis_a_jour) {
+    maj.textContent = 'Le fil se remplit automatiquement chaque matin une fois le site en ligne.';
+    return;
+  }
+  maj.textContent = 'Dernière mise à jour : ' + new Date(d.mis_a_jour).toLocaleString('fr-FR', { dateStyle: 'long', timeStyle: 'short' });
+  ['ia', 'cyber'].forEach(function (cle) {
+    var ul = document.getElementById('fil-' + cle);
+    var cat = d.categories[cle];
+    if (!cat || !cat.articles.length) { ul.innerHTML = '<li>Aucun article pour le moment.</li>'; return; }
+    cat.articles.forEach(function (a) {
+      var li = document.createElement('li');
+      var lien = document.createElement('a');
+      lien.href = a.lien; lien.target = '_blank'; lien.rel = 'noopener'; lien.textContent = a.titre;
+      var info = document.createElement('small');
+      info.textContent = a.source + (a.date ? ' · ' + new Date(a.date).toLocaleDateString('fr-FR') : '');
+      li.appendChild(lien); li.appendChild(info); ul.appendChild(li);
+    });
+  });
+})();
+</script>
+
+<footer>
+  <span>© 2026 Djaka Sako · BTS SIO option SLAM</span>
+  <span><a href="https://github.com/sakodjakaphilomene-lgtm" target="_blank" rel="noopener">GitHub</a> · <a href="https://www.linkedin.com/in/djaka-philomene-sako-3b908239b" target="_blank" rel="noopener">LinkedIn</a> · <a href="rss.xml">Flux RSS</a></span>
+  <a href="#" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">↑ Haut de page</a>
+</footer>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>

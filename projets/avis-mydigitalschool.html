@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Avis MyDigitalSchool — Projet · Djaka Sako</title>
+  <meta name="description" content="Les étudiants créent un compte, déposent un avis sur l’école, et chaque avis est validé avant d’être publié."/>
+  <meta name="author" content="Djaka Philomène Sako"/>
+  <meta property="og:title" content="Avis MyDigitalSchool — Projet · Djaka Sako"/>
+  <meta property="og:description" content="Les étudiants créent un compte, déposent un avis sur l’école, et chaque avis est validé avant d’être publié."/>
+  <link rel="alternate" type="application/rss+xml" title="Veille technologique de Djaka Sako" href="../rss.xml"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700;1,900&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&family=Cormorant+Garamond:ital,wght@0,300;0,600;1,300;1,600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="../assets/css/styles.css"/>
+</head>
+<body>
+<a class="skip-link" href="#contenu">Aller au contenu</a>
+
+<nav id="navbar">
+  <a href="../index.html" class="nav-logo">Djaka Sako</a>
+  <button class="nav-toggle" aria-expanded="false" aria-controls="menu">Menu</button>
+  <ul id="menu">
+    <li><a href="../index.html">Accueil</a></li>
+    <li><a href="../bts-sio.html">BTS SIO</a></li>
+    <li><a href="../projets.html" class="active" aria-current="page">Projets</a></li>
+    <li><a href="../veille.html">Veille</a></li>
+    <li><a href="../tableau-synthese.html">Compétences</a></li>
+    <li><a href="../index.html#contact" class="nav-cta">Me contacter</a></li>
+  </ul>
+</nav>
+
+<header class="page-hero" data-watermark="Avis">
+  <div class="wrap">
+    <div class="breadcrumb"><a href="../index.html">Accueil</a> / <a href="../projets.html">Projets</a></div>
+    <h1>Avis MyDigitalSchool</h1>
+    <p class="lead">Une application complète d’avis : front + API + base de données. Les étudiants créent un compte, déposent un avis sur l’école, et chaque avis est validé avant d’être publié.</p>
+    <div class="meta-row"><span>📅 avril à juillet 2026</span><span>🏫 Projet de cours, MyDigitalSchool</span><a href="https://front-avis-mydigitalschool.vercel.app" target="_blank" rel="noopener">Voir le site en ligne ↗</a><a href="https://github.com/sakodjakaphilomene-lgtm/api-avis-mydigitalschool" target="_blank" rel="noopener">Code source ↗</a><a href="https://github.com/sakodjakaphilomene-lgtm/front-avis-mydigitalschool" target="_blank" rel="noopener">Code du front ↗</a></div>
+  </div>
+</header>
+<main id="contenu" class="content">
+  <h2>Technologies</h2>
+  <div class="pills"><span class="pill">Node.js</span><span class="pill">Express 5</span><span class="pill">Prisma</span><span class="pill">PostgreSQL</span><span class="pill">Argon2</span><span class="pill">Next.js</span><span class="pill">Tailwind CSS</span><span class="pill">Vercel</span></div>
+
+  <h2>Contexte <em>et besoin</em></h2>
+  <p>L’école veut recueillir les avis de ses étudiants et les afficher en ligne, <strong>sans publier n’importe quoi</strong> : chaque avis doit être validé avant d’apparaître. C’est une application en deux parties : une <strong>API</strong> (le serveur et la base de données) et un <strong>front</strong> (le site que voient les utilisateurs).</p>
+  <p><strong>Mon rôle :</strong> <span class="todo">À compléter : seule ou en groupe ? quelles parties as-tu faites toi-même ?</span></p>
+
+  <h2>Ce que <em>j’ai réalisé</em></h2>
+  <ul>
+    <li><strong>API REST</strong> avec Node.js et Express : lire, ajouter, modifier, supprimer un avis, et <strong>autoriser</strong> un avis avant publication.</li>
+    <li><strong>Comptes utilisateurs</strong> : inscription, connexion, mot de passe oublié avec envoi d’un e-mail (Nodemailer), puis réinitialisation.</li>
+    <li><strong>Base de données PostgreSQL</strong> gérée avec Prisma (modèle, migrations).</li>
+    <li><strong>Mots de passe chiffrés avec Argon2</strong> : ils ne sont jamais stockés en clair.</li>
+    <li><strong>Contrôles avant chaque route</strong> (middlewares) : champs obligatoires, e-mail présent, etc.</li>
+    <li><strong>Front Next.js</strong> responsive, déployé sur Vercel.</li>
+  </ul>
+
+  <h2>Productions</h2>
+  <h3>Modèle de données (Prisma)</h3>
+<pre><code>model Review {
+  id          Int      @id @default(autoincrement())
+  name        String
+  date        DateTime
+  rating      Int
+  description String
+  approved    Boolean  @default(false)   // un avis n'est visible qu'une fois validé
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+}
+
+model User {
+  id        Int      @id @default(autoincrement())
+  email     String   @unique
+  password  String                       // empreinte Argon2, jamais le mot de passe
+  createdAt DateTime @default(now())
+}</code></pre>
+  <h3>Routes de l’API</h3>
+  <div class="table-scroll"><table class="grid">
+    <thead><tr><th>Méthode</th><th>Route</th><th>Rôle</th></tr></thead>
+    <tbody>
+      <tr><td>GET</td><td><code>/avis</code></td><td>liste des avis</td></tr>
+      <tr><td>POST</td><td><code>/add/avis</code></td><td>ajouter un avis</td></tr>
+      <tr><td>PUT</td><td><code>/autoriser/avis/:id</code></td><td>valider un avis avant publication</td></tr>
+      <tr><td>DELETE</td><td><code>/avis/:id</code></td><td>supprimer un avis</td></tr>
+      <tr><td>POST</td><td><code>/register</code>, <code>/login</code></td><td>inscription, connexion</td></tr>
+      <tr><td>POST</td><td><code>/forgot-password</code>, <code>/reset-password</code></td><td>mot de passe oublié</td></tr>
+    </tbody>
+  </table></div>
+  <h3>Extrait de code : inscription avec mot de passe chiffré</h3>
+<pre><code>const existingUser = await prisma.user.findUnique({ where: { email } })
+if (existingUser) {
+  return res.status(400).json({ error: "Cet email existe déjà" })
+}
+const hashedPassword = await hashPassword(password)   // Argon2
+const user = await prisma.user.create({
+  data: { email, password: hashedPassword }
+})</code></pre>
+  <p>Code : <a href="https://github.com/sakodjakaphilomene-lgtm/api-avis-mydigitalschool" target="_blank" rel="noopener">API</a> · <a href="https://github.com/sakodjakaphilomene-lgtm/front-avis-mydigitalschool" target="_blank" rel="noopener">front</a> · <span class="todo">À compléter : ajouter 2 captures d’écran du site (liste des avis, formulaire)</span></p>
+
+  <h2>Sécurité <em>(lien avec le bloc 3)</em></h2>
+  <ul>
+    <li><strong>Mots de passe</strong> : hachage Argon2, recommandé par l’OWASP.</li>
+    <li><strong>Données personnelles</strong> : on ne stocke que l’e-mail et l’empreinte du mot de passe (minimisation, RGPD).</li>
+    <li><strong>Contrôle des entrées</strong> : chaque route vérifie les champs avant d’agir ; Prisma protège des injections SQL.</li>
+    <li><strong>Ce que j’améliorerais</strong> : la route « mot de passe oublié » répond « Utilisateur introuvable » quand l’e-mail n’existe pas, ce qui permet de deviner qui est inscrit. Il vaudrait mieux toujours répondre « Si ce compte existe, un e-mail a été envoyé ». J’ajouterais aussi un jeton à durée limitée dans le lien, et une limite du nombre d’essais de connexion.</li>
+  </ul>
+
+  <h2>Bilan</h2>
+  <p>Ce projet m’a fait construire une application de bout en bout : base de données, API, sécurité des comptes et interface. Il montre aussi le travail de validation des contenus avant publication, qui protège l’image de l’école en ligne.</p>
+
+  <h2>Compétences <em>mobilisées</em></h2>
+  <h3>Bloc 1 — Support et mise à disposition de services informatiques (épreuve E5)</h3>
+  <div class="pills"><span class="pill b1" title="Gérer le patrimoine informatique">C1 · Gérer le patrimoine informatique</span><span class="pill b1" title="Répondre aux incidents et aux demandes d’assistance et d’évolution">C2 · Répondre aux incidents et aux demandes d’assistance et d’évolution</span><span class="pill b1" title="Développer la présence en ligne de l’organisation">C3 · Développer la présence en ligne de l’organisation</span><span class="pill b1" title="Travailler en mode projet">C4 · Travailler en mode projet</span><span class="pill b1" title="Mettre à disposition des utilisateurs un service informatique">C5 · Mettre à disposition des utilisateurs un service informatique</span><span class="pill b1" title="Organiser son développement professionnel">C6 · Organiser son développement professionnel</span></div>
+  <h3>Bloc 2 — Conception et développement d’applications, option SLAM (épreuve E6)</h3>
+  <div class="pills"><span class="pill b2" title="Concevoir et développer une solution applicative">B2.1 · Concevoir et développer une solution applicative</span><span class="pill b2" title="Assurer la maintenance corrective ou évolutive d’une solution applicative">B2.2 · Assurer la maintenance corrective ou évolutive d’une solution applicative</span><span class="pill b2" title="Gérer les données">B2.3 · Gérer les données</span></div>
+  <h3>Bloc 3 — Cybersécurité des services informatiques (épreuve E7)</h3>
+  <div class="pills"><span class="pill b3" title="Protéger les données à caractère personnel">B3.1 · Protéger les données à caractère personnel</span><span class="pill b3" title="Sécuriser les équipements et les usages des utilisateurs">B3.3 · Sécuriser les équipements et les usages des utilisateurs</span><span class="pill b3" title="Assurer la cybersécurité d’une solution applicative et de son développement">B3.5 · Assurer la cybersécurité d’une solution applicative et de son développement</span></div>
+<div class="page-nav"><a href="carte-essence.html">← Carte Essence</a><a href="knowcheck.html">KnowCheck →</a></div>
+</main>
+
+<footer>
+  <span>© 2026 Djaka Sako · BTS SIO option SLAM</span>
+  <span><a href="https://github.com/sakodjakaphilomene-lgtm" target="_blank" rel="noopener">GitHub</a> · <a href="https://www.linkedin.com/in/djaka-philomene-sako-3b908239b" target="_blank" rel="noopener">LinkedIn</a> · <a href="../rss.xml">Flux RSS</a></span>
+  <a href="#" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">↑ Haut de page</a>
+</footer>
+
+<script src="../assets/js/main.js"></script>
+</body>
+</html>

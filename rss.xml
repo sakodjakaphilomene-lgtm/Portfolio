@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Veille technologique — Djaka Sako</title>
+    <link>https://sakodjakaphilomene-lgtm.github.io/Portfolio/veille.html</link>
+    <atom:link href="https://sakodjakaphilomene-lgtm.github.io/Portfolio/rss.xml" rel="self" type="application/rss+xml"/>
+    <description>Articles commentés : intelligence artificielle et développement, cybersécurité des applications web.</description>
+    <language>fr-fr</language>
+    <item>
+      <title>Des développeurs au final plus lents avec la GenAI</title>
+      <link>https://www.lemondeinformatique.fr/actualites/lire-des-developpeurs-au-final-plus-lents-avec-la-genai-97502.html</link>
+      <guid isPermaLink="true">https://www.lemondeinformatique.fr/actualites/lire-des-developpeurs-au-final-plus-lents-avec-la-genai-97502.html</guid>
+      <category>Intelligence artificielle et développement</category>
+      <pubDate>Wed, 23 Jul 2025 09:00:00 +0000</pubDate>
+      <description>&lt;p&gt;Une étude du laboratoire METR a suivi 16 développeurs expérimentés travaillant sur leurs propres projets. Ils pensaient gagner 24 % de temps grâce à l’IA générative, et même après coup ils estimaient en avoir gagné 20 %. En réalité, leurs tâches ont pris &lt;strong&gt;19 % de temps en plus&lt;/strong&gt; : il fallait écrire les consignes, relire le code proposé et corriger ses erreurs, parfois des failles de sécurité.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Mon avis :&lt;/strong&gt; L’IA ne remplace pas la compréhension du code. Pour moi, c’est une raison de bien apprendre les bases et de &lt;strong&gt;toujours relire et tester&lt;/strong&gt; ce qu’un assistant propose, comme je le fais avec les tests unitaires de la Carte Essence.&lt;/p&gt;&lt;p&gt;Source : Le Monde Informatique&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>L’autonomie des agents IA de codage multiplie les risques</title>
+      <link>https://www.lemondeinformatique.fr/actualites/lireamp-l-autonomie-des-agents-ia-de-codage-multiplie-les-risques-100479.html</link>
+      <guid isPermaLink="true">https://www.lemondeinformatique.fr/actualites/lireamp-l-autonomie-des-agents-ia-de-codage-multiplie-les-risques-100479.html</guid>
+      <category>Intelligence artificielle et développement</category>
+      <pubDate>Thu, 18 Jun 2026 09:00:00 +0000</pubDate>
+      <description>&lt;p&gt;L’IA ne sert plus seulement à compléter le code : des « agents » prennent en charge des tâches entières. Les entreprises s’y prennent différemment : Bpifrance automatise beaucoup, BlaBlaCar limite les agents à des tâches bien cadrées avec une relecture humaine. Dans un bulletin du 13 avril 2026, le &lt;strong&gt;CERT-FR&lt;/strong&gt; recommande de ne pas déployer d’agents IA autonomes en production, à cause des risques de sécurité. Le coût de ces outils est aussi difficile à prévoir.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Mon avis :&lt;/strong&gt; Cet article relie mes deux catégories de veille : l’IA et la sécurité. En entreprise, je retiens qu’un humain doit garder la main : &lt;strong&gt;revue de code, droits limités, contrôle de ce qui part en production&lt;/strong&gt;.&lt;/p&gt;&lt;p&gt;Source : Le Monde Informatique · Patrick Brebion&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Découverte du nouveau OWASP Top 10 (2025)</title>
+      <link>https://www.it-connect.fr/decouverte-du-nouveau-owasp-top-10-2025/</link>
+      <guid isPermaLink="true">https://www.it-connect.fr/decouverte-du-nouveau-owasp-top-10-2025/</guid>
+      <category>Cybersécurité des applications web</category>
+      <pubDate>Tue, 25 Nov 2025 09:00:00 +0000</pubDate>
+      <description>&lt;p&gt;L’OWASP, la référence mondiale de la sécurité des applications web, a publié la nouvelle version de son classement des 10 risques principaux. Par rapport à 2021, des catégories sont fusionnées (les attaques SSRF rejoignent le « contrôle d’accès défaillant ») et &lt;strong&gt;deux nouvelles catégories&lt;/strong&gt; apparaissent : la mauvaise gestion des erreurs et des cas exceptionnels, et les défaillances de la chaîne d’approvisionnement logicielle (les bibliothèques et dépendances qu’on utilise).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Mon avis :&lt;/strong&gt; Ce classement est directement utile pour mes projets. Dans l’API Avis MyDigitalSchool, je gère les erreurs de chaque route et j’utilise des dépendances npm : je dois donc &lt;strong&gt;surveiller leurs mises à jour&lt;/strong&gt; (&lt;code&gt;npm audit&lt;/code&gt;) et ne jamais renvoyer de message d’erreur qui donne trop d’informations.&lt;/p&gt;&lt;p&gt;Source : IT-Connect · Mickael Dorigny&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>OWASP Top 10 2025 est publié : les nouveautés de la sécurité des applications web</title>
+      <link>https://www.esecurityplanet.com/fr/threats/owasp-top-10-2025-est-publie-les-nouveautes-de-la-securite-des-applications-web/</link>
+      <guid isPermaLink="true">https://www.esecurityplanet.com/fr/threats/owasp-top-10-2025-est-publie-les-nouveautes-de-la-securite-des-applications-web/</guid>
+      <category>Cybersécurité des applications web</category>
+      <pubDate>Fri, 07 Nov 2025 09:00:00 +0000</pubDate>
+      <description>&lt;p&gt;L’article présente la liste complète 2025 : contrôle d’accès, mauvaises configurations, défaillances cryptographiques, injection, conception non sécurisée, authentification, journalisation… Le but de cette version est de &lt;strong&gt;traiter les causes des failles&lt;/strong&gt; plutôt que leurs symptômes. La communauté a pu donner son avis jusqu’au 20 novembre 2025 avant la version finale.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Mon avis :&lt;/strong&gt; Je m’en sers comme liste de contrôle pour mes applications : par exemple, l’authentification (mots de passe hachés avec Argon2) et la conception (un avis n’est publié qu’après validation). Il me reste à ajouter une &lt;strong&gt;limite du nombre d’essais de connexion&lt;/strong&gt; et une meilleure journalisation.&lt;/p&gt;&lt;p&gt;Source : eSecurity Planet · Ken Underhill&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

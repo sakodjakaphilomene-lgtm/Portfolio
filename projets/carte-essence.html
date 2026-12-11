@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Carte Essence — Projet · Djaka Sako</title>
+  <meta name="description" content="Une carte interactive qui affiche les stations-service autour de soi avec les prix officiels, mis à jour toutes les 10 minutes."/>
+  <meta name="author" content="Djaka Philomène Sako"/>
+  <meta property="og:title" content="Carte Essence — Projet · Djaka Sako"/>
+  <meta property="og:description" content="Une carte interactive qui affiche les stations-service autour de soi avec les prix officiels, mis à jour toutes les 10 minutes."/>
+  <link rel="alternate" type="application/rss+xml" title="Veille technologique de Djaka Sako" href="../rss.xml"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700;1,900&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&family=Cormorant+Garamond:ital,wght@0,300;0,600;1,300;1,600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="../assets/css/styles.css"/>
+</head>
+<body>
+<a class="skip-link" href="#contenu">Aller au contenu</a>
+
+<nav id="navbar">
+  <a href="../index.html" class="nav-logo">Djaka Sako</a>
+  <button class="nav-toggle" aria-expanded="false" aria-controls="menu">Menu</button>
+  <ul id="menu">
+    <li><a href="../index.html">Accueil</a></li>
+    <li><a href="../bts-sio.html">BTS SIO</a></li>
+    <li><a href="../projets.html" class="active" aria-current="page">Projets</a></li>
+    <li><a href="../veille.html">Veille</a></li>
+    <li><a href="../tableau-synthese.html">Compétences</a></li>
+    <li><a href="../index.html#contact" class="nav-cta">Me contacter</a></li>
+  </ul>
+</nav>
+
+<header class="page-hero" data-watermark="Carte">
+  <div class="wrap">
+    <div class="breadcrumb"><a href="../index.html">Accueil</a> / <a href="../projets.html">Projets</a></div>
+    <h1>Carte Essence</h1>
+    <p class="lead">Les prix des carburants en temps réel, partout en France. Une carte interactive qui affiche les stations-service autour de soi avec les prix officiels, mis à jour toutes les 10 minutes.</p>
+    <div class="meta-row"><span>📅 v1 : avril 2026 · v2 : 08/11/26 au 09/12/26</span><span>🏫 Projet de cours (v1), puis projet personnel (v2)</span><a href="https://carte-essence-v2.vercel.app" target="_blank" rel="noopener">Voir le site en ligne ↗</a><a href="https://github.com/sakodjakaphilomene-lgtm/carte-essence-v2" target="_blank" rel="noopener">Code source ↗</a></div>
+  </div>
+</header>
+<main id="contenu" class="content">
+  <h2>Technologies</h2>
+  <div class="pills"><span class="pill">Next.js 16</span><span class="pill">React 19</span><span class="pill">Leaflet</span><span class="pill">Tailwind CSS</span><span class="pill">API REST</span><span class="pill">Tests unitaires</span><span class="pill">Vercel</span></div>
+
+  <h2>Contexte <em>et besoin</em></h2>
+  <p>Le prix du carburant change d’une station à l’autre, parfois de plus de 20 centimes par litre dans la même ville. L’objectif : <strong>trouver en quelques secondes la station la moins chère autour de soi</strong>.</p>
+  <ul>
+    <li><strong>Version 1 (projet de cours)</strong> : une carte des stations d’Île-de-France, à partir d’un fichier de données figé.</li>
+    <li><strong>Version 2 (projet personnel)</strong> : toute la France, avec les prix officiels en temps réel, la recherche par ville et l’aide au choix. C’est une <strong>demande d’évolution</strong> de la v1 : les données vieillissaient et la carte s’arrêtait à l’Île-de-France.</li>
+  </ul>
+  <p><strong>Mon rôle :</strong> <span class="todo">À compléter : seule ou en groupe pour la v1 ? qui a fait quoi ?</span></p>
+
+  <h2>Ce que <em>j’ai réalisé</em></h2>
+  <ul>
+    <li>Recherche par ville ou adresse avec suggestions (service officiel de l’IGN), et bouton « Me localiser ».</li>
+    <li>Stations dans un rayon de 2 à 20 km, triées par prix ou par distance, avec « la moins chère » et « la plus proche » mises en avant.</li>
+    <li>« Ouvert maintenant », calculé à partir des horaires officiels, à l’heure de Paris.</li>
+    <li>Coût du plein selon la taille du réservoir, et comparaison avec la moyenne nationale.</li>
+    <li>Une <strong>API à moi</strong> (<code>/api/stations</code>, <code>/api/moyennes</code>) entre le site et l’API officielle : elle simplifie les données, garde un cache de 10 minutes, vérifie les paramètres (erreur 400) et gère une panne de la source (erreur 502).</li>
+    <li>Des <strong>tests unitaires</strong> (distance, horaires d’ouverture), une vérification du code (ESLint) et une mise en ligne automatique sur Vercel à chaque modification.</li>
+  </ul>
+
+  <h2>Productions</h2>
+  <figure>
+    <img src="../assets/img/projets/carte-essence.jpg" alt="Carte de France avec les stations autour de Versailles, colorées du vert au rouge selon le prix" loading="lazy"/>
+    <figcaption>Recherche « Versailles » : les stations sont colorées du vert (moins cher) au rouge (plus cher), avec la liste triée à gauche.</figcaption>
+  </figure>
+  <figure>
+    <img src="../assets/img/projets/carte-essence-fiche.jpg" alt="Fiche détaillée d’une station : prix, horaires, services" loading="lazy"/>
+    <figcaption>Fiche d’une station : tous les prix, leur fraîcheur, les horaires et les services.</figcaption>
+  </figure>
+  <h3>Architecture</h3>
+<pre><code>Navigateur (React)  ──►  Mon serveur Next.js (Vercel)  ──►  API officielle des prix (data.economie.gouv.fr)
+     │                      /api/stations, /api/moyennes        mise à jour toutes les 10 min
+     └──► Géoplateforme IGN (adresse → coordonnées)    Leaflet + OpenStreetMap (fond de carte)</code></pre>
+  <h3>Extrait de code : distance entre deux points (formule de haversine)</h3>
+<pre><code>export function distanceKm(a, b) {
+  const R = 6371;
+  const rad = (d) => (d * Math.PI) / 180;
+  const dLat = rad(b.lat - a.lat);
+  const dLon = rad(b.lon - a.lon);
+  const h =
+    Math.sin(dLat / 2) ** 2 +
+    Math.cos(rad(a.lat)) * Math.cos(rad(b.lat)) * Math.sin(dLon / 2) ** 2;
+  return 2 * R * Math.asin(Math.sqrt(h));
+}</code></pre>
+  <h3>Extrait de test unitaire : la pause de midi</h3>
+<pre><code>test('pause de midi gérée avec deux plages', () => {
+  const s = { h24: false, horaires: semaine([['08.00', '12.00'], ['14.00', '19.00']]) };
+  assert.equal(statutOuverture(s, a('13:00')).texte, 'Ouvre à 14h00');
+  assert.equal(statutOuverture(s, a('15:00')).ouvert, true);
+});</code></pre>
+  <p>Documentation complète : <a href="https://github.com/sakodjakaphilomene-lgtm/carte-essence-v2#readme" target="_blank" rel="noopener">README du dépôt</a> · Version 1 conservée : <a href="https://github.com/sakodjakaphilomene-lgtm/carte-essence" target="_blank" rel="noopener">carte-essence</a>.</p>
+
+  <h2>Difficultés <em>et solutions</em></h2>
+  <ul>
+    <li><strong>Leaflet a besoin du navigateur</strong> (il plante côté serveur) : la carte est chargée seulement côté navigateur.</li>
+    <li><strong>L’API officielle ne donne pas le nom des stations</strong> : j’ai ajouté un fichier de noms et d’enseignes connus.</li>
+    <li><strong>Les horaires sont en heure de Paris</strong>, mais le serveur est ailleurs : le calcul « ouvert maintenant » force le fuseau Europe/Paris, et c’est vérifié par des tests.</li>
+  </ul>
+
+  <h2>Bilan</h2>
+  <p>Ce projet m’a appris à faire évoluer une application existante, à consommer une API publique proprement (cache, erreurs) et à tester mon code. Pistes suivantes : historique des prix, favoris, itinéraire, application installable.</p>
+
+  <h2>Compétences <em>mobilisées</em></h2>
+  <h3>Bloc 1 — Support et mise à disposition de services informatiques (épreuve E5)</h3>
+  <div class="pills"><span class="pill b1" title="Gérer le patrimoine informatique">C1 · Gérer le patrimoine informatique</span><span class="pill b1" title="Répondre aux incidents et aux demandes d’assistance et d’évolution">C2 · Répondre aux incidents et aux demandes d’assistance et d’évolution</span><span class="pill b1" title="Développer la présence en ligne de l’organisation">C3 · Développer la présence en ligne de l’organisation</span><span class="pill b1" title="Travailler en mode projet">C4 · Travailler en mode projet</span><span class="pill b1" title="Mettre à disposition des utilisateurs un service informatique">C5 · Mettre à disposition des utilisateurs un service informatique</span><span class="pill b1" title="Organiser son développement professionnel">C6 · Organiser son développement professionnel</span></div>
+  <h3>Bloc 2 — Conception et développement d’applications, option SLAM (épreuve E6)</h3>
+  <div class="pills"><span class="pill b2" title="Concevoir et développer une solution applicative">B2.1 · Concevoir et développer une solution applicative</span><span class="pill b2" title="Assurer la maintenance corrective ou évolutive d’une solution applicative">B2.2 · Assurer la maintenance corrective ou évolutive d’une solution applicative</span><span class="pill b2" title="Gérer les données">B2.3 · Gérer les données</span></div>
+  <h3>Bloc 3 — Cybersécurité des services informatiques (épreuve E7)</h3>
+  <div class="pills"><span class="pill b3" title="Garantir la disponibilité, l’intégrité et la confidentialité des services">B3.4 · Garantir la disponibilité, l’intégrité et la confidentialité des services</span><span class="pill b3" title="Assurer la cybersécurité d’une solution applicative et de son développement">B3.5 · Assurer la cybersécurité d’une solution applicative et de son développement</span></div>
+<div class="page-nav"><a href="../projets.html">← Tous les projets</a><a href="avis-mydigitalschool.html">Avis MyDigitalSchool →</a></div>
+</main>
+
+<footer>
+  <span>© 2026 Djaka Sako · BTS SIO option SLAM</span>
+  <span><a href="https://github.com/sakodjakaphilomene-lgtm" target="_blank" rel="noopener">GitHub</a> · <a href="https://www.linkedin.com/in/djaka-philomene-sako-3b908239b" target="_blank" rel="noopener">LinkedIn</a> · <a href="../rss.xml">Flux RSS</a></span>
+  <a href="#" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">↑ Haut de page</a>
+</footer>
+
+<script src="../assets/js/main.js"></script>
+</body>
+</html>
