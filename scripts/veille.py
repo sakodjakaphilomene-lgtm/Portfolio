@@ -4,33 +4,39 @@ Lit des flux RSS (une liste par catégorie), garde les articles les plus récent
 et écrit veille/flux.json et veille/flux.js (ce dernier permet d'afficher la
 veille même quand le site est ouvert depuis une clé USB, sans serveur).
 
-Lancé chaque matin par GitHub Actions (.github/workflows/veille.yml).
+Ne garde que les articles publiés dans les dernières 24 heures.
+Lancé toutes les 3 heures par GitHub Actions (.github/workflows/veille.yml).
 On peut aussi le lancer à la main : python scripts/veille.py
 """
 import json
 import urllib.request
 import xml.etree.ElementTree as ET
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 from pathlib import Path
 
+# Sources directes : chaque lien mène à l'article sur le site d'origine.
+# "mots" (facultatif) : on ne garde que les articles dont le titre contient l'un de ces mots.
+MOTS_CYBER = ["sécurité", "securite", "cyber", "faille", "vulnérab", "attaque", "ransomware",
+              "rançongiciel", "phishing", "hameçonnage", "cve", "mfa", "piratage", "fuite", "owasp", "anssi"]
 CATEGORIES = {
     "ia": {
         "titre": "Intelligence artificielle et développement",
         "flux": [
-            "https://news.google.com/rss/search?q=%22intelligence+artificielle%22+d%C3%A9veloppeurs+code&hl=fr&gl=FR&ceid=FR:fr",
-            "https://news.google.com/rss/search?q=%22agents+IA%22+d%C3%A9veloppement+logiciel&hl=fr&gl=FR&ceid=FR:fr",
+            {"url": "https://www.lemondeinformatique.fr/flux-rss/thematique/intelligence-artificielle/rss.xml"},
+            {"url": "https://www.actuia.com/feed/"},
         ],
     },
     "cyber": {
         "titre": "Cybersécurité des applications web",
         "flux": [
-            "https://www.cert.ssi.gouv.fr/feed/",
-            "https://news.google.com/rss/search?q=faille+s%C3%A9curit%C3%A9+application+web+OR+OWASP&hl=fr&gl=FR&ceid=FR:fr",
+            {"url": "https://www.lemondeinformatique.fr/flux-rss/thematique/securite/rss.xml"},
+            {"url": "https://www.it-connect.fr/feed/", "mots": MOTS_CYBER},
         ],
     },
 }
-PAR_CATEGORIE = 8
+PAR_CATEGORIE = 10
+FRAICHEUR = timedelta(hours=24)  # on ne garde que les articles des dernières 24 heures
 DOSSIER = Path(__file__).resolve().parent.parent / "veille"
 
 
@@ -55,12 +61,23 @@ def lire_flux(url):
 
 
 def main():
-    resultat = {"mis_a_jour": datetime.now(timezone.utc).isoformat(), "categories": {}}
+    maintenant = datetime.now(timezone.utc)
+    limite = (maintenant - FRAICHEUR).isoformat()
+    resultat = {"mis_a_jour": maintenant.isoformat(), "categories": {}}
+    flux_lus = 0
     for cle, cat in CATEGORIES.items():
         tous, vus = [], set()
-        for url in cat["flux"]:
+        for source in cat["flux"]:
+            url = source["url"]
             try:
-                for a in lire_flux(url):
+                articles = lire_flux(url)
+                flux_lus += 1
+                for a in articles:
+                    if not a["date"] or a["date"] < limite:
+                        continue  # pas de date ou trop ancien : on l'ignore
+                    mots = source.get("mots")
+                    if mots and not any(m in a["titre"].lower() for m in mots):
+                        continue  # hors sujet
                     if a["lien"] not in vus:
                         vus.add(a["lien"])
                         tous.append(a)
@@ -69,8 +86,8 @@ def main():
         tous.sort(key=lambda a: a["date"] or "", reverse=True)
         resultat["categories"][cle] = {"titre": cat["titre"], "articles": tous[:PAR_CATEGORIE]}
 
-    if not any(c["articles"] for c in resultat["categories"].values()):
-        print("Aucun article récupéré : on garde l'ancienne version.")
+    if flux_lus == 0:
+        print("Aucun flux n'a répondu : on garde l'ancienne version.")
         return
     DOSSIER.mkdir(exist_ok=True)
     texte = json.dumps(resultat, ensure_ascii=False, indent=2)

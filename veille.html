@@ -33,15 +33,15 @@
   <div class="wrap">
     <div class="breadcrumb"><a href="index.html">Accueil</a></div>
     <h1>Veille <em>technologique.</em></h1>
-    <p class="lead">Deux sujets que je suis régulièrement, deux articles commentés par sujet, et un fil d’actualité mis à jour automatiquement chaque matin grâce aux flux RSS.</p>
-    <div class="meta-row"><a href="rss.xml">Mon flux RSS</a><a href="#fil">Fil d’actualité automatique ↓</a></div>
+    <p class="lead">Deux sujets que je suis régulièrement, deux articles commentés par sujet, et les nouveautés du jour, mises à jour automatiquement grâce aux flux RSS.</p>
+    <div class="meta-row"><a href="#fil">Les nouveautés du jour ↓</a><a href="rss.xml">Mon flux RSS</a></div>
   </div>
 </header>
 <main id="contenu" class="content">
   <h2>Ma <em>méthode</em></h2>
   <ul>
-    <li><strong>Flux RSS</strong> : un flux RSS est une adresse qui liste les derniers articles d’un site. Je m’abonne aux flux de sources fiables (CERT-FR, Le Monde Informatique, IT-Connect…) dans un lecteur de flux, et je les lis chaque semaine.</li>
-    <li><strong>Fil automatique</strong> : en bas de cette page, un petit programme (GitHub Actions) relit ces flux <strong>chaque matin</strong> et affiche les derniers articles de mes deux sujets.</li>
+    <li><strong>Flux RSS</strong> : un flux RSS est une adresse qui liste les derniers articles d’un site. Je m’abonne aux flux de sources fiables (Le Monde Informatique, ActuIA, IT-Connect…) dans un lecteur de flux, et je les lis chaque semaine.</li>
+    <li><strong>Nouveautés du jour</strong> : en bas de cette page, un petit programme (GitHub Actions) relit ces flux <strong>toutes les 3 heures</strong> et n’affiche que les articles <strong>publiés dans les dernières 24 heures</strong>. Aucun vieil article : chaque jour, la liste est neuve.</li>
     <li><strong>Sélection et synthèse</strong> : je garde les articles les plus utiles, je les résume avec mes mots et je note ce que j’en retiens pour mes projets.</li>
     <li><strong>Partage</strong> : mes articles commentés sont publiés dans <a href="rss.xml">mon propre flux RSS</a>, et je relaie les plus intéressants sur LinkedIn.</li>
   </ul>
@@ -56,7 +56,7 @@
   </article>
   <article class="article reveal">
     <span class="src">Le Monde Informatique · Patrick Brebion · publié le 18/06/2026</span>
-    <h3><a href="https://www.lemondeinformatique.fr/actualites/lireamp-l-autonomie-des-agents-ia-de-codage-multiplie-les-risques-100479.html" target="_blank" rel="noopener">L’autonomie des agents IA de codage multiplie les risques ↗</a></h3>
+    <h3><a href="https://www.lemondeinformatique.fr/actualites/lire-l-autonomie-des-agents-ia-de-codage-multiplie-les-risques-100479.html" target="_blank" rel="noopener">L’autonomie des agents IA de codage multiplie les risques ↗</a></h3>
     <p><strong>Résumé.</strong> L’IA ne sert plus seulement à compléter le code : des « agents » prennent en charge des tâches entières. Les entreprises s’y prennent différemment : Bpifrance automatise beaucoup, BlaBlaCar limite les agents à des tâches bien cadrées avec une relecture humaine. Dans un bulletin du 13 avril 2026, le <strong>CERT-FR</strong> recommande de ne pas déployer d’agents IA autonomes en production, à cause des risques de sécurité. Le coût de ces outils est aussi difficile à prévoir.</p>
     <p><strong>Mon avis.</strong> Cet article relie mes deux catégories de veille : l’IA et la sécurité. En entreprise, je retiens qu’un humain doit garder la main : <strong>revue de code, droits limités, contrôle de ce qui part en production</strong>.</p>
   </article>
@@ -76,7 +76,7 @@
     <p><strong>Mon avis.</strong> Je m’en sers comme liste de contrôle pour mes applications : par exemple, l’authentification (mots de passe hachés avec Argon2) et la conception (un avis n’est publié qu’après validation). Il me reste à ajouter une <strong>limite du nombre d’essais de connexion</strong> et une meilleure journalisation.</p>
   </article>
 
-  <h2 id="fil">Fil d’actualité <em>automatique</em></h2>
+  <h2 id="fil">Les nouveautés <em>du jour</em></h2>
   <p id="fil-maj" style="font-size:.85rem;color:var(--muted)"></p>
   <div class="two-col" id="fil-contenu">
     <div><h3>Intelligence artificielle et développement</h3><ul class="flux" id="fil-ia"></ul></div>
@@ -89,21 +89,25 @@
 (function () {
   var d = window.VEILLE_FLUX;
   var maj = document.getElementById('fil-maj');
+  var limite = Date.now() - 24 * 3600 * 1000;   // seulement les dernières 24 heures
+  var aujourdhui = new Date().toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
   if (!d || !d.mis_a_jour) {
-    maj.textContent = 'Le fil se remplit automatiquement chaque matin une fois le site en ligne.';
+    maj.textContent = 'Les nouveautés du ' + aujourdhui + ' apparaissent ici dès la première mise à jour automatique.';
     return;
   }
-  maj.textContent = 'Dernière mise à jour : ' + new Date(d.mis_a_jour).toLocaleString('fr-FR', { dateStyle: 'long', timeStyle: 'short' });
+  maj.textContent = 'Nouveautés du ' + aujourdhui + ' · articles publiés dans les dernières 24 heures · dernière mise à jour : ' +
+    new Date(d.mis_a_jour).toLocaleString('fr-FR', { dateStyle: 'short', timeStyle: 'short' });
   ['ia', 'cyber'].forEach(function (cle) {
     var ul = document.getElementById('fil-' + cle);
     var cat = d.categories[cle];
-    if (!cat || !cat.articles.length) { ul.innerHTML = '<li>Aucun article pour le moment.</li>'; return; }
-    cat.articles.forEach(function (a) {
+    var frais = (cat ? cat.articles : []).filter(function (a) { return a.date && Date.parse(a.date) >= limite; });
+    if (!frais.length) { ul.innerHTML = '<li>Pas encore de nouvel article aujourd’hui sur ce sujet.</li>'; return; }
+    frais.forEach(function (a) {
       var li = document.createElement('li');
       var lien = document.createElement('a');
       lien.href = a.lien; lien.target = '_blank'; lien.rel = 'noopener'; lien.textContent = a.titre;
       var info = document.createElement('small');
-      info.textContent = a.source + (a.date ? ' · ' + new Date(a.date).toLocaleDateString('fr-FR') : '');
+      info.textContent = a.source + ' · ' + new Date(a.date).toLocaleString('fr-FR', { day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit' });
       li.appendChild(lien); li.appendChild(info); ul.appendChild(li);
     });
   });

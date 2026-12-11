@@ -2,7 +2,7 @@ name: Veille automatique
 
 on:
   schedule:
-    - cron: "0 6 * * *"   # chaque jour vers 7 h (heure de Paris)
+    - cron: "0 */3 * * *"   # toutes les 3 heures
   workflow_dispatch:       # bouton « Run workflow » pour la lancer à la main
 
 permissions:
