@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Motion — landing page animée — Projet · Djaka Sako</title>
+  <meta name="description" content="Une page d’accueil moderne : apparition au défilement, compteurs animés, et respect du réglage « réduire les animations »."/>
+  <meta name="author" content="Djaka Philomène Sako"/>
+  <meta property="og:title" content="Motion — landing page animée — Projet · Djaka Sako"/>
+  <meta property="og:description" content="Une page d’accueil moderne : apparition au défilement, compteurs animés, et respect du réglage « réduire les animations »."/>
+  <link rel="alternate" type="application/rss+xml" title="Veille technologique de Djaka Sako" href="../rss.xml"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700;1,900&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&family=Cormorant+Garamond:ital,wght@0,300;0,600;1,300;1,600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="../assets/css/styles.css"/>
+</head>
+<body>
+<a class="skip-link" href="#contenu">Aller au contenu</a>
+
+<nav id="navbar">
+  <a href="../index.html" class="nav-logo">Djaka Sako</a>
+  <button class="nav-toggle" aria-expanded="false" aria-controls="menu">Menu</button>
+  <ul id="menu">
+    <li><a href="../index.html">Accueil</a></li>
+    <li><a href="../bts-sio.html">BTS SIO</a></li>
+    <li><a href="../projets.html" class="active" aria-current="page">Projets</a></li>
+    <li><a href="../veille.html">Veille</a></li>
+    <li><a href="../tableau-synthese.html">Compétences</a></li>
+    <li><a href="../index.html#contact" class="nav-cta">Me contacter</a></li>
+  </ul>
+</nav>
+
+<header class="page-hero" data-watermark="Motion">
+  <div class="wrap">
+    <div class="breadcrumb"><a href="../index.html">Accueil</a> / <a href="../projets.html">Projets</a></div>
+    <h1>Motion — landing page animée</h1>
+    <p class="lead">TP d’intégration web : mise en page et animations. Une page d’accueil moderne : apparition au défilement, compteurs animés, et respect du réglage « réduire les animations ».</p>
+    <div class="meta-row"><span>📅 avril 2026</span><span>🏫 TP de cours, intégration web</span><a href="https://sakodjakaphilomene-lgtm.github.io/tp-animations-web/" target="_blank" rel="noopener">Voir le site en ligne ↗</a><a href="https://github.com/sakodjakaphilomene-lgtm/tp-animations-web" target="_blank" rel="noopener">Code source ↗</a></div>
+  </div>
+</header>
+<main id="contenu" class="content">
+  <h2>Technologies</h2>
+  <div class="pills"><span class="pill">HTML5</span><span class="pill">CSS Grid / Flexbox</span><span class="pill">JavaScript</span><span class="pill">Accessibilité</span></div>
+
+  <h2>Contexte <em>et besoin</em></h2>
+  <p><strong>Mon rôle :</strong> TP réalisé <strong>seule</strong>.</p>
+  <p>TP d’intégration web : réaliser une page d’accueil moderne et animée, en HTML sémantique, CSS et JavaScript sans bibliothèque.</p>
+  <h2>Ce que <em>j’ai réalisé</em></h2>
+  <ul>
+    <li>Apparition des sections au défilement (<code>IntersectionObserver</code>).</li>
+    <li>Compteurs animés (<code>requestAnimationFrame</code>) et défilement fluide.</li>
+    <li>Animations CSS qui respectent le réglage « réduire les animations » du système (<strong>accessibilité</strong>).</li>
+    <li>Mise en page responsive avec Flexbox et Grid.</li>
+  </ul>
+  <h2>Productions</h2>
+  <figure>
+    <img src="../assets/img/projets/landing-motion.jpg" alt="Page d’accueil animée Motion" loading="lazy"/>
+    <figcaption>Le haut de la page d’accueil « Motion ».</figcaption>
+  </figure>
+  <h2>Bilan</h2>
+  <p>Ce TP m’a appris à animer une page sans gêner les personnes sensibles aux animations, et à organiser proprement HTML, CSS et JavaScript.</p>
+
+  <h2>Compétences <em>mobilisées</em></h2>
+  <h3>Bloc 1 — Support et mise à disposition de services informatiques (épreuve E5)</h3>
+  <div class="pills"><span class="pill b1" title="Développer la présence en ligne de l’organisation">C3 · Développer la présence en ligne de l’organisation</span><span class="pill b1" title="Organiser son développement professionnel">C6 · Organiser son développement professionnel</span></div>
+  <h3>Bloc 2 — Conception et développement d’applications, option SLAM (épreuve E6)</h3>
+  <div class="pills"><span class="pill b2" title="Concevoir et développer une solution applicative">B2.1 · Concevoir et développer une solution applicative</span></div>
+  <h3>Bloc 3 — Cybersécurité des services informatiques (épreuve E7)</h3>
+  <div class="pills"><span class='pill'>Pas de compétence du bloc 3 dans ce projet</span></div>
+<div class="page-nav"><a href="gestionnaire-taches.html">← Gestionnaire de tâches</a><a href="portfolio.html">Ce portfolio →</a></div>
+</main>
+
+<footer>
+  <span>© 2026 Djaka Sako · BTS SIO option SLAM</span>
+  <span><a href="https://github.com/sakodjakaphilomene-lgtm" target="_blank" rel="noopener">GitHub</a> · <a href="https://www.linkedin.com/in/djaka-philomene-sako-3b908239b" target="_blank" rel="noopener">LinkedIn</a> · <a href="../rss.xml">Flux RSS</a></span>
+  <a href="#" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">↑ Haut de page</a>
+</footer>
+
+<script src="../assets/js/main.js"></script>
+</body>
+</html>
