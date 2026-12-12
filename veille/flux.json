@@ -1,9 +1,33 @@
 {
-  "mis_a_jour": "2026-12-11T11:28:04.952649+00:00",
+  "mis_a_jour": "2026-12-12T04:59:03.720557+00:00",
   "categories": {
     "ia": {
       "titre": "Intelligence artificielle et développement",
       "articles": [
+        {
+          "titre": "Risques de l'IA : Dario Amodei critique les dirigeants de Meta et Nvidia",
+          "lien": "https://www.lemondeinformatique.fr/donnees-ia/risques-de-l-ia-dario-amodei-critique-les-dirigeants-de-meta-et-nvidia",
+          "source": "Le Monde Informatique – Données & IA",
+          "date": "2026-12-11T14:13:18+00:00"
+        },
+        {
+          "titre": "L'UE prépare des procédures AI Act contre OpenAI et Anthropic, selon Bloomberg",
+          "lien": "https://www.actuia.com/actualite/lue-prepare-des-procedures-ai-act-contre-openai-et-anthropic-selon-bloomberg/",
+          "source": "ActuIA",
+          "date": "2026-12-11T12:38:00+00:00"
+        },
+        {
+          "titre": "Nscale suspend le chantier du centre de données promis à Anthropic en attendant son financement",
+          "lien": "https://www.actuia.com/actualite/nscale-suspend-le-chantier-du-centre-de-donnees-promis-a-anthropic-en-attendant-son-financement/",
+          "source": "ActuIA",
+          "date": "2026-12-11T12:04:18+00:00"
+        },
+        {
+          "titre": "Le DMA impose à AWS et Azure des règles sur les données de leurs clients",
+          "lien": "https://www.actuia.com/actualite/le-dma-impose-a-aws-et-azure-des-regles-sur-les-donnees-de-leurs-clients/",
+          "source": "ActuIA",
+          "date": "2026-12-11T11:54:00+00:00"
+        },
         {
           "titre": "Nvidia énumère les sujets des enquêtes de la SEC et de la Justice",
           "lien": "https://www.actuia.com/actualite/nvidia-enumere-les-sujets-des-enquetes-de-la-sec-et-de-la-justice/",
@@ -39,36 +63,30 @@
           "lien": "https://www.lemondeinformatique.fr/donnees-ia/databricks-decline-genie-pour-les-metiers-de-la-banque-et-de-l-assurance",
           "source": "Le Monde Informatique – Données & IA",
           "date": "2026-12-11T09:01:08+00:00"
-        },
-        {
-          "titre": "Le réseau texan écarte 18 grands projets après l'audit des centres de données",
-          "lien": "https://www.actuia.com/actualite/le-reseau-texan-ecarte-18-grands-projets-apres-laudit-des-centres-de-donnees/",
-          "source": "ActuIA",
-          "date": "2026-12-11T08:38:47+00:00"
-        },
-        {
-          "titre": "WSP-Harness aide une IA à corriger un autre modèle en réécrivant directement ses poids",
-          "lien": "https://www.actuia.com/actualite/wsp-harness-aide-une-ia-a-corriger-un-autre-modele-en-reecrivant-directement-ses-poids/",
-          "source": "ActuIA",
-          "date": "2026-12-10T20:16:33+00:00"
-        },
-        {
-          "titre": "Datacenters IA : le MIT mesure une pollution 19 fois supérieure aux niveaux attendus",
-          "lien": "https://www.lemondeinformatique.fr/donnees-ia/datacenters-ia-le-mit-mesure-une-pollution-19-fois-superieure-aux-niveaux-attendus",
-          "source": "Le Monde Informatique – Données & IA",
-          "date": "2026-12-10T14:41:46+00:00"
-        },
-        {
-          "titre": "Meta FAIR reconstruit l'image, le son et les dialogues de films à partir de l'IRM",
-          "lien": "https://www.actuia.com/actualite/meta-fair-reconstruit-limage-le-son-et-les-dialogues-de-films-a-partir-de-lirm/",
-          "source": "ActuIA",
-          "date": "2026-12-10T14:15:00+00:00"
         }
       ]
     },
     "cyber": {
       "titre": "Cybersécurité des applications web",
       "articles": [
+        {
+          "titre": "NIS 2 et DORA : un accord parlementaire débloque la transposition française",
+          "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/nis-2-et-dora-un-accord-parlementaire-debloque-la-transposition-francaise",
+          "source": "Le Monde Informatique – Cybersécurité & Conformité",
+          "date": "2026-12-11T14:58:19+00:00"
+        },
+        {
+          "titre": "h2oodwink : une faille critique dans HTTP/2 permet de prendre le contrôle des serveurs Apache",
+          "lien": "https://www.it-connect.fr/h2oodwink-faille-apache-cve-2026-137827/",
+          "source": "IT-Connect",
+          "date": "2026-12-11T14:27:05+00:00"
+        },
+        {
+          "titre": "Microsoft publie un correctif d'urgence pour une faille exploitée dans IIS",
+          "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-publie-un-correctif-d-urgence-pour-une-faille-exploitee-dans-iis",
+          "source": "Le Monde Informatique – Cybersécurité & Conformité",
+          "date": "2026-12-11T13:52:02+00:00"
+        },
         {
           "titre": "Télémétrie industrielle : Flare révèle des milliers d'équipements exposés sur Internet",
           "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/telemetrie-industrielle-flare-revele-des-milliers-d-equipements-exposes-sur-internet",
@@ -98,18 +116,6 @@
           "lien": "https://www.it-connect.fr/cve-2026-105519-iis-faille-zero-day-correctif-urgence/",
           "source": "IT-Connect",
           "date": "2026-12-11T07:10:05+00:00"
-        },
-        {
-          "titre": "UserLock : MFA sur Windows et contrôle des sessions Active Directory",
-          "lien": "https://www.it-connect.fr/userlock-mfa-sessions-active-directory/",
-          "source": "IT-Connect",
-          "date": "2026-12-10T17:00:00+00:00"
-        },
-        {
-          "titre": "Cyberattaques contre le fisc : la CNIL dénonce les faiblesses de Bercy",
-          "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-contre-le-fisc-la-cnil-denonce-les-faiblesses-de-bercy",
-          "source": "Le Monde Informatique – Cybersécurité & Conformité",
-          "date": "2026-12-10T15:18:32+00:00"
         }
       ]
     }
