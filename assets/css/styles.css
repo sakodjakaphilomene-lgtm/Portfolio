@@ -816,6 +816,7 @@
     .content p, .content li { font-size:1rem; line-height:1.8; color:#3d3029; }
     .content ul, .content ol { padding-left:1.3rem; margin:.6rem 0 1rem; }
     .content a { color:var(--burgundy); }
+    .content a.btn-bourg, .content a.btn-bourg:hover { color:var(--cream); }
     .content strong { font-weight:500; color:var(--charcoal); }
     .two-col { display:grid; grid-template-columns:1fr 1fr; gap:2rem; }
     .box { background:var(--cream); border-left:3px solid var(--burgundy); padding:1.4rem 1.6rem; margin:1.2rem 0; }

@@ -34,79 +34,130 @@
     <div class="breadcrumb"><a href="../index.html">Accueil</a> / <a href="../projets.html">Projets</a></div>
     <h1>Avis MyDigitalSchool</h1>
     <p class="lead">Une application complète d’avis : front + API + base de données. Les étudiants créent un compte, déposent un avis sur l’école, et chaque avis est validé avant d’être publié.</p>
-    <div class="meta-row"><span>📅 avril à juillet 2026</span><span>🏫 Projet de cours, MyDigitalSchool</span><a href="https://front-avis-mydigitalschool.vercel.app" target="_blank" rel="noopener">Voir le site en ligne ↗</a><a href="https://github.com/sakodjakaphilomene-lgtm/api-avis-mydigitalschool" target="_blank" rel="noopener">Code source ↗</a><a href="https://github.com/sakodjakaphilomene-lgtm/front-avis-mydigitalschool" target="_blank" rel="noopener">Code du front ↗</a></div>
+    <div class="meta-row"><span>📅 avril à juillet 2026, refonte décembre 2026</span><span>🏫 Projet de cours, MyDigitalSchool</span><a href="https://front-avis-mydigitalschool.vercel.app" target="_blank" rel="noopener">Voir le site en ligne ↗</a><a href="https://api-avis-mydigitalschool-h82z.vercel.app/docs" target="_blank" rel="noopener">Documentation de l’API ↗</a><a href="https://github.com/sakodjakaphilomene-lgtm/api-avis-mydigitalschool" target="_blank" rel="noopener">Code source ↗</a><a href="https://github.com/sakodjakaphilomene-lgtm/front-avis-mydigitalschool" target="_blank" rel="noopener">Code du front ↗</a></div>
   </div>
 </header>
 <main id="contenu" class="content">
+  <div class="cta-row" style="display:flex;flex-wrap:wrap;gap:.8rem;margin:0 0 1.6rem">
+    <a class="btn-bourg" href="https://front-avis-mydigitalschool.vercel.app" target="_blank" rel="noopener">▶ Ouvrir le site Avis MDS</a>
+    <a class="btn-outline" href="https://api-avis-mydigitalschool-h82z.vercel.app/docs" target="_blank" rel="noopener">Documentation de l’API ↗</a>
+  </div>
+  <p><strong>Pour tester :</strong> compte étudiant de démonstration <code>etudiant@avis-mds.fr</code> / <code>Etudiant1234</code>, ou créez votre propre compte en 30 secondes.</p>
+
   <h2>Technologies</h2>
-  <div class="pills"><span class="pill">Node.js</span><span class="pill">Express 5</span><span class="pill">Prisma</span><span class="pill">PostgreSQL</span><span class="pill">Argon2</span><span class="pill">Next.js</span><span class="pill">Tailwind CSS</span><span class="pill">Vercel</span></div>
+  <div class="pills"><span class="pill">Node.js</span><span class="pill">Express 5</span><span class="pill">Prisma</span><span class="pill">PostgreSQL (Neon)</span><span class="pill">Argon2</span><span class="pill">JWT</span><span class="pill">Next.js 16</span><span class="pill">React 19</span><span class="pill">Tailwind CSS 4</span><span class="pill">Jest</span><span class="pill">GitHub Actions</span><span class="pill">Vercel</span></div>
 
   <h2>Contexte <em>et besoin</em></h2>
-  <p>L’école veut recueillir les avis de ses étudiants et les afficher en ligne, <strong>sans publier n’importe quoi</strong> : chaque avis doit être validé avant d’apparaître. C’est une application en deux parties : une <strong>API</strong> (le serveur et la base de données) et un <strong>front</strong> (le site que voient les utilisateurs).</p>
-  <p><strong>Mon rôle :</strong> projet réalisé <strong>seule</strong>, de la conception à la mise en ligne.</p>
+  <p>L’école veut recueillir les avis de ses étudiants et les afficher en ligne, <strong>sans publier n’importe quoi</strong> : chaque avis doit être relu et validé avant d’apparaître. C’est une application en deux parties : une <strong>API</strong> (le serveur et la base de données) et un <strong>front</strong> (le site que voient les utilisateurs).</p>
+  <p><strong>Mon rôle :</strong> projet réalisé <strong>seule</strong>, de la conception à la mise en ligne. Première version en cours (avril à juillet 2026), puis <strong>refonte complète en décembre 2026</strong> : sécurité des comptes, rôles, modération, tests automatiques et nouvelle interface.</p>
 
   <h2>Ce que <em>j’ai réalisé</em></h2>
   <ul>
-    <li><strong>API REST</strong> avec Node.js et Express : lire, ajouter, modifier, supprimer un avis, et <strong>autoriser</strong> un avis avant publication.</li>
-    <li><strong>Comptes utilisateurs</strong> : inscription, connexion, mot de passe oublié avec envoi d’un e-mail (Nodemailer), puis réinitialisation.</li>
-    <li><strong>Base de données PostgreSQL</strong> gérée avec Prisma (modèle, migrations).</li>
-    <li><strong>Mots de passe chiffrés avec Argon2</strong> : ils ne sont jamais stockés en clair.</li>
-    <li><strong>Contrôles avant chaque route</strong> (middlewares) : champs obligatoires, e-mail présent, etc.</li>
-    <li><strong>Front Next.js</strong> responsive, déployé sur Vercel.</li>
+    <li><strong>Trois profils</strong> : le visiteur lit les avis publiés ; l’étudiant connecté dépose, modifie et supprime ses propres avis ; l’administrateur valide ou retire les avis (modération).</li>
+    <li><strong>API REST</strong> avec Node.js et Express 5, documentée avec OpenAPI (page <code>/docs</code>).</li>
+    <li><strong>Comptes sécurisés</strong> : inscription, connexion avec un jeton <strong>JWT</strong> valable 2 heures, mot de passe oublié avec un lien à usage unique valable 30 minutes envoyé par e-mail (Nodemailer).</li>
+    <li><strong>Base de données PostgreSQL</strong> gérée avec Prisma (3 tables, migrations versionnées), hébergée chez Neon.</li>
+    <li><strong>Front Next.js</strong> : note moyenne, répartition des étoiles, filtre par formation, tri, espace « Mes avis », espace de modération, version mobile.</li>
+    <li><strong>24 tests automatiques</strong> (Jest + Supertest) lancés par GitHub Actions à chaque modification, et mise en ligne automatique sur Vercel.</li>
   </ul>
 
   <h2>Productions</h2>
+  <figure>
+    <img src="../assets/img/projets/avis-mds.jpg" alt="Page d’accueil d’Avis MDS : note moyenne, répartition des étoiles et liste des avis" loading="lazy"/>
+    <figcaption>Accueil : la note moyenne, la répartition des étoiles et les avis publiés, avec filtre par formation et tri (données de test).</figcaption>
+  </figure>
+  <figure>
+    <img src="../assets/img/projets/avis-mds-nouvel-avis.jpg" alt="Formulaire pour donner son avis : note en étoiles, formation et commentaire" loading="lazy"/>
+    <figcaption>Donner son avis : l’étudiant connecté choisit une note, sa formation et écrit son commentaire. L’avis part en relecture.</figcaption>
+  </figure>
+  <figure>
+    <img src="../assets/img/projets/avis-mds-moderation.jpg" alt="Espace de modération : avis en attente avec les boutons Publier, Modifier, Supprimer" loading="lazy"/>
+    <figcaption>Modération (administrateur) : les avis en attente sont publiés, modifiés ou supprimés avant d’apparaître sur le site.</figcaption>
+  </figure>
+  <figure>
+    <img src="../assets/img/projets/avis-mds-mes-avis.jpg" alt="Espace Mes avis : l’étudiant voit l’état de ses avis" loading="lazy"/>
+    <figcaption>« Mes avis » : l’étudiant suit l’état de ses avis (en attente ou publié) et peut les modifier.</figcaption>
+  </figure>
+
+  <h3>Architecture</h3>
+<pre><code>Navigateur  ──►  Front Next.js (Vercel)  ──►  API Express (Vercel)  ──►  PostgreSQL (Neon)
+                  pages, formulaires           contrôles, JWT, rôles        Prisma (migrations)
+                                               └─► e-mails (Nodemailer)</code></pre>
+
   <h3>Modèle de données (Prisma)</h3>
-<pre><code>model Review {
-  id          Int      @id @default(autoincrement())
-  name        String
-  date        DateTime
-  rating      Int
-  description String
-  approved    Boolean  @default(false)   // un avis n'est visible qu'une fois validé
-  createdAt   DateTime @default(now())
-  updatedAt   DateTime @updatedAt
-}
+<pre><code>enum Role { USER  ADMIN }
 
 model User {
-  id        Int      @id @default(autoincrement())
-  email     String   @unique
-  password  String                       // empreinte Argon2, jamais le mot de passe
-  createdAt DateTime @default(now())
+  id       Int      @id @default(autoincrement())
+  name     String
+  email    String   @unique
+  password String                    // empreinte Argon2, jamais le mot de passe
+  role     Role     @default(USER)
+  reviews  Review[]
+}
+
+model Review {
+  id          Int      @id @default(autoincrement())
+  rating      Int                     // 1 à 5
+  formation   String?
+  description String
+  approved    Boolean  @default(false) // visible seulement une fois validé
+  user        User?    @relation(fields: [userId], references: [id], onDelete: SetNull)
+  userId      Int?
+}
+
+model PasswordResetToken {           // lien « mot de passe oublié »
+  tokenHash String   @unique         // empreinte SHA-256, pas le jeton
+  expiresAt DateTime                 // 30 minutes
+  usedAt    DateTime?                // usage unique
 }</code></pre>
+
   <h3>Routes de l’API</h3>
   <div class="table-scroll"><table class="grid">
-    <thead><tr><th>Méthode</th><th>Route</th><th>Rôle</th></tr></thead>
+    <thead><tr><th>Méthode</th><th>Route</th><th>Qui</th><th>Rôle</th></tr></thead>
     <tbody>
-      <tr><td>GET</td><td><code>/avis</code></td><td>liste des avis</td></tr>
-      <tr><td>POST</td><td><code>/add/avis</code></td><td>ajouter un avis</td></tr>
-      <tr><td>PUT</td><td><code>/autoriser/avis/:id</code></td><td>valider un avis avant publication</td></tr>
-      <tr><td>DELETE</td><td><code>/avis/:id</code></td><td>supprimer un avis</td></tr>
-      <tr><td>POST</td><td><code>/register</code>, <code>/login</code></td><td>inscription, connexion</td></tr>
-      <tr><td>POST</td><td><code>/forgot-password</code>, <code>/reset-password</code></td><td>mot de passe oublié</td></tr>
+      <tr><td>POST</td><td><code>/register</code>, <code>/login</code></td><td>tout le monde</td><td>inscription, connexion (renvoie un jeton)</td></tr>
+      <tr><td>POST</td><td><code>/forgot-password</code>, <code>/reset-password</code></td><td>tout le monde</td><td>mot de passe oublié</td></tr>
+      <tr><td>GET</td><td><code>/avis</code>, <code>/avis/:id</code></td><td>tout le monde</td><td>avis publiés et statistiques</td></tr>
+      <tr><td>POST</td><td><code>/avis</code></td><td>connecté</td><td>déposer un avis (en attente)</td></tr>
+      <tr><td>PUT / DELETE</td><td><code>/avis/:id</code></td><td>auteur ou admin</td><td>modifier, supprimer</td></tr>
+      <tr><td>GET</td><td><code>/mes-avis</code></td><td>connecté</td><td>mes avis et leur état</td></tr>
+      <tr><td>GET</td><td><code>/admin/avis</code></td><td>admin</td><td>tous les avis</td></tr>
+      <tr><td>PUT</td><td><code>/admin/avis/:id/valider</code>, <code>/refuser</code></td><td>admin</td><td>modération</td></tr>
     </tbody>
   </table></div>
-  <h3>Extrait de code : inscription avec mot de passe chiffré</h3>
-<pre><code>const existingUser = await prisma.user.findUnique({ where: { email } })
-if (existingUser) {
-  return res.status(400).json({ error: "Cet email existe déjà" })
+
+  <h3>Extrait de code : seul l’administrateur peut modérer</h3>
+<pre><code>// middleware/auth.middleware.js
+const requireAuth = (req, res, next) => {
+  const [type, token] = (req.headers.authorization || '').split(' ')
+  if (type !== 'Bearer' || !token) return next(httpError(401, 'Connexion requise'))
+  try {
+    const payload = verifyToken(token)            // JWT signé, valable 2 h
+    req.user = { id: Number(payload.sub), role: payload.role }
+    next()
+  } catch {
+    next(httpError(401, 'Session expirée, reconnectez-vous'))
+  }
 }
-const hashedPassword = await hashPassword(password)   // Argon2
-const user = await prisma.user.create({
-  data: { email, password: hashedPassword }
-})</code></pre>
+const requireAdmin = (req, res, next) =>
+  req.user?.role === 'ADMIN' ? next() : next(httpError(403, 'Réservé aux administrateurs'))
+
+router.put('/admin/avis/:id/valider', requireAuth, requireAdmin, validateId, approve)</code></pre>
   <p>Code : <a href="https://github.com/sakodjakaphilomene-lgtm/api-avis-mydigitalschool" target="_blank" rel="noopener">API</a> · <a href="https://github.com/sakodjakaphilomene-lgtm/front-avis-mydigitalschool" target="_blank" rel="noopener">front</a>.</p>
 
   <h2>Sécurité <em>(lien avec le bloc 3)</em></h2>
   <ul>
-    <li><strong>Mots de passe</strong> : hachage Argon2, recommandé par l’OWASP.</li>
-    <li><strong>Données personnelles</strong> : on ne stocke que l’e-mail et l’empreinte du mot de passe (minimisation, RGPD).</li>
-    <li><strong>Contrôle des entrées</strong> : chaque route vérifie les champs avant d’agir ; Prisma protège des injections SQL.</li>
-    <li><strong>Ce que j’améliorerais</strong> : la route « mot de passe oublié » répond « Utilisateur introuvable » quand l’e-mail n’existe pas, ce qui permet de deviner qui est inscrit. Il vaudrait mieux toujours répondre « Si ce compte existe, un e-mail a été envoyé ». J’ajouterais aussi un jeton à durée limitée dans le lien, et une limite du nombre d’essais de connexion.</li>
+    <li><strong>Mots de passe</strong> : hachage Argon2 (recommandé par l’OWASP), au moins 8 caractères avec une lettre et un chiffre.</li>
+    <li><strong>Droits</strong> : jeton JWT signé, rôles USER / ADMIN vérifiés côté serveur ; un étudiant ne peut modifier que ses propres avis.</li>
+    <li><strong>Mot de passe oublié</strong> : même réponse que le compte existe ou non (on ne peut pas deviner qui est inscrit), lien aléatoire à usage unique valable 30 minutes, stocké sous forme d’empreinte.</li>
+    <li><strong>Attaques par force brute</strong> : 20 essais de connexion maximum par quart d’heure (express-rate-limit).</li>
+    <li><strong>Protection du serveur</strong> : en-têtes de sécurité (Helmet), CORS limité au site officiel, taille des requêtes limitée, toutes les entrées vérifiées ; Prisma protège des injections SQL.</li>
+    <li><strong>Données personnelles (RGPD)</strong> : seulement le prénom, l’e-mail et l’empreinte du mot de passe ; aucun secret dans le code (variables d’environnement).</li>
   </ul>
 
   <h2>Bilan</h2>
-  <p>Ce projet m’a fait construire une application de bout en bout : base de données, API, sécurité des comptes et interface. Il montre aussi le travail de validation des contenus avant publication, qui protège l’image de l’école en ligne.</p>
+  <p>Ce projet m’a fait construire une application de bout en bout : base de données, API, sécurité des comptes, interface, tests et mise en ligne. La refonte m’a appris à <strong>auditer mon propre code</strong>, à corriger des failles de sécurité et à faire évoluer une application déjà en ligne sans perdre les données. Pistes suivantes : notifications par e-mail lors de la validation d’un avis, réponses de l’école aux avis.</p>
 
   <h2>Compétences <em>mobilisées</em></h2>
   <h3>Bloc 1 — Support et mise à disposition de services informatiques (épreuve E5)</h3>
