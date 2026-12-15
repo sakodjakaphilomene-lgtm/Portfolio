@@ -36,7 +36,7 @@ CATEGORIES = {
     },
 }
 PAR_CATEGORIE = 10
-FRAICHEUR = timedelta(hours=24)  # on ne garde que les articles des dernières 24 heures
+FRAICHEUR = timedelta(days=7)  # jamais d’article de plus d’une semaine
 DOSSIER = Path(__file__).resolve().parent.parent / "veille"
 
 

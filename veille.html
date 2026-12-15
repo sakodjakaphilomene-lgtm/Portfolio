@@ -33,15 +33,15 @@
   <div class="wrap">
     <div class="breadcrumb"><a href="index.html">Accueil</a></div>
     <h1>Veille <em>technologique.</em></h1>
-    <p class="lead">Deux sujets que je suis régulièrement, deux articles commentés par sujet, et les nouveautés du jour, mises à jour automatiquement grâce aux flux RSS.</p>
-    <div class="meta-row"><a href="#fil">Les nouveautés du jour ↓</a><a href="rss.xml">Mon flux RSS</a></div>
+    <p class="lead">Deux sujets que je suis régulièrement, deux articles récents commentés par sujet, et un fil d’actualité qui se met à jour tout seul grâce aux flux RSS.</p>
+    <div class="meta-row"><a href="#fil">Le fil d’actualité ↓</a><a href="rss.xml">Mon flux RSS</a></div>
   </div>
 </header>
 <main id="contenu" class="content">
   <h2>Ma <em>méthode</em></h2>
   <ul>
     <li><strong>Flux RSS</strong> : un flux RSS est une adresse qui liste les derniers articles d’un site. Je m’abonne aux flux de sources fiables (Le Monde Informatique, ActuIA, IT-Connect…) dans un lecteur de flux, et je les lis chaque semaine.</li>
-    <li><strong>Nouveautés du jour</strong> : en bas de cette page, un petit programme (GitHub Actions) relit ces flux <strong>toutes les 3 heures</strong> et n’affiche que les articles <strong>publiés dans les dernières 24 heures</strong>. Aucun vieil article : chaque jour, la liste est neuve.</li>
+    <li><strong>Fil d’actualité</strong> : en bas de cette page, les derniers articles de ces sources s’affichent <strong>en direct</strong>, à chaque visite, du plus récent au plus ancien. Un petit programme (GitHub Actions) en garde aussi une copie toutes les heures, pour que la page fonctionne même sans connexion.</li>
     <li><strong>Sélection et synthèse</strong> : je garde les articles les plus utiles, je les résume avec mes mots et je note ce que j’en retiens pour mes projets.</li>
     <li><strong>Partage</strong> : mes articles commentés sont publiés dans <a href="rss.xml">mon propre flux RSS</a>, et je relaie les plus intéressants sur LinkedIn.</li>
   </ul>
@@ -49,34 +49,34 @@
   <p>Pourquoi ce sujet : l’IA change la façon de coder. Je veux savoir ce qu’elle apporte vraiment, et ce qu’elle ne remplace pas.</p>
 
   <article class="article reveal">
-    <span class="src">Le Monde Informatique · publié le 23/07/2025</span>
-    <h3><a href="https://www.lemondeinformatique.fr/actualites/lire-des-developpeurs-au-final-plus-lents-avec-la-genai-97502.html" target="_blank" rel="noopener">Des développeurs au final plus lents avec la GenAI ↗</a></h3>
-    <p><strong>Résumé.</strong> Une étude du laboratoire METR a suivi 16 développeurs expérimentés travaillant sur leurs propres projets. Ils pensaient gagner 24 % de temps grâce à l’IA générative, et même après coup ils estimaient en avoir gagné 20 %. En réalité, leurs tâches ont pris <strong>19 % de temps en plus</strong> : il fallait écrire les consignes, relire le code proposé et corriger ses erreurs, parfois des failles de sécurité.</p>
-    <p><strong>Mon avis.</strong> L’IA ne remplace pas la compréhension du code. Pour moi, c’est une raison de bien apprendre les bases et de <strong>toujours relire et tester</strong> ce qu’un assistant propose, comme je le fais avec les tests unitaires de la Carte Essence.</p>
+    <span class="src">Le Monde Informatique · Mohamed Ali Souissi · publié le 15/12/2026</span>
+    <h3><a href="https://www.lemondeinformatique.fr/donnees-ia/deepseek-v4-1-flash-progresse-dans-la-programmation-et-l-ia-agentique" target="_blank" rel="noopener">DeepSeek V4.1 Flash progresse dans la programmation et l’IA agentique ↗</a></h3>
+    <p><strong>Résumé.</strong> Le 14 décembre 2026, l’entreprise chinoise DeepSeek a sorti une nouvelle version de son modèle d’IA à poids ouverts. Il sait maintenant lancer <strong>plusieurs actions en même temps</strong> (appels d’outils en parallèle), ce qui accélère les tâches de programmation et le pilotage d’applications. Sur certains tests, il se rapproche des modèles d’OpenAI et d’Anthropic, sans augmenter le prix de son API. Le journaliste rappelle que ces chiffres viennent de DeepSeek lui-même et doivent être lus avec prudence.</p>
+    <p><strong>Mon avis.</strong> La concurrence entre les modèles va très vite, et les outils de code évoluent tous les mois. Je retiens surtout la fin de l’article : en entreprise, un agent IA doit avoir des <strong>droits limités</strong>, ses actions doivent être <strong>enregistrées</strong> et un humain doit <strong>valider</strong> les opérations sensibles. C’est la même logique que la relecture et les tests que je fais sur mes projets.</p>
   </article>
   <article class="article reveal">
-    <span class="src">Le Monde Informatique · Patrick Brebion · publié le 18/06/2026</span>
-    <h3><a href="https://www.lemondeinformatique.fr/actualites/lire-l-autonomie-des-agents-ia-de-codage-multiplie-les-risques-100479.html" target="_blank" rel="noopener">L’autonomie des agents IA de codage multiplie les risques ↗</a></h3>
-    <p><strong>Résumé.</strong> L’IA ne sert plus seulement à compléter le code : des « agents » prennent en charge des tâches entières. Les entreprises s’y prennent différemment : Bpifrance automatise beaucoup, BlaBlaCar limite les agents à des tâches bien cadrées avec une relecture humaine. Dans un bulletin du 13 avril 2026, le <strong>CERT-FR</strong> recommande de ne pas déployer d’agents IA autonomes en production, à cause des risques de sécurité. Le coût de ces outils est aussi difficile à prévoir.</p>
-    <p><strong>Mon avis.</strong> Cet article relie mes deux catégories de veille : l’IA et la sécurité. En entreprise, je retiens qu’un humain doit garder la main : <strong>revue de code, droits limités, contrôle de ce qui part en production</strong>.</p>
+    <span class="src">Le Monde Informatique · Louise Costa · publié le 15/12/2026</span>
+    <h3><a href="https://www.lemondeinformatique.fr/donnees-ia/cloudflare-veut-rapprocher-ses-infrastructures-des-entreprises-pour-faire-tourner-les-agents-ia" target="_blank" rel="noopener">Cloudflare veut rapprocher ses infrastructures des entreprises pour faire tourner les agents IA ↗</a></h3>
+    <p><strong>Résumé.</strong> Cloudflare lance <strong>Cloudflare Everywhere</strong> : les grandes entreprises pourront faire tourner une partie de sa plateforme dans leurs propres serveurs. Selon Cloudflare, les agents IA utilisent beaucoup de processeurs (CPU) pour exécuter du code et appeler des API, et il n’y en aura pas assez pour des milliards d’agents. Plutôt que de donner une machine virtuelle ou un conteneur à chaque agent, Cloudflare mise sur ses outils <strong>serverless</strong> (Workers), plus légers, qui démarrent et s’arrêtent vite.</p>
+    <p><strong>Mon avis.</strong> L’IA ne se résume pas au modèle : il faut aussi des serveurs pour la faire tourner, et ça coûte cher (environ 110 000 dollars par serveur selon l’article). Mes sites sont déjà hébergés en serverless (Vercel, GitHub Pages) : je comprends mieux pourquoi ce mode d’hébergement est économique, et pourquoi le <strong>choix de l’infrastructure</strong> fait partie d’un projet.</p>
   </article>
   <h2>Cybersécurité <em>des applications web</em></h2>
   <p>Pourquoi ce sujet : en option SLAM, la sécurité commence dès l’écriture du code. C’est aussi le programme du bloc 3 (épreuve E7).</p>
 
   <article class="article reveal">
-    <span class="src">IT-Connect · Mickael Dorigny · publié le 25/11/2025</span>
-    <h3><a href="https://www.it-connect.fr/decouverte-du-nouveau-owasp-top-10-2025/" target="_blank" rel="noopener">Découverte du nouveau OWASP Top 10 (2025) ↗</a></h3>
-    <p><strong>Résumé.</strong> L’OWASP, la référence mondiale de la sécurité des applications web, a publié la nouvelle version de son classement des 10 risques principaux. Par rapport à 2021, des catégories sont fusionnées (les attaques SSRF rejoignent le « contrôle d’accès défaillant ») et <strong>deux nouvelles catégories</strong> apparaissent : la mauvaise gestion des erreurs et des cas exceptionnels, et les défaillances de la chaîne d’approvisionnement logicielle (les bibliothèques et dépendances qu’on utilise).</p>
-    <p><strong>Mon avis.</strong> Ce classement est directement utile pour mes projets. Dans l’API Avis MyDigitalSchool, je gère les erreurs de chaque route et j’utilise des dépendances npm : je dois donc <strong>surveiller leurs mises à jour</strong> (<code>npm audit</code>) et ne jamais renvoyer de message d’erreur qui donne trop d’informations.</p>
+    <span class="src">IT-Connect · Florian Burnel · publié le 15/12/2026</span>
+    <h3><a href="https://www.it-connect.fr/faille-vite-cve-2026-140097-porte-derobee-claude-code/" target="_blank" rel="noopener">Faille Vite (CVE-2026-140097) : une porte dérobée cible les accès Claude Code et Codex ↗</a></h3>
+    <p><strong>Résumé.</strong> Vite est un outil très utilisé pour développer des applications web en JavaScript. Une faille critique (note 9,1 sur 10) permet, avec une simple requête et <strong>sans être connecté</strong>, d’exécuter du code sur le serveur de développement quand il est accessible depuis le réseau. Des pirates l’utilisent depuis début décembre pour installer une porte dérobée qui vole les secrets : fichiers <code>.env</code>, clés SSH et accès aux assistants de code IA. La solution : <strong>mettre Vite à jour</strong> et changer tous les secrets exposés.</p>
+    <p><strong>Mon avis.</strong> Cette attaque montre que les outils du développeur sont aussi une cible. Je retiens trois règles pour mes projets : <strong>mettre à jour les dépendances</strong> (<code>npm audit</code>), ne jamais exposer un serveur de développement sur Internet, et ne jamais mettre de mot de passe ou de clé dans le code (fichier <code>.env</code> non publié sur GitHub). C’est le risque « chaîne d’approvisionnement logicielle » de l’OWASP Top 10.</p>
   </article>
   <article class="article reveal">
-    <span class="src">eSecurity Planet · Ken Underhill · publié le 07/11/2025</span>
-    <h3><a href="https://www.esecurityplanet.com/fr/threats/owasp-top-10-2025-est-publie-les-nouveautes-de-la-securite-des-applications-web/" target="_blank" rel="noopener">OWASP Top 10 2025 est publié : les nouveautés de la sécurité des applications web ↗</a></h3>
-    <p><strong>Résumé.</strong> L’article présente la liste complète 2025 : contrôle d’accès, mauvaises configurations, défaillances cryptographiques, injection, conception non sécurisée, authentification, journalisation… Le but de cette version est de <strong>traiter les causes des failles</strong> plutôt que leurs symptômes. La communauté a pu donner son avis jusqu’au 20 novembre 2025 avant la version finale.</p>
-    <p><strong>Mon avis.</strong> Je m’en sers comme liste de contrôle pour mes applications : par exemple, l’authentification (mots de passe hachés avec Argon2) et la conception (un avis n’est publié qu’après validation). Il me reste à ajouter une <strong>limite du nombre d’essais de connexion</strong> et une meilleure journalisation.</p>
+    <span class="src">Le Monde Informatique · Elgodjam Hanna · publié le 15/12/2026</span>
+    <h3><a href="https://www.lemondeinformatique.fr/cybersecurite-conformite/ilovepdf-victime-d-une-fuite-de-donnees-apres-une-intrusion" target="_blank" rel="noopener">iLovePDF victime d’une fuite de données après une intrusion ↗</a></h3>
+    <p><strong>Résumé.</strong> Le site iLovePDF (fusionner, convertir des PDF) a détecté le 3 décembre 2026 une intrusion dans une partie de ses systèmes. Les noms, prénoms et adresses e-mail de certains utilisateurs ont pu être copiés ; selon l’entreprise, les documents, mots de passe et données de paiement n’ont pas été touchés. Le site a isolé le système concerné, prévenu les autorités et averti ses utilisateurs. Le risque principal : des <strong>e-mails d’hameçonnage</strong> plus crédibles au nom d’iLovePDF.</p>
+    <p><strong>Mon avis.</strong> Même un nom et un e-mail sont des données personnelles à protéger (RGPD). Dans l’API Avis MyDigitalSchool, je ne garde que les données utiles et les mots de passe sont hachés avec Argon2 : s’ils fuient, ils restent illisibles. Je retiens aussi la bonne réaction après une attaque : <strong>détecter, isoler, prévenir</strong> les personnes et les autorités.</p>
   </article>
 
-  <h2 id="fil">Les nouveautés <em>du jour</em></h2>
+  <h2 id="fil">Le fil <em>d’actualité</em></h2>
   <p id="fil-maj" style="font-size:.85rem;color:var(--muted)"></p>
   <div class="two-col" id="fil-contenu">
     <div><h3>Intelligence artificielle et développement</h3><ul class="flux" id="fil-ia"></ul></div>
@@ -86,7 +86,7 @@
 </main>
 <script src="veille/flux.js"></script>
 <script>
-// Veille du jour : les articles sont lus EN DIRECT à chaque visite (service gratuit rss2json).
+// Fil d’actualité : les articles sont lus EN DIRECT à chaque visite (service gratuit rss2json).
 // Si ce service ne répond pas (ou si la page est ouverte depuis la clé USB sans internet),
 // on affiche la copie enregistrée par le robot GitHub (veille/flux.js).
 (function () {
@@ -103,17 +103,16 @@
   };
   var PAR_CATEGORIE = 10;
   var maj = document.getElementById('fil-maj');
-  var limite = Date.now() - 24 * 3600 * 1000;   // seulement les dernières 24 heures
-  var aujourdhui = new Date().toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
+  var limite = Date.now() - 7 * 24 * 3600 * 1000;   // jamais d’article de plus d’une semaine
 
   function afficher(categories, quand) {
-    maj.textContent = 'Nouveautés du ' + aujourdhui + ' · articles publiés dans les dernières 24 heures · mis à jour : ' +
+    maj.textContent = 'Les articles les plus récents, du plus nouveau au plus ancien · mis à jour le ' +
       new Date(quand).toLocaleString('fr-FR', { dateStyle: 'short', timeStyle: 'short' });
     ['ia', 'cyber'].forEach(function (cle) {
       var ul = document.getElementById('fil-' + cle);
       ul.innerHTML = '';
       var frais = (categories[cle] || []).filter(function (a) { return a.date && Date.parse(a.date) >= limite; });
-      if (!frais.length) { ul.innerHTML = '<li>Pas encore de nouvel article aujourd’hui sur ce sujet.</li>'; return; }
+      if (!frais.length) { ul.innerHTML = '<li>Connexion nécessaire pour afficher les derniers articles.</li>'; return; }
       frais.slice(0, PAR_CATEGORIE).forEach(function (a) {
         var li = document.createElement('li');
         var lien = document.createElement('a');
@@ -128,7 +127,7 @@
   function copieEnregistree() {
     var d = window.VEILLE_FLUX;
     if (!d || !d.mis_a_jour) {
-      maj.textContent = 'Les nouveautés du ' + aujourdhui + ' apparaissent ici dès la première mise à jour automatique.';
+      maj.textContent = 'Les derniers articles s’affichent ici quand la page est connectée à Internet.';
       return;
     }
     var cats = {};
