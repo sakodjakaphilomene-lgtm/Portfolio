@@ -2,7 +2,7 @@ name: Veille automatique
 
 on:
   schedule:
-    - cron: "0 */3 * * *"   # toutes les 3 heures
+    - cron: "17 * * * *"   # toutes les heures (à la minute 17, moins encombrée chez GitHub)
   workflow_dispatch:       # bouton « Run workflow » pour la lancer à la main
 
 permissions:

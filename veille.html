@@ -86,31 +86,87 @@
 </main>
 <script src="veille/flux.js"></script>
 <script>
+// Veille du jour : les articles sont lus EN DIRECT à chaque visite (service gratuit rss2json).
+// Si ce service ne répond pas (ou si la page est ouverte depuis la clé USB sans internet),
+// on affiche la copie enregistrée par le robot GitHub (veille/flux.js).
 (function () {
-  var d = window.VEILLE_FLUX;
+  var SOURCES = {
+    ia: [
+      { url: 'https://www.lemondeinformatique.fr/flux-rss/thematique/intelligence-artificielle/rss.xml', nom: 'Le Monde Informatique' },
+      { url: 'https://www.actuia.com/feed/', nom: 'ActuIA' }
+    ],
+    cyber: [
+      { url: 'https://www.lemondeinformatique.fr/flux-rss/thematique/securite/rss.xml', nom: 'Le Monde Informatique' },
+      { url: 'https://www.it-connect.fr/feed/', nom: 'IT-Connect', mots: ['sécurité', 'securite', 'cyber', 'faille', 'vulnérab', 'attaque', 'ransomware',
+        'rançongiciel', 'phishing', 'hameçonnage', 'cve', 'mfa', 'piratage', 'fuite', 'owasp', 'anssi'] }
+    ]
+  };
+  var PAR_CATEGORIE = 10;
   var maj = document.getElementById('fil-maj');
   var limite = Date.now() - 24 * 3600 * 1000;   // seulement les dernières 24 heures
   var aujourdhui = new Date().toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
-  if (!d || !d.mis_a_jour) {
-    maj.textContent = 'Les nouveautés du ' + aujourdhui + ' apparaissent ici dès la première mise à jour automatique.';
-    return;
-  }
-  maj.textContent = 'Nouveautés du ' + aujourdhui + ' · articles publiés dans les dernières 24 heures · dernière mise à jour : ' +
-    new Date(d.mis_a_jour).toLocaleString('fr-FR', { dateStyle: 'short', timeStyle: 'short' });
-  ['ia', 'cyber'].forEach(function (cle) {
-    var ul = document.getElementById('fil-' + cle);
-    var cat = d.categories[cle];
-    var frais = (cat ? cat.articles : []).filter(function (a) { return a.date && Date.parse(a.date) >= limite; });
-    if (!frais.length) { ul.innerHTML = '<li>Pas encore de nouvel article aujourd’hui sur ce sujet.</li>'; return; }
-    frais.forEach(function (a) {
-      var li = document.createElement('li');
-      var lien = document.createElement('a');
-      lien.href = a.lien; lien.target = '_blank'; lien.rel = 'noopener'; lien.textContent = a.titre;
-      var info = document.createElement('small');
-      info.textContent = a.source + ' · ' + new Date(a.date).toLocaleString('fr-FR', { day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit' });
-      li.appendChild(lien); li.appendChild(info); ul.appendChild(li);
+
+  function afficher(categories, quand) {
+    maj.textContent = 'Nouveautés du ' + aujourdhui + ' · articles publiés dans les dernières 24 heures · mis à jour : ' +
+      new Date(quand).toLocaleString('fr-FR', { dateStyle: 'short', timeStyle: 'short' });
+    ['ia', 'cyber'].forEach(function (cle) {
+      var ul = document.getElementById('fil-' + cle);
+      ul.innerHTML = '';
+      var frais = (categories[cle] || []).filter(function (a) { return a.date && Date.parse(a.date) >= limite; });
+      if (!frais.length) { ul.innerHTML = '<li>Pas encore de nouvel article aujourd’hui sur ce sujet.</li>'; return; }
+      frais.slice(0, PAR_CATEGORIE).forEach(function (a) {
+        var li = document.createElement('li');
+        var lien = document.createElement('a');
+        lien.href = a.lien; lien.target = '_blank'; lien.rel = 'noopener'; lien.textContent = a.titre;
+        var info = document.createElement('small');
+        info.textContent = a.source + ' · ' + new Date(a.date).toLocaleString('fr-FR', { day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit' });
+        li.appendChild(lien); li.appendChild(info); ul.appendChild(li);
+      });
     });
-  });
+  }
+
+  function copieEnregistree() {
+    var d = window.VEILLE_FLUX;
+    if (!d || !d.mis_a_jour) {
+      maj.textContent = 'Les nouveautés du ' + aujourdhui + ' apparaissent ici dès la première mise à jour automatique.';
+      return;
+    }
+    var cats = {};
+    Object.keys(d.categories).forEach(function (cle) { cats[cle] = d.categories[cle].articles; });
+    afficher(cats, d.mis_a_jour);
+  }
+
+  function lireEnDirect(source) {
+    return fetch('https://api.rss2json.com/v1/api.json?rss_url=' + encodeURIComponent(source.url))
+      .then(function (r) { return r.json(); })
+      .then(function (j) {
+        if (j.status !== 'ok') throw new Error('flux indisponible');
+        return j.items.map(function (it) {
+          // rss2json donne l'heure en temps universel : « 2026-12-15 13:01:40 »
+          var date = it.pubDate ? new Date(it.pubDate.replace(' ', 'T') + 'Z').toISOString() : null;
+          return { titre: (it.title || '').trim(), lien: it.link, source: source.nom, date: date };
+        }).filter(function (a) {
+          if (!a.titre || !a.lien) return false;
+          if (!source.mots) return true;
+          var t = a.titre.toLowerCase();
+          return source.mots.some(function (m) { return t.indexOf(m) !== -1; });
+        });
+      });
+  }
+
+  copieEnregistree();   // affichage immédiat, puis remplacé par la version en direct
+  if (!window.fetch || location.protocol === 'file:') return;
+  var cles = Object.keys(SOURCES), reussis = 0, cats = {};
+  Promise.all(cles.map(function (cle) {
+    return Promise.all(SOURCES[cle].map(function (s) {
+      return lireEnDirect(s).then(function (l) { reussis++; return l; }, function () { return []; });
+    })).then(function (listes) {
+      var vus = {}, tous = [];
+      listes.forEach(function (l) { l.forEach(function (a) { if (!vus[a.lien]) { vus[a.lien] = 1; tous.push(a); } }); });
+      tous.sort(function (a, b) { return (b.date || '').localeCompare(a.date || ''); });
+      cats[cle] = tous;
+    });
+  })).then(function () { if (reussis > 0) afficher(cats, Date.now()); });
 })();
 </script>
 
