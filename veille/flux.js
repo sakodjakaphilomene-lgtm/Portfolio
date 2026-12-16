@@ -1,5 +1,5 @@
 window.VEILLE_FLUX = {
-  "mis_a_jour": "2026-12-15T18:36:12.347771+00:00",
+  "mis_a_jour": "2026-12-16T08:56:44.349915+00:00",
   "categories": {
     "ia": {
       "titre": "Intelligence artificielle et développement",
@@ -70,6 +70,18 @@ window.VEILLE_FLUX = {
       "titre": "Cybersécurité des applications web",
       "articles": [
         {
+          "titre": "Floa : une fuite de données interne expose les IBAN de milliers de clients",
+          "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/floa-une-fuite-de-donnees-interne-expose-les-iban-de-milliers-de-clients",
+          "source": "Le Monde Informatique – Cybersécurité & Conformité",
+          "date": "2026-12-16T07:30:00+00:00"
+        },
+        {
+          "titre": "ONLYOFFICE Workspace : la faille CVE-2026-142119 est exploitée pour pirater les serveurs Linux",
+          "lien": "https://www.it-connect.fr/cve-2026-142119-onlyoffice-workspace-faille-exploitee/",
+          "source": "IT-Connect",
+          "date": "2026-12-16T05:53:40+00:00"
+        },
+        {
           "titre": "Hotd0g : cette faille zero-day permet à une app iPhone d’accéder aux données des autres applications",
           "lien": "https://www.it-connect.fr/hotd0g-faille-zero-day-ios-iphone/",
           "source": "IT-Connect",
@@ -116,18 +128,6 @@ window.VEILLE_FLUX = {
           "lien": "https://www.it-connect.fr/softseal-faille-microsoft-365-phishing/",
           "source": "IT-Connect",
           "date": "2026-12-14T17:18:08+00:00"
-        },
-        {
-          "titre": "Stag lève 10,2 M$ pour anticiper les défaillances liées au code généré par IA",
-          "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/stag-leve-10-2-m-pour-anticiper-les-defaillances-liees-au-code-genere-par-ia",
-          "source": "Le Monde Informatique – Cybersécurité & Conformité",
-          "date": "2026-12-14T15:24:27+00:00"
-        },
-        {
-          "titre": "Microsoft corrige en urgence une faille IIS déjà exploitée par des pirates",
-          "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-corrige-en-urgence-une-faille-iis-deja-exploitee-par-des-pirates",
-          "source": "Le Monde Informatique – Cybersécurité & Conformité",
-          "date": "2026-12-14T14:44:55+00:00"
         }
       ]
     }
