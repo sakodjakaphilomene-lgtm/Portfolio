@@ -1,74 +1,86 @@
 {
-  "mis_a_jour": "2026-12-16T08:56:44.349915+00:00",
+  "mis_a_jour": "2026-12-16T19:29:38.712664+00:00",
   "categories": {
     "ia": {
       "titre": "Intelligence artificielle et développement",
       "articles": [
         {
-          "titre": "Cloudflare veut rapprocher ses infrastructures des entreprises pour faire tourner les agents IA",
-          "lien": "https://www.lemondeinformatique.fr/donnees-ia/cloudflare-veut-rapprocher-ses-infrastructures-des-entreprises-pour-faire-tourner-les-agents-ia",
-          "source": "Le Monde Informatique – Données & IA",
-          "date": "2026-12-15T13:01:40+00:00"
-        },
-        {
-          "titre": "DeepSeek V4.1 Flash progresse dans la programmation et l'IA agentique",
-          "lien": "https://www.lemondeinformatique.fr/donnees-ia/deepseek-v4-1-flash-progresse-dans-la-programmation-et-l-ia-agentique",
-          "source": "Le Monde Informatique – Données & IA",
-          "date": "2026-12-15T10:36:01+00:00"
-        },
-        {
-          "titre": "Mistral AI emprunte 229 M€ pour étendre ses capacités de calcul aux Ulis",
-          "lien": "https://www.lemondeinformatique.fr/donnees-ia/mistral-ai-emprunte-229-m-pour-etendre-ses-capacites-de-calcul-aux-ulis",
-          "source": "Le Monde Informatique – Données & IA",
-          "date": "2026-12-15T09:47:36+00:00"
-        },
-        {
-          "titre": "Les banques qui ont introduit Anthropic en Bourse lancent leur suivi du titre à l'achat",
-          "lien": "https://www.actuia.com/actualite/les-banques-qui-ont-introduit-anthropic-en-bourse-lancent-leur-suivi-du-titre-a-lachat/",
+          "titre": "Le modèle Dust 9B de Sandflow génère des objets 3D modifiables en écrivant leur code",
+          "lien": "https://www.actuia.com/actualite/le-modele-dust-9b-de-sandflow-genere-des-objets-3d-modifiables-en-ecrivant-leur-code/",
           "source": "ActuIA",
-          "date": "2026-12-15T07:58:11+00:00"
+          "date": "2026-12-16T17:12:00+00:00"
         },
         {
-          "titre": "C12 progresse vers un ordinateur quantique à nanotubes de carbone",
-          "lien": "https://www.lemondeinformatique.fr/donnees-ia/c12-progresse-vers-un-ordinateur-quantique-a-nanotubes-de-carbone",
+          "titre": "Adobe lance un agent IA pour adapter le commerce en ligne aux assistants d'achat",
+          "lien": "https://www.lemondeinformatique.fr/donnees-ia/adobe-lance-un-agent-ia-pour-adapter-le-commerce-en-ligne-aux-assistants-d-achat",
           "source": "Le Monde Informatique – Données & IA",
-          "date": "2026-12-15T07:45:00+00:00"
+          "date": "2026-12-16T15:51:49+00:00"
         },
         {
-          "titre": "Avec Skydive, OpenAI accélère le contrôle vocal des ordinateurs",
-          "lien": "https://www.lemondeinformatique.fr/donnees-ia/avec-skydive-openai-accelere-le-controle-vocal-des-ordinateurs",
-          "source": "Le Monde Informatique – Données & IA",
-          "date": "2026-12-15T07:30:00+00:00"
-        },
-        {
-          "titre": "Magnitude fait tourner un modèle d'IA de 66 Go sur une carte graphique de 24 Go",
-          "lien": "https://www.actuia.com/actualite/magnitude-fait-tourner-un-modele-dia-de-66-go-sur-une-carte-graphique-de-24-go/",
+          "titre": "LookAtMyQuant fait tenir un modèle de 35 milliards de paramètres dans 12 Go de mémoire",
+          "lien": "https://www.actuia.com/actualite/lookatmyquant-fait-tenir-un-modele-de-35-milliards-de-parametres-dans-12-go-de-memoire/",
           "source": "ActuIA",
-          "date": "2026-12-14T14:10:00+00:00"
+          "date": "2026-12-16T15:37:00+00:00"
         },
         {
-          "titre": "Le « langage secret » Gaberil vient d'une étude d'Anthropic sur les données de pré-entraînement",
-          "lien": "https://www.actuia.com/actualite/le-langage-secret-gaberil-vient-dune-etude-danthropic-sur-les-donnees-de-pre-entrainement/",
+          "titre": "IA en entreprise : 95 % des organisations l'adoptent, mais seules 10 % sont suffisamment protégées",
+          "lien": "https://www.lemondeinformatique.fr/donnees-ia/ia-en-entreprise-95-des-organisations-l-adoptent-mais-seules-10-sont-suffisamment-protegees",
+          "source": "Le Monde Informatique – Données & IA",
+          "date": "2026-12-16T15:02:56+00:00"
+        },
+        {
+          "titre": "Google ouvre gratuitement l'automatisation de Mac par Gemini",
+          "lien": "https://www.lemondeinformatique.fr/donnees-ia/google-ouvre-gratuitement-l-automatisation-de-mac-par-gemini",
+          "source": "Le Monde Informatique – Données & IA",
+          "date": "2026-12-16T14:47:56+00:00"
+        },
+        {
+          "titre": "IA au travail : l'Europe veut interdire les licenciements décidés par les algorithmes",
+          "lien": "https://www.lemondeinformatique.fr/donnees-ia/ia-au-travail-l-europe-veut-interdire-les-licenciements-decides-par-les-algorithmes",
+          "source": "Le Monde Informatique – Données & IA",
+          "date": "2026-12-16T14:34:30+00:00"
+        },
+        {
+          "titre": "Salesforce capitalise sur ses acquisitions pour refondre Marketing Cloud",
+          "lien": "https://www.lemondeinformatique.fr/donnees-ia/salesforce-capitalise-sur-ses-acquisitions-pour-refondre-marketing-cloud",
+          "source": "Le Monde Informatique – Données & IA",
+          "date": "2026-12-16T13:34:04+00:00"
+        },
+        {
+          "titre": "Mistral AI emprunte 229 M€ pour renforcer ses infrastructures de calcul en France",
+          "lien": "https://www.lemondeinformatique.fr/donnees-ia/mistral-ai-emprunte-229-m-pour-renforcer-ses-infrastructures-de-calcul-en-france",
+          "source": "Le Monde Informatique – Données & IA",
+          "date": "2026-12-16T11:30:32+00:00"
+        },
+        {
+          "titre": "DeepSeek accélère les agents de son modèle V4.1 Flash à prix inchangé",
+          "lien": "https://www.actuia.com/actualite/deepseek-accelere-les-agents-de-son-modele-v41-flash-a-prix-inchange/",
           "source": "ActuIA",
-          "date": "2026-12-14T12:35:00+00:00"
+          "date": "2026-12-16T11:26:17+00:00"
         },
         {
-          "titre": "En 2027, l'autonomie de l'IA mettra les entreprises à l'épreuve",
-          "lien": "https://www.lemondeinformatique.fr/donnees-ia/en-2027-l-autonomie-de-l-ia-mettra-les-entreprises-a-l-epreuve",
+          "titre": "OpenAI appelle les États-Unis à créer une agence fédérale dédiée à la supervision du développement des modèles IA les plus puissants.",
+          "lien": "https://www.lemondeinformatique.fr/donnees-ia/openai-appelle-les-etats-unis-a-creer-une-agence-federale-dediee-a-la-supervision-du-developpement-des-modeles-d-intelligence-artificielle-les-plus-puissants",
           "source": "Le Monde Informatique – Données & IA",
-          "date": "2026-12-14T12:30:00+00:00"
-        },
-        {
-          "titre": "L'Otan teste de nouvelles solutions d'IA avec Oracle et Palantir",
-          "lien": "https://www.lemondeinformatique.fr/donnees-ia/l-otan-teste-de-nouvelles-solutions-d-ia-avec-oracle-et-palantir",
-          "source": "Le Monde Informatique – Données & IA",
-          "date": "2026-12-14T11:01:17+00:00"
+          "date": "2026-12-16T10:48:59+00:00"
         }
       ]
     },
     "cyber": {
       "titre": "Cybersécurité des applications web",
       "articles": [
+        {
+          "titre": "Sécurité Active Directory : 7 bonnes résolutions pour 2027 à mettre en œuvre dès maintenant",
+          "lien": "https://www.it-connect.fr/securite-active-directory-resolutions-2027/",
+          "source": "IT-Connect",
+          "date": "2026-12-16T16:24:13+00:00"
+        },
+        {
+          "titre": "Oracle corrige une faille critique vieille de 24 ans dans Oracle Database",
+          "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/oracle-corrige-une-faille-critique-vieille-de-24-ans-dans-oracle-database",
+          "source": "Le Monde Informatique – Cybersécurité & Conformité",
+          "date": "2026-12-16T15:18:47+00:00"
+        },
         {
           "titre": "Floa : une fuite de données interne expose les IBAN de milliers de clients",
           "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/floa-une-fuite-de-donnees-interne-expose-les-iban-de-milliers-de-clients",
@@ -112,22 +124,10 @@
           "date": "2026-12-15T06:49:00+00:00"
         },
         {
-          "titre": "Faille Vite (CVE-2026-140097) : une porte dérobée cible les accès Claude Code et Codex",
-          "lien": "https://www.it-connect.fr/faille-vite-cve-2026-140097-porte-derobee-claude-code/",
-          "source": "IT-Connect",
-          "date": "2026-12-15T06:00:48+00:00"
-        },
-        {
-          "titre": "iLovePDF victime d’une cyberattaque : les noms et adresses e-mail d’utilisateurs ont pu être volés",
-          "lien": "https://www.it-connect.fr/ilovepdf-cyberattaque-noms-adresses-email/",
-          "source": "IT-Connect",
-          "date": "2026-12-14T18:13:32+00:00"
-        },
-        {
-          "titre": "SoftSeal : une faille Microsoft 365 a permis d’envoyer des e-mails de phishing au nom de 101 marques",
-          "lien": "https://www.it-connect.fr/softseal-faille-microsoft-365-phishing/",
-          "source": "IT-Connect",
-          "date": "2026-12-14T17:18:08+00:00"
+          "titre": "Stag lève 10,2 M$ pour anticiper les défaillances liées au code généré par IA",
+          "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/stag-leve-10-2-m-pour-anticiper-les-defaillances-liees-au-code-genere-par-ia",
+          "source": "Le Monde Informatique – Cybersécurité & Conformité",
+          "date": "2026-12-14T15:24:27+00:00"
         }
       ]
     }
