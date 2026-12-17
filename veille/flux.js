@@ -1,74 +1,104 @@
 window.VEILLE_FLUX = {
-  "mis_a_jour": "2026-12-17T08:31:45.626455+00:00",
+  "mis_a_jour": "2026-12-17T15:51:24.400927+00:00",
   "categories": {
     "ia": {
       "titre": "Intelligence artificielle et développement",
       "articles": [
         {
-          "titre": "Microsoft Copilot s'ouvre à Mistral Large 4 et étend l'accès à Grok",
-          "lien": "https://www.lemondeinformatique.fr/donnees-ia/microsoft-copilot-s-ouvre-a-mistral-large-4-et-etend-l-acces-a-grok",
+          "titre": "Cohere lance North Code, une plateforme de développement assisté par IA sous contrôle des entreprises",
+          "lien": "https://www.lemondeinformatique.fr/donnees-ia/cohere-lance-north-code-une-plateforme-de-developpement-assiste-par-ia-sous-controle-des-entreprises",
           "source": "Le Monde Informatique – Données & IA",
-          "date": "2026-12-17T07:45:00+00:00"
+          "date": "2026-12-17T15:43:58+00:00"
         },
         {
-          "titre": "Avec Gemini Titanium, Google muscle son arsenal de cyberdéfense",
-          "lien": "https://www.lemondeinformatique.fr/donnees-ia/avec-gemini-titanium-google-muscle-son-arsenal-de-cyberdefense",
+          "titre": "Perplexity dévoile Hydra 1 Flash, un modèle ouvert conçu pour la recherche web multi-agents",
+          "lien": "https://www.lemondeinformatique.fr/donnees-ia/perplexity-devoile-hydra-1-flash-un-modele-ouvert-concu-pour-la-recherche-web-multi-agents",
           "source": "Le Monde Informatique – Données & IA",
-          "date": "2026-12-17T07:30:00+00:00"
+          "date": "2026-12-17T14:29:58+00:00"
         },
         {
-          "titre": "Le modèle Dust 9B de Sandflow génère des objets 3D modifiables en écrivant leur code",
-          "lien": "https://www.actuia.com/actualite/le-modele-dust-9b-de-sandflow-genere-des-objets-3d-modifiables-en-ecrivant-leur-code/",
+          "titre": "Anthropic s'associe à Arm pour permettre aux agents IA de piloter des équipements physiques",
+          "lien": "https://www.lemondeinformatique.fr/donnees-ia/anthropic-s-associe-a-arm-pour-permettre-aux-agents-ia-de-piloter-des-equipements-physiques",
+          "source": "Le Monde Informatique – Données & IA",
+          "date": "2026-12-17T13:51:55+00:00"
+        },
+        {
+          "titre": "Replit rachète Cline pour renforcer son offre de développement logiciel avec l'IA",
+          "lien": "https://www.lemondeinformatique.fr/donnees-ia/replit-rachete-cline-pour-renforcer-son-offre-de-developpement-logiciel-avec-l-ia",
+          "source": "Le Monde Informatique – Données & IA",
+          "date": "2026-12-17T10:49:26+00:00"
+        },
+        {
+          "titre": "Ce que l’IA vocale doit entendre en français",
+          "lien": "https://www.lemondeinformatique.fr/donnees-ia/ce-que-l-ia-vocale-doit-entendre-en-francais",
+          "source": "Le Monde Informatique – Données & IA",
+          "date": "2026-12-17T10:00:00+00:00"
+        },
+        {
+          "titre": "Oracle élargit ses Cloud Universal Credits pour regrouper les achats de cloud et d’IA",
+          "lien": "https://www.lemondeinformatique.fr/donnees-ia/oracle-elargit-ses-cloud-universal-credits-pour-regrouper-les-achats-de-cloud-et-d-ia",
+          "source": "Le Monde Informatique – Données & IA",
+          "date": "2026-12-17T09:58:05+00:00"
+        },
+        {
+          "titre": "Muse Video 2 / Muse Image 2 : Meta étend ses capacités de génération et de retouche multimédia",
+          "lien": "https://www.lemondeinformatique.fr/donnees-ia/avec-muse-video-2-et-muse-image-2-meta-etend-ses-capacites-de-generation-et-de-retouche-multimedia",
+          "source": "Le Monde Informatique – Données & IA",
+          "date": "2026-12-17T09:45:00+00:00"
+        },
+        {
+          "titre": "Databricks lève 4 Md$ et atteint une valorisation de 236 Md$",
+          "lien": "https://www.lemondeinformatique.fr/donnees-ia/databricks-leve-4-md-et-atteint-une-valorisation-de-236-md",
+          "source": "Le Monde Informatique – Données & IA",
+          "date": "2026-12-17T09:10:38+00:00"
+        },
+        {
+          "titre": "Google Cloud balise le passage en production des agents IA multimodaux",
+          "lien": "https://www.lemondeinformatique.fr/donnees-ia/google-cloud-balise-le-passage-en-production-des-agents-ia-multimodaux",
+          "source": "Le Monde Informatique – Données & IA",
+          "date": "2026-12-17T09:00:00+00:00"
+        },
+        {
+          "titre": "Voltalis simule sur la plateforme de NVIDIA des centres d'IA qui ralentissent quand le réseau sature",
+          "lien": "https://www.actuia.com/actualite/voltalis-simule-sur-la-plateforme-de-nvidia-des-centres-dia-qui-ralentissent-quand-le-reseau-sature/",
           "source": "ActuIA",
-          "date": "2026-12-16T17:12:00+00:00"
-        },
-        {
-          "titre": "Adobe lance un agent IA pour adapter le commerce en ligne aux assistants d'achat",
-          "lien": "https://www.lemondeinformatique.fr/donnees-ia/adobe-lance-un-agent-ia-pour-adapter-le-commerce-en-ligne-aux-assistants-d-achat",
-          "source": "Le Monde Informatique – Données & IA",
-          "date": "2026-12-16T15:51:49+00:00"
-        },
-        {
-          "titre": "LookAtMyQuant fait tenir un modèle de 35 milliards de paramètres dans 12 Go de mémoire",
-          "lien": "https://www.actuia.com/actualite/lookatmyquant-fait-tenir-un-modele-de-35-milliards-de-parametres-dans-12-go-de-memoire/",
-          "source": "ActuIA",
-          "date": "2026-12-16T15:37:00+00:00"
-        },
-        {
-          "titre": "IA en entreprise : 95 % des organisations l'adoptent, mais seules 10 % sont suffisamment protégées",
-          "lien": "https://www.lemondeinformatique.fr/donnees-ia/ia-en-entreprise-95-des-organisations-l-adoptent-mais-seules-10-sont-suffisamment-protegees",
-          "source": "Le Monde Informatique – Données & IA",
-          "date": "2026-12-16T15:02:56+00:00"
-        },
-        {
-          "titre": "Google ouvre gratuitement l'automatisation de Mac par Gemini",
-          "lien": "https://www.lemondeinformatique.fr/donnees-ia/google-ouvre-gratuitement-l-automatisation-de-mac-par-gemini",
-          "source": "Le Monde Informatique – Données & IA",
-          "date": "2026-12-16T14:47:56+00:00"
-        },
-        {
-          "titre": "IA au travail : l'Europe veut interdire les licenciements décidés par les algorithmes",
-          "lien": "https://www.lemondeinformatique.fr/donnees-ia/ia-au-travail-l-europe-veut-interdire-les-licenciements-decides-par-les-algorithmes",
-          "source": "Le Monde Informatique – Données & IA",
-          "date": "2026-12-16T14:34:30+00:00"
-        },
-        {
-          "titre": "Salesforce capitalise sur ses acquisitions pour refondre Marketing Cloud",
-          "lien": "https://www.lemondeinformatique.fr/donnees-ia/salesforce-capitalise-sur-ses-acquisitions-pour-refondre-marketing-cloud",
-          "source": "Le Monde Informatique – Données & IA",
-          "date": "2026-12-16T13:34:04+00:00"
-        },
-        {
-          "titre": "DeepSeek accélère les agents de son modèle V4.1 Flash à prix inchangé",
-          "lien": "https://www.actuia.com/actualite/deepseek-accelere-les-agents-de-son-modele-v41-flash-a-prix-inchange/",
-          "source": "ActuIA",
-          "date": "2026-12-16T11:26:17+00:00"
+          "date": "2026-12-17T08:42:00+00:00"
         }
       ]
     },
     "cyber": {
       "titre": "Cybersécurité des applications web",
       "articles": [
+        {
+          "titre": "FortiWeb : la faille critique CVE-2026-142383 est exploitée pour créer des comptes admins pirates",
+          "lien": "https://www.it-connect.fr/fortiweb-cve-2026-142383-faille-exploitee/",
+          "source": "IT-Connect",
+          "date": "2026-12-17T15:08:21+00:00"
+        },
+        {
+          "titre": "I-Tracing mise sur l'IA agentique pour accélérer la qualification des vulnérabilités critiques",
+          "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/i-tracing-mise-sur-l-ia-agentique-pour-accelerer-la-qualification-des-vulnerabilites-critiques",
+          "source": "Le Monde Informatique – Cybersécurité & Conformité",
+          "date": "2026-12-17T13:15:00+00:00"
+        },
+        {
+          "titre": "Une faille critique dans les pare-feux Cisco activement exploitée",
+          "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/une-faille-critique-dans-les-pare-feux-cisco-activement-exploitee",
+          "source": "Le Monde Informatique – Cybersécurité & Conformité",
+          "date": "2026-12-17T12:30:00+00:00"
+        },
+        {
+          "titre": "IA : quatre États américains veulent suspendre le développement des modèles jugés à haut risque",
+          "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/ia-quatre-etats-americains-veulent-suspendre-le-developpement-des-modeles-juges-a-haut-risque",
+          "source": "Le Monde Informatique – Cybersécurité & Conformité",
+          "date": "2026-12-17T12:08:37+00:00"
+        },
+        {
+          "titre": "PHP prépare de nouveaux correctifs pour des failles critiques",
+          "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/php-prepare-de-nouveaux-correctifs-pour-des-failles-critiques",
+          "source": "Le Monde Informatique – Cybersécurité & Conformité",
+          "date": "2026-12-17T10:55:11+00:00"
+        },
         {
           "titre": "SkillSpector : auditer la sécurité des skills de vos agents IA avant de les installer",
           "lien": "https://www.it-connect.fr/skillspector-auditer-securite-skills-agents-ia/",
@@ -98,36 +128,6 @@ window.VEILLE_FLUX = {
           "lien": "https://www.it-connect.fr/securite-active-directory-resolutions-2027/",
           "source": "IT-Connect",
           "date": "2026-12-16T16:24:13+00:00"
-        },
-        {
-          "titre": "Oracle corrige une faille critique vieille de 24 ans dans Oracle Database",
-          "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/oracle-corrige-une-faille-critique-vieille-de-24-ans-dans-oracle-database",
-          "source": "Le Monde Informatique – Cybersécurité & Conformité",
-          "date": "2026-12-16T15:18:47+00:00"
-        },
-        {
-          "titre": "Floa : une fuite de données interne expose les IBAN de milliers de clients",
-          "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/floa-une-fuite-de-donnees-interne-expose-les-iban-de-milliers-de-clients",
-          "source": "Le Monde Informatique – Cybersécurité & Conformité",
-          "date": "2026-12-16T07:30:00+00:00"
-        },
-        {
-          "titre": "ONLYOFFICE Workspace : la faille CVE-2026-142119 est exploitée pour pirater les serveurs Linux",
-          "lien": "https://www.it-connect.fr/cve-2026-142119-onlyoffice-workspace-faille-exploitee/",
-          "source": "IT-Connect",
-          "date": "2026-12-16T05:53:40+00:00"
-        },
-        {
-          "titre": "Cyberattaques contre 700 supermarchés : l'UE sanctionne une unité iranienne",
-          "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-contre-700-supermarches-l-ue-sanctionne-une-unite-iranienne",
-          "source": "Le Monde Informatique – Cybersécurité & Conformité",
-          "date": "2026-12-15T12:00:00+00:00"
-        },
-        {
-          "titre": "iLovePDF victime d'une fuite de données après une intrusion",
-          "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/ilovepdf-victime-d-une-fuite-de-donnees-apres-une-intrusion",
-          "source": "Le Monde Informatique – Cybersécurité & Conformité",
-          "date": "2026-12-15T10:17:02+00:00"
         }
       ]
     }
