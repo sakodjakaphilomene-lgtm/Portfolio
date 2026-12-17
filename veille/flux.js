@@ -1,5 +1,5 @@
 window.VEILLE_FLUX = {
-  "mis_a_jour": "2026-12-16T19:29:38.712664+00:00",
+  "mis_a_jour": "2026-12-17T01:26:19.308105+00:00",
   "categories": {
     "ia": {
       "titre": "Intelligence artificielle et développement",
