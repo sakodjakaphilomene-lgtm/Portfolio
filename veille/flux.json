@@ -1,5 +1,5 @@
 {
-  "mis_a_jour": "2026-12-17T15:51:24.400927+00:00",
+  "mis_a_jour": "2026-12-17T20:37:07.555041+00:00",
   "categories": {
     "ia": {
       "titre": "Intelligence artificielle et développement",
@@ -70,6 +70,18 @@
       "titre": "Cybersécurité des applications web",
       "articles": [
         {
+          "titre": "PHP corrige cinq failles critiques dans ses versions 8.2 à 8.6",
+          "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/php-corrige-cinq-failles-critiques-dans-ses-versions-8-2-a-8-6",
+          "source": "Le Monde Informatique – Cybersécurité & Conformité",
+          "date": "2026-12-17T16:53:48+00:00"
+        },
+        {
+          "titre": "Pare-feu Cisco : le CERT-FR alerte sur une vulnérabilité critique activement exploitée",
+          "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/pare-feu-cisco-le-cert-fr-alerte-sur-une-vulnerabilite-critique-activement-exploitee",
+          "source": "Le Monde Informatique – Cybersécurité & Conformité",
+          "date": "2026-12-17T16:11:48+00:00"
+        },
+        {
           "titre": "FortiWeb : la faille critique CVE-2026-142383 est exploitée pour créer des comptes admins pirates",
           "lien": "https://www.it-connect.fr/fortiweb-cve-2026-142383-faille-exploitee/",
           "source": "IT-Connect",
@@ -116,18 +128,6 @@
           "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/nemesiis-un-ver-automatise-les-attaques-contre-les-serveurs-microsoft-iis",
           "source": "Le Monde Informatique – Cybersécurité & Conformité",
           "date": "2026-12-17T07:15:00+00:00"
-        },
-        {
-          "titre": "Anthropic, OpenAI et Meta mettent au jour un réseau de recrutement militaire russe exploitant l'IA",
-          "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/anthropic-openai-et-meta-mettent-au-jour-un-reseau-de-recrutement-militaire-russe-exploitant-l-ia",
-          "source": "Le Monde Informatique – Cybersécurité & Conformité",
-          "date": "2026-12-17T07:00:00+00:00"
-        },
-        {
-          "titre": "Sécurité Active Directory : 7 bonnes résolutions pour 2027 à mettre en œuvre dès maintenant",
-          "lien": "https://www.it-connect.fr/securite-active-directory-resolutions-2027/",
-          "source": "IT-Connect",
-          "date": "2026-12-16T16:24:13+00:00"
         }
       ]
     }
