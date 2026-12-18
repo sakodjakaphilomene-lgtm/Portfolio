@@ -1,9 +1,15 @@
 window.VEILLE_FLUX = {
-  "mis_a_jour": "2026-12-18T13:57:52.784565+00:00",
+  "mis_a_jour": "2026-12-18T18:58:45.701694+00:00",
   "categories": {
     "ia": {
       "titre": "Intelligence artificielle et développement",
       "articles": [
+        {
+          "titre": "Google lance Gemini Helium, un modèle taillé pour les architectures multi-agents",
+          "lien": "https://www.lemondeinformatique.fr/donnees-ia/google-lance-gemini-helium-un-modele-taille-pour-les-architectures-multi-agents",
+          "source": "Le Monde Informatique – Données & IA",
+          "date": "2026-12-18T17:38:02+00:00"
+        },
         {
           "titre": "Meta prépare Muse for Enterprise pour conquérir les grands comptes",
           "lien": "https://www.lemondeinformatique.fr/donnees-ia/meta-prepare-muse-for-enterprise-pour-conquerir-les-grands-comptes",
@@ -57,18 +63,18 @@ window.VEILLE_FLUX = {
           "lien": "https://www.lemondeinformatique.fr/donnees-ia/replit-rachete-cline-pour-renforcer-son-offre-de-developpement-logiciel-avec-l-ia",
           "source": "Le Monde Informatique – Données & IA",
           "date": "2026-12-17T10:49:26+00:00"
-        },
-        {
-          "titre": "Ce que l’IA vocale doit entendre en français",
-          "lien": "https://www.lemondeinformatique.fr/donnees-ia/ce-que-l-ia-vocale-doit-entendre-en-francais",
-          "source": "Le Monde Informatique – Données & IA",
-          "date": "2026-12-17T10:00:00+00:00"
         }
       ]
     },
     "cyber": {
       "titre": "Cybersécurité des applications web",
       "articles": [
+        {
+          "titre": "Nvidia renforce la surveillance des utilisateurs de ses puces chez les fournisseurs cloud",
+          "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/nvidia-renforce-la-surveillance-des-utilisateurs-de-ses-puces-chez-les-fournisseurs-cloud",
+          "source": "Le Monde Informatique – Cybersécurité & Conformité",
+          "date": "2026-12-18T15:54:19+00:00"
+        },
         {
           "titre": "Régulation numérique : Meta débouté par la justice britannique face à Ofcom",
           "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/regulation-numerique-meta-deboute-par-la-justice-britannique-face-a-ofcom",
@@ -122,12 +128,6 @@ window.VEILLE_FLUX = {
           "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/php-prepare-de-nouveaux-correctifs-pour-des-failles-critiques",
           "source": "Le Monde Informatique – Cybersécurité & Conformité",
           "date": "2026-12-17T10:55:11+00:00"
-        },
-        {
-          "titre": "SkillSpector : auditer la sécurité des skills de vos agents IA avant de les installer",
-          "lien": "https://www.it-connect.fr/skillspector-auditer-securite-skills-agents-ia/",
-          "source": "IT-Connect",
-          "date": "2026-12-17T08:15:00+00:00"
         }
       ]
     }
