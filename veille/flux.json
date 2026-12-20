@@ -1,9 +1,15 @@
 {
-  "mis_a_jour": "2026-12-20T13:28:00.930549+00:00",
+  "mis_a_jour": "2026-12-20T18:31:23.887873+00:00",
   "categories": {
     "ia": {
       "titre": "Intelligence artificielle et développement",
       "articles": [
+        {
+          "titre": "Anthropic restreint l'usage de Claude pour la recherche et l'entraînement des LLM",
+          "lien": "https://www.lemondeinformatique.fr/donnees-ia/anthropic-restreint-l-usage-de-claude-pour-la-recherche-et-l-entrainement-des-llm",
+          "source": "Le Monde Informatique – Données & IA",
+          "date": "2026-12-20T18:12:57+00:00"
+        },
         {
           "titre": "Google lance Gemini Helium, un modèle taillé pour les architectures multi-agents",
           "lien": "https://www.lemondeinformatique.fr/donnees-ia/google-lance-gemini-helium-un-modele-taille-pour-les-architectures-multi-agents",
@@ -57,12 +63,6 @@
           "lien": "https://www.lemondeinformatique.fr/donnees-ia/anthropic-s-associe-a-arm-pour-permettre-aux-agents-ia-de-piloter-des-equipements-physiques",
           "source": "Le Monde Informatique – Données & IA",
           "date": "2026-12-17T13:51:55+00:00"
-        },
-        {
-          "titre": "Replit rachète Cline pour renforcer son offre de développement logiciel avec l'IA",
-          "lien": "https://www.lemondeinformatique.fr/donnees-ia/replit-rachete-cline-pour-renforcer-son-offre-de-developpement-logiciel-avec-l-ia",
-          "source": "Le Monde Informatique – Données & IA",
-          "date": "2026-12-17T10:49:26+00:00"
         }
       ]
     },
