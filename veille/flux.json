@@ -1,9 +1,27 @@
 {
-  "mis_a_jour": "2026-12-21T09:09:14.086608+00:00",
+  "mis_a_jour": "2026-12-21T19:06:21.492169+00:00",
   "categories": {
     "ia": {
       "titre": "Intelligence artificielle et développement",
       "articles": [
+        {
+          "titre": "Avec GPT-Ada, OpenAI réserve ses modèles d'IA de pointe à des partenaires sélectionnés",
+          "lien": "https://www.lemondeinformatique.fr/donnees-ia/avec-gpt-ada-openai-reserve-ses-modeles-d-ia-de-pointe-a-des-partenaires-selectionnes",
+          "source": "Le Monde Informatique – Données & IA",
+          "date": "2026-12-21T15:37:27+00:00"
+        },
+        {
+          "titre": "Yann LeCun, Clément Delangue et Elon Musk contestent les restrictions de Claude sur la recherche en IA",
+          "lien": "https://www.lemondeinformatique.fr/donnees-ia/les-restrictions-de-claude-sur-la-recherche-en-ia-provoquent-une-levee-de-boucliers",
+          "source": "Le Monde Informatique – Données & IA",
+          "date": "2026-12-21T14:52:05+00:00"
+        },
+        {
+          "titre": "Anthropic dévoile Rattle, un langage pour vérifier le code généré par l'IA",
+          "lien": "https://www.lemondeinformatique.fr/donnees-ia/anthropic-devoile-rattle-un-langage-pour-verifier-le-code-genere-par-l-ia",
+          "source": "Le Monde Informatique – Données & IA",
+          "date": "2026-12-21T09:51:12+00:00"
+        },
         {
           "titre": "Quand les agents IA d'OpenAI commencent à faire société",
           "lien": "https://www.lemondeinformatique.fr/donnees-ia/quand-les-agents-ia-d-openai-commencent-a-faire-societe",
@@ -45,30 +63,42 @@
           "lien": "https://www.actuia.com/actualite/les-agents-dia-coutent-plus-que-prevu-a-trois-grandes-entreprises-sur-quatre/",
           "source": "ActuIA",
           "date": "2026-12-18T08:26:00+00:00"
-        },
-        {
-          "titre": "Mistral 5 Nano et Flash : Mistral AI s'attaque aux coûts d'inférence avec Nvidia",
-          "lien": "https://www.lemondeinformatique.fr/donnees-ia/mistral-5-nano-et-flash-mistral-ai-s-attaque-aux-couts-d-inference-avec-nvidia",
-          "source": "Le Monde Informatique – Données & IA",
-          "date": "2026-12-18T08:12:09+00:00"
-        },
-        {
-          "titre": "Cohere lance North Code, une plateforme de développement assisté par IA sous contrôle des entreprises",
-          "lien": "https://www.lemondeinformatique.fr/donnees-ia/cohere-lance-north-code-une-plateforme-de-developpement-assiste-par-ia-sous-controle-des-entreprises",
-          "source": "Le Monde Informatique – Données & IA",
-          "date": "2026-12-17T15:43:58+00:00"
-        },
-        {
-          "titre": "Perplexity dévoile Hydra 1 Flash, un modèle ouvert conçu pour la recherche web multi-agents",
-          "lien": "https://www.lemondeinformatique.fr/donnees-ia/perplexity-devoile-hydra-1-flash-un-modele-ouvert-concu-pour-la-recherche-web-multi-agents",
-          "source": "Le Monde Informatique – Données & IA",
-          "date": "2026-12-17T14:29:58+00:00"
         }
       ]
     },
     "cyber": {
       "titre": "Cybersécurité des applications web",
       "articles": [
+        {
+          "titre": "Keycloak : la faille critique CVE-2026-127227 serait exploitée pour pirater des comptes",
+          "lien": "https://www.it-connect.fr/keycloak-cve-2026-127227-faille-exploitee/",
+          "source": "IT-Connect",
+          "date": "2026-12-21T17:30:53+00:00"
+        },
+        {
+          "titre": "Le PDG de Microsoft alerte sur le coût croissant de la cybersécurité face à l'IA",
+          "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/le-pdg-de-microsoft-alerte-sur-le-cout-croissant-de-la-cybersecurite-face-a-l-ia",
+          "source": "Le Monde Informatique – Cybersécurité & Conformité",
+          "date": "2026-12-21T16:00:57+00:00"
+        },
+        {
+          "titre": "Fnac Darty victime d'une cyberattaque : les données personnelles de clients dérobées",
+          "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/fnac-darty-victime-d-une-cyberattaque-les-donnees-personnelles-de-clients-derobees",
+          "source": "Le Monde Informatique – Cybersécurité & Conformité",
+          "date": "2026-12-21T15:31:28+00:00"
+        },
+        {
+          "titre": "Puces IA : le Sénat américain renforce les contrôles à l'export après l'affaire Nvidia",
+          "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/puces-ia-le-senat-americain-renforce-les-controles-a-l-export-apres-l-affaire-nvidia",
+          "source": "Le Monde Informatique – Cybersécurité & Conformité",
+          "date": "2026-12-21T12:59:07+00:00"
+        },
+        {
+          "titre": "Cyberattaques du week-end : le préjudice d'Arkéa réévalué à 220 M€",
+          "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-du-week-end-le-prejudice-d-arkea-reevalue-a-220-m",
+          "source": "Le Monde Informatique – Cybersécurité & Conformité",
+          "date": "2026-12-21T10:41:09+00:00"
+        },
         {
           "titre": "Microsoft avance de deux ans son calendrier post-quantique",
           "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-avance-de-deux-ans-son-calendrier-post-quantique",
@@ -98,36 +128,6 @@
           "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/php-corrige-cinq-failles-critiques-dans-ses-versions-8-2-a-8-6",
           "source": "Le Monde Informatique – Cybersécurité & Conformité",
           "date": "2026-12-17T16:53:48+00:00"
-        },
-        {
-          "titre": "Pare-feu Cisco : le CERT-FR alerte sur une vulnérabilité critique activement exploitée",
-          "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/pare-feu-cisco-le-cert-fr-alerte-sur-une-vulnerabilite-critique-activement-exploitee",
-          "source": "Le Monde Informatique – Cybersécurité & Conformité",
-          "date": "2026-12-17T16:11:48+00:00"
-        },
-        {
-          "titre": "FortiWeb : la faille critique CVE-2026-142383 est exploitée pour créer des comptes admins pirates",
-          "lien": "https://www.it-connect.fr/fortiweb-cve-2026-142383-faille-exploitee/",
-          "source": "IT-Connect",
-          "date": "2026-12-17T15:08:21+00:00"
-        },
-        {
-          "titre": "I-Tracing mise sur l'IA agentique pour accélérer la qualification des vulnérabilités critiques",
-          "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/i-tracing-mise-sur-l-ia-agentique-pour-accelerer-la-qualification-des-vulnerabilites-critiques",
-          "source": "Le Monde Informatique – Cybersécurité & Conformité",
-          "date": "2026-12-17T13:15:00+00:00"
-        },
-        {
-          "titre": "Une faille critique dans les pare-feux Cisco activement exploitée",
-          "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/une-faille-critique-dans-les-pare-feux-cisco-activement-exploitee",
-          "source": "Le Monde Informatique – Cybersécurité & Conformité",
-          "date": "2026-12-17T12:30:00+00:00"
-        },
-        {
-          "titre": "IA : quatre États américains veulent suspendre le développement des modèles jugés à haut risque",
-          "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/ia-quatre-etats-americains-veulent-suspendre-le-developpement-des-modeles-juges-a-haut-risque",
-          "source": "Le Monde Informatique – Cybersécurité & Conformité",
-          "date": "2026-12-17T12:08:37+00:00"
         }
       ]
     }
