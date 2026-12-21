@@ -1,9 +1,15 @@
 window.VEILLE_FLUX = {
-  "mis_a_jour": "2026-12-21T02:14:25.184926+00:00",
+  "mis_a_jour": "2026-12-21T09:09:14.086608+00:00",
   "categories": {
     "ia": {
       "titre": "Intelligence artificielle et développement",
       "articles": [
+        {
+          "titre": "Quand les agents IA d'OpenAI commencent à faire société",
+          "lien": "https://www.lemondeinformatique.fr/donnees-ia/quand-les-agents-ia-d-openai-commencent-a-faire-societe",
+          "source": "Le Monde Informatique – Données & IA",
+          "date": "2026-12-21T07:41:19+00:00"
+        },
         {
           "titre": "Anthropic restreint l'usage de Claude pour la recherche et l'entraînement des LLM",
           "lien": "https://www.lemondeinformatique.fr/donnees-ia/anthropic-restreint-l-usage-de-claude-pour-la-recherche-et-l-entrainement-des-llm",
@@ -57,18 +63,18 @@ window.VEILLE_FLUX = {
           "lien": "https://www.lemondeinformatique.fr/donnees-ia/perplexity-devoile-hydra-1-flash-un-modele-ouvert-concu-pour-la-recherche-web-multi-agents",
           "source": "Le Monde Informatique – Données & IA",
           "date": "2026-12-17T14:29:58+00:00"
-        },
-        {
-          "titre": "Anthropic s'associe à Arm pour permettre aux agents IA de piloter des équipements physiques",
-          "lien": "https://www.lemondeinformatique.fr/donnees-ia/anthropic-s-associe-a-arm-pour-permettre-aux-agents-ia-de-piloter-des-equipements-physiques",
-          "source": "Le Monde Informatique – Données & IA",
-          "date": "2026-12-17T13:51:55+00:00"
         }
       ]
     },
     "cyber": {
       "titre": "Cybersécurité des applications web",
       "articles": [
+        {
+          "titre": "Microsoft avance de deux ans son calendrier post-quantique",
+          "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-avance-de-deux-ans-son-calendrier-post-quantique",
+          "source": "Le Monde Informatique – Cybersécurité & Conformité",
+          "date": "2026-12-21T08:05:01+00:00"
+        },
         {
           "titre": "Nvidia renforce la surveillance des utilisateurs de ses puces chez les fournisseurs cloud",
           "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/nvidia-renforce-la-surveillance-des-utilisateurs-de-ses-puces-chez-les-fournisseurs-cloud",
@@ -122,12 +128,6 @@ window.VEILLE_FLUX = {
           "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/ia-quatre-etats-americains-veulent-suspendre-le-developpement-des-modeles-juges-a-haut-risque",
           "source": "Le Monde Informatique – Cybersécurité & Conformité",
           "date": "2026-12-17T12:08:37+00:00"
-        },
-        {
-          "titre": "PHP prépare de nouveaux correctifs pour des failles critiques",
-          "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/php-prepare-de-nouveaux-correctifs-pour-des-failles-critiques",
-          "source": "Le Monde Informatique – Cybersécurité & Conformité",
-          "date": "2026-12-17T10:55:11+00:00"
         }
       ]
     }
