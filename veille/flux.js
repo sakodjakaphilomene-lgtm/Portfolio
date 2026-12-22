@@ -1,5 +1,5 @@
 window.VEILLE_FLUX = {
-  "mis_a_jour": "2026-12-22T16:53:57.499707+00:00",
+  "mis_a_jour": "2026-12-22T22:04:37.783739+00:00",
   "categories": {
     "ia": {
       "titre": "Intelligence artificielle et développement",
@@ -70,6 +70,12 @@ window.VEILLE_FLUX = {
       "titre": "Cybersécurité des applications web",
       "articles": [
         {
+          "titre": "CCIJP : les adresses, photos et pseudos de journalistes dérobés lors d’une cyberattaque",
+          "lien": "https://www.it-connect.fr/ccijp-cyberattaque-fuite-donnees-journalistes/",
+          "source": "IT-Connect",
+          "date": "2026-12-22T21:59:00+00:00"
+        },
+        {
           "titre": "OpenWrt : cette faille vieille de 13 ans permet de prendre le contrôle d’un routeur sans mot de passe",
           "lien": "https://www.it-connect.fr/faille-openwrt-uhttpd-acces-root/",
           "source": "IT-Connect",
@@ -118,16 +124,10 @@ window.VEILLE_FLUX = {
           "date": "2026-12-21T22:34:02+00:00"
         },
         {
-          "titre": "Apache et mod_php : deux failles critiques vieilles de plus de 20 ans corrigées dans PHP",
-          "lien": "https://www.it-connect.fr/faille-php-mod-php-cve-2026-151113-cve-2026-150630/",
-          "source": "IT-Connect",
-          "date": "2026-12-21T19:07:00+00:00"
-        },
-        {
-          "titre": "Keycloak : la faille critique CVE-2026-127227 serait exploitée pour pirater des comptes",
-          "lien": "https://www.it-connect.fr/keycloak-cve-2026-127227-faille-exploitee/",
-          "source": "IT-Connect",
-          "date": "2026-12-21T17:30:53+00:00"
+          "titre": "Le PDG de Microsoft alerte sur le coût croissant de la cybersécurité face à l'IA",
+          "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/le-pdg-de-microsoft-alerte-sur-le-cout-croissant-de-la-cybersecurite-face-a-l-ia",
+          "source": "Le Monde Informatique – Cybersécurité & Conformité",
+          "date": "2026-12-21T16:00:57+00:00"
         }
       ]
     }
