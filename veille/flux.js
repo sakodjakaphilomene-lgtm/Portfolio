@@ -1,9 +1,39 @@
 window.VEILLE_FLUX = {
-  "mis_a_jour": "2026-12-22T09:01:48.412646+00:00",
+  "mis_a_jour": "2026-12-22T16:53:57.499707+00:00",
   "categories": {
     "ia": {
       "titre": "Intelligence artificielle et développement",
       "articles": [
+        {
+          "titre": "Intel obtient des engagements d'achat de puces IA auprès des géants chinois",
+          "lien": "https://www.lemondeinformatique.fr/donnees-ia/intel-obtient-des-engagements-d-achat-de-puces-ia-aupres-des-geants-chinois",
+          "source": "Le Monde Informatique – Données & IA",
+          "date": "2026-12-22T15:25:19+00:00"
+        },
+        {
+          "titre": "Pasqal va déployer un ordinateur quantique de 140 qubits au Vietnam",
+          "lien": "https://www.lemondeinformatique.fr/donnees-ia/pasqal-va-deployer-un-ordinateur-quantique-de-140-qubits-au-vietnam",
+          "source": "Le Monde Informatique – Données & IA",
+          "date": "2026-12-22T15:19:15+00:00"
+        },
+        {
+          "titre": "Box étend les capacités agentiques de Claude aux contenus d'entreprise",
+          "lien": "https://www.lemondeinformatique.fr/donnees-ia/box-etend-les-capacites-agentiques-de-claude-aux-contenus-d-entreprise",
+          "source": "Le Monde Informatique – Données & IA",
+          "date": "2026-12-22T11:44:32+00:00"
+        },
+        {
+          "titre": "Meta déploie Muse Network pour faire collaborer les assistants IA entre eux",
+          "lien": "https://www.lemondeinformatique.fr/donnees-ia/meta-deploie-muse-network-pour-faire-collaborer-les-assistants-ia-entre-eux",
+          "source": "Le Monde Informatique – Données & IA",
+          "date": "2026-12-22T11:08:27+00:00"
+        },
+        {
+          "titre": "OpenAI lance GPT-6.2 Cyber",
+          "lien": "https://www.lemondeinformatique.fr/donnees-ia/openai-lance-gpt-6-2-cyber",
+          "source": "Le Monde Informatique – Données & IA",
+          "date": "2026-12-22T10:30:30+00:00"
+        },
         {
           "titre": "Avec Voxtral 3.1, Mistral AI talonne Microsoft dans la transcription en français",
           "lien": "https://www.lemondeinformatique.fr/donnees-ia/avec-voxtral-3-1-mistral-ai-talonne-microsoft-dans-la-transcription-en-francais",
@@ -33,42 +63,48 @@ window.VEILLE_FLUX = {
           "lien": "https://www.lemondeinformatique.fr/donnees-ia/les-restrictions-de-claude-sur-la-recherche-en-ia-provoquent-une-levee-de-boucliers",
           "source": "Le Monde Informatique – Données & IA",
           "date": "2026-12-21T14:52:05+00:00"
-        },
-        {
-          "titre": "Anthropic dévoile Rattle, un langage pour vérifier le code généré par l'IA",
-          "lien": "https://www.lemondeinformatique.fr/donnees-ia/anthropic-devoile-rattle-un-langage-pour-verifier-le-code-genere-par-l-ia",
-          "source": "Le Monde Informatique – Données & IA",
-          "date": "2026-12-21T09:51:12+00:00"
-        },
-        {
-          "titre": "Quand les agents IA d'OpenAI commencent à faire société",
-          "lien": "https://www.lemondeinformatique.fr/donnees-ia/quand-les-agents-ia-d-openai-commencent-a-faire-societe",
-          "source": "Le Monde Informatique – Données & IA",
-          "date": "2026-12-21T07:41:19+00:00"
-        },
-        {
-          "titre": "Anthropic restreint l'usage de Claude pour la recherche et l'entraînement des LLM",
-          "lien": "https://www.lemondeinformatique.fr/donnees-ia/anthropic-restreint-l-usage-de-claude-pour-la-recherche-et-l-entrainement-des-llm",
-          "source": "Le Monde Informatique – Données & IA",
-          "date": "2026-12-20T18:12:57+00:00"
-        },
-        {
-          "titre": "Google lance Gemini Helium, un modèle taillé pour les architectures multi-agents",
-          "lien": "https://www.lemondeinformatique.fr/donnees-ia/google-lance-gemini-helium-un-modele-taille-pour-les-architectures-multi-agents",
-          "source": "Le Monde Informatique – Données & IA",
-          "date": "2026-12-18T17:38:02+00:00"
-        },
-        {
-          "titre": "Meta prépare Muse for Enterprise pour conquérir les grands comptes",
-          "lien": "https://www.lemondeinformatique.fr/donnees-ia/meta-prepare-muse-for-enterprise-pour-conquerir-les-grands-comptes",
-          "source": "Le Monde Informatique – Données & IA",
-          "date": "2026-12-18T13:00:00+00:00"
         }
       ]
     },
     "cyber": {
       "titre": "Cybersécurité des applications web",
       "articles": [
+        {
+          "titre": "OpenWrt : cette faille vieille de 13 ans permet de prendre le contrôle d’un routeur sans mot de passe",
+          "lien": "https://www.it-connect.fr/faille-openwrt-uhttpd-acces-root/",
+          "source": "IT-Connect",
+          "date": "2026-12-22T16:15:00+00:00"
+        },
+        {
+          "titre": "iOS 27.3.1 : Apple corrige une faille zero-day dans l’outil de sauvegarde de l’iPhone (CVE-2026-145459)",
+          "lien": "https://www.it-connect.fr/ios-27-3-1-faille-zero-day-cve-2026-145459/",
+          "source": "IT-Connect",
+          "date": "2026-12-22T15:30:27+00:00"
+        },
+        {
+          "titre": "Android, l'IA s'invite dans les logiciels malveillants, selon Zscaler",
+          "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/android-l-ia-s-invite-dans-les-logiciels-malveillants-selon-zscaler",
+          "source": "Le Monde Informatique – Cybersécurité & Conformité",
+          "date": "2026-12-22T13:55:30+00:00"
+        },
+        {
+          "titre": "SafePay revendique le vol de schémas techniques et de rapports de bugs d'Apple",
+          "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/safepay-revendique-le-vol-de-schemas-techniques-et-de-rapports-de-bugs-d-apple",
+          "source": "Le Monde Informatique – Cybersécurité & Conformité",
+          "date": "2026-12-22T12:30:00+00:00"
+        },
+        {
+          "titre": "Cyberattaques agentiques : les entreprises invitées à se préparer à une déconnexion d'Internet",
+          "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-agentiques-les-entreprises-invitees-a-se-preparer-a-une-deconnexion-d-internet",
+          "source": "Le Monde Informatique – Cybersécurité & Conformité",
+          "date": "2026-12-22T10:49:57+00:00"
+        },
+        {
+          "titre": "CyberStrikeAI, le framework IA qui accélère les opérations des cybercriminels",
+          "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberstrikeai-le-framework-ia-qui-accelere-les-operations-des-cybercriminels",
+          "source": "Le Monde Informatique – Cybersécurité & Conformité",
+          "date": "2026-12-22T09:14:46+00:00"
+        },
         {
           "titre": "Dirty Wrap (CVE-2026-145930) : cette faille Linux donne un accès root en une seconde",
           "lien": "https://www.it-connect.fr/dirty-wrap-cve-2026-145930-faille-linux-root/",
@@ -92,42 +128,6 @@ window.VEILLE_FLUX = {
           "lien": "https://www.it-connect.fr/keycloak-cve-2026-127227-faille-exploitee/",
           "source": "IT-Connect",
           "date": "2026-12-21T17:30:53+00:00"
-        },
-        {
-          "titre": "Le PDG de Microsoft alerte sur le coût croissant de la cybersécurité face à l'IA",
-          "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/le-pdg-de-microsoft-alerte-sur-le-cout-croissant-de-la-cybersecurite-face-a-l-ia",
-          "source": "Le Monde Informatique – Cybersécurité & Conformité",
-          "date": "2026-12-21T16:00:57+00:00"
-        },
-        {
-          "titre": "Fnac Darty victime d'une cyberattaque : les données personnelles de clients dérobées",
-          "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/fnac-darty-victime-d-une-cyberattaque-les-donnees-personnelles-de-clients-derobees",
-          "source": "Le Monde Informatique – Cybersécurité & Conformité",
-          "date": "2026-12-21T15:31:28+00:00"
-        },
-        {
-          "titre": "Puces IA : le Sénat américain renforce les contrôles à l'export après l'affaire Nvidia",
-          "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/puces-ia-le-senat-americain-renforce-les-controles-a-l-export-apres-l-affaire-nvidia",
-          "source": "Le Monde Informatique – Cybersécurité & Conformité",
-          "date": "2026-12-21T12:59:07+00:00"
-        },
-        {
-          "titre": "Cyberattaques du week-end : le préjudice d'Arkéa réévalué à 220 M€",
-          "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-du-week-end-le-prejudice-d-arkea-reevalue-a-220-m",
-          "source": "Le Monde Informatique – Cybersécurité & Conformité",
-          "date": "2026-12-21T10:41:09+00:00"
-        },
-        {
-          "titre": "Microsoft avance de deux ans son calendrier post-quantique",
-          "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-avance-de-deux-ans-son-calendrier-post-quantique",
-          "source": "Le Monde Informatique – Cybersécurité & Conformité",
-          "date": "2026-12-21T08:05:01+00:00"
-        },
-        {
-          "titre": "Nvidia renforce la surveillance des utilisateurs de ses puces chez les fournisseurs cloud",
-          "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/nvidia-renforce-la-surveillance-des-utilisateurs-de-ses-puces-chez-les-fournisseurs-cloud",
-          "source": "Le Monde Informatique – Cybersécurité & Conformité",
-          "date": "2026-12-18T15:54:19+00:00"
         }
       ]
     }
