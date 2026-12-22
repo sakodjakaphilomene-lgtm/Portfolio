@@ -1,9 +1,27 @@
 {
-  "mis_a_jour": "2026-12-22T01:31:35.037325+00:00",
+  "mis_a_jour": "2026-12-22T09:01:48.412646+00:00",
   "categories": {
     "ia": {
       "titre": "Intelligence artificielle et développement",
       "articles": [
+        {
+          "titre": "Avec Voxtral 3.1, Mistral AI talonne Microsoft dans la transcription en français",
+          "lien": "https://www.lemondeinformatique.fr/donnees-ia/avec-voxtral-3-1-mistral-ai-talonne-microsoft-dans-la-transcription-en-francais",
+          "source": "Le Monde Informatique – Données & IA",
+          "date": "2026-12-22T08:40:00+00:00"
+        },
+        {
+          "titre": "Claude Opus et Sonnet 5.6 : Anthropic améliore les performances et restreint les usages sensibles",
+          "lien": "https://www.lemondeinformatique.fr/donnees-ia/claude-opus-et-sonnet-5-6-anthropic-ameliore-les-performances-et-restreint-les-usages-sensibles",
+          "source": "Le Monde Informatique – Données & IA",
+          "date": "2026-12-22T08:30:00+00:00"
+        },
+        {
+          "titre": "Claude Opus 5.6 mobilise des agents IA pour empêcher une fusion de code",
+          "lien": "https://www.lemondeinformatique.fr/donnees-ia/claude-opus-5-6-mobilise-des-agents-ia-pour-empecher-une-fusion-de-code",
+          "source": "Le Monde Informatique – Données & IA",
+          "date": "2026-12-22T07:30:00+00:00"
+        },
         {
           "titre": "Avec GPT-Ada, OpenAI réserve ses modèles d'IA de pointe à des partenaires sélectionnés",
           "lien": "https://www.lemondeinformatique.fr/donnees-ia/avec-gpt-ada-openai-reserve-ses-modeles-d-ia-de-pointe-a-des-partenaires-selectionnes",
@@ -45,30 +63,18 @@
           "lien": "https://www.lemondeinformatique.fr/donnees-ia/meta-prepare-muse-for-enterprise-pour-conquerir-les-grands-comptes",
           "source": "Le Monde Informatique – Données & IA",
           "date": "2026-12-18T13:00:00+00:00"
-        },
-        {
-          "titre": "Anthropic étend les capacités vocales de Claude",
-          "lien": "https://www.lemondeinformatique.fr/donnees-ia/anthropic-etend-les-capacites-vocales-de-claude",
-          "source": "Le Monde Informatique – Données & IA",
-          "date": "2026-12-18T09:13:52+00:00"
-        },
-        {
-          "titre": "Salesforce développe des agents IA capables d'améliorer ses propres modèles",
-          "lien": "https://www.lemondeinformatique.fr/donnees-ia/salesforce-developpe-des-agents-ia-capables-d-ameliorer-ses-propres-modeles",
-          "source": "Le Monde Informatique – Données & IA",
-          "date": "2026-12-18T08:30:00+00:00"
-        },
-        {
-          "titre": "Les agents d'IA coûtent plus que prévu à trois grandes entreprises sur quatre",
-          "lien": "https://www.actuia.com/actualite/les-agents-dia-coutent-plus-que-prevu-a-trois-grandes-entreprises-sur-quatre/",
-          "source": "ActuIA",
-          "date": "2026-12-18T08:26:00+00:00"
         }
       ]
     },
     "cyber": {
       "titre": "Cybersécurité des applications web",
       "articles": [
+        {
+          "titre": "Dirty Wrap (CVE-2026-145930) : cette faille Linux donne un accès root en une seconde",
+          "lien": "https://www.it-connect.fr/dirty-wrap-cve-2026-145930-faille-linux-root/",
+          "source": "IT-Connect",
+          "date": "2026-12-22T07:13:00+00:00"
+        },
         {
           "titre": "GPT-6.2 Cyber : l’IA d’OpenAI patche des firmwares sans avoir le code source",
           "lien": "https://www.it-connect.fr/openai-gpt-6-2-cyber-firmwares/",
@@ -122,12 +128,6 @@
           "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/nvidia-renforce-la-surveillance-des-utilisateurs-de-ses-puces-chez-les-fournisseurs-cloud",
           "source": "Le Monde Informatique – Cybersécurité & Conformité",
           "date": "2026-12-18T15:54:19+00:00"
-        },
-        {
-          "titre": "Régulation numérique : Meta débouté par la justice britannique face à Ofcom",
-          "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/regulation-numerique-meta-deboute-par-la-justice-britannique-face-a-ofcom",
-          "source": "Le Monde Informatique – Cybersécurité & Conformité",
-          "date": "2026-12-18T13:34:46+00:00"
         }
       ]
     }
