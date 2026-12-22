@@ -1,5 +1,5 @@
 window.VEILLE_FLUX = {
-  "mis_a_jour": "2026-12-21T19:06:21.492169+00:00",
+  "mis_a_jour": "2026-12-22T01:31:35.037325+00:00",
   "categories": {
     "ia": {
       "titre": "Intelligence artificielle et développement",
@@ -70,6 +70,18 @@ window.VEILLE_FLUX = {
       "titre": "Cybersécurité des applications web",
       "articles": [
         {
+          "titre": "GPT-6.2 Cyber : l’IA d’OpenAI patche des firmwares sans avoir le code source",
+          "lien": "https://www.it-connect.fr/openai-gpt-6-2-cyber-firmwares/",
+          "source": "IT-Connect",
+          "date": "2026-12-21T22:34:02+00:00"
+        },
+        {
+          "titre": "Apache et mod_php : deux failles critiques vieilles de plus de 20 ans corrigées dans PHP",
+          "lien": "https://www.it-connect.fr/faille-php-mod-php-cve-2026-151113-cve-2026-150630/",
+          "source": "IT-Connect",
+          "date": "2026-12-21T19:07:00+00:00"
+        },
+        {
           "titre": "Keycloak : la faille critique CVE-2026-127227 serait exploitée pour pirater des comptes",
           "lien": "https://www.it-connect.fr/keycloak-cve-2026-127227-faille-exploitee/",
           "source": "IT-Connect",
@@ -116,18 +128,6 @@ window.VEILLE_FLUX = {
           "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/regulation-numerique-meta-deboute-par-la-justice-britannique-face-a-ofcom",
           "source": "Le Monde Informatique – Cybersécurité & Conformité",
           "date": "2026-12-18T13:34:46+00:00"
-        },
-        {
-          "titre": "Face aux progrès de l'IA, l'Anssi recommande de renforcer la cryptographie RSA et ECC",
-          "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/face-aux-progres-de-l-ia-l-anssi-recommande-de-renforcer-la-cryptographie-rsa-et-ecc",
-          "source": "Le Monde Informatique – Cybersécurité & Conformité",
-          "date": "2026-12-18T12:03:45+00:00"
-        },
-        {
-          "titre": "PHP corrige cinq failles critiques dans ses versions 8.2 à 8.6",
-          "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/php-corrige-cinq-failles-critiques-dans-ses-versions-8-2-a-8-6",
-          "source": "Le Monde Informatique – Cybersécurité & Conformité",
-          "date": "2026-12-17T16:53:48+00:00"
         }
       ]
     }
