@@ -1,5 +1,5 @@
 {
-  "mis_a_jour": "2026-12-23T17:27:00.742150+00:00",
+  "mis_a_jour": "2026-12-23T23:06:24.105469+00:00",
   "categories": {
     "ia": {
       "titre": "Intelligence artificielle et développement",
@@ -70,6 +70,12 @@
       "titre": "Cybersécurité des applications web",
       "articles": [
         {
+          "titre": "Noyau Linux : 548 CVE publiées en une journée, dont une faille vieille de 14 ans",
+          "lien": "https://www.it-connect.fr/noyau-linux-548-cve-faille-tun-cve-2026-146388/",
+          "source": "IT-Connect",
+          "date": "2026-12-23T18:20:00+00:00"
+        },
+        {
           "titre": "Proxmox VE : un simple accès à la console suffit pour prendre le contrôle de l’hyperviseur (CVE-2026-157312)",
           "lien": "https://www.it-connect.fr/proxmox-ve-cve-2026-157312-console-acces-root/",
           "source": "IT-Connect",
@@ -86,12 +92,6 @@
           "lien": "https://www.it-connect.fr/faille-openwrt-uhttpd-acces-root/",
           "source": "IT-Connect",
           "date": "2026-12-22T16:15:00+00:00"
-        },
-        {
-          "titre": "iOS 27.3.1 : Apple corrige une faille zero-day dans l’outil de sauvegarde de l’iPhone (CVE-2026-145459)",
-          "lien": "https://www.it-connect.fr/ios-27-3-1-faille-zero-day-cve-2026-145459/",
-          "source": "IT-Connect",
-          "date": "2026-12-22T15:30:27+00:00"
         },
         {
           "titre": "Android, l'IA s'invite dans les logiciels malveillants, selon Zscaler",
