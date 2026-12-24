@@ -1,9 +1,15 @@
 window.VEILLE_FLUX = {
-  "mis_a_jour": "2026-12-24T03:22:44.800834+00:00",
+  "mis_a_jour": "2026-12-24T11:37:11.441437+00:00",
   "categories": {
     "ia": {
       "titre": "Intelligence artificielle et développement",
       "articles": [
+        {
+          "titre": "OpenAI va reprendre les tests de son modèle IA dont les agents avaient planifié un mariage",
+          "lien": "https://www.lemondeinformatique.fr/donnees-ia/openai-va-reprendre-les-tests-de-son-modele-ia-dont-les-agents-avaient-planifie-un-mariage",
+          "source": "Le Monde Informatique – Données & IA",
+          "date": "2026-12-24T10:00:00+00:00"
+        },
         {
           "titre": "Identité numérique européenne : le portefeuille EUDI attendu en France courant 2027",
           "lien": "https://www.lemondeinformatique.fr/donnees-ia/identite-numerique-europeenne-le-portefeuille-eudi-attendu-en-france-courant-2027",
@@ -57,18 +63,18 @@ window.VEILLE_FLUX = {
           "lien": "https://www.lemondeinformatique.fr/donnees-ia/avec-voxtral-3-1-mistral-ai-talonne-microsoft-dans-la-transcription-en-francais",
           "source": "Le Monde Informatique – Données & IA",
           "date": "2026-12-22T08:40:00+00:00"
-        },
-        {
-          "titre": "Claude Opus et Sonnet 5.6 : Anthropic améliore les performances et restreint les usages sensibles",
-          "lien": "https://www.lemondeinformatique.fr/donnees-ia/claude-opus-et-sonnet-5-6-anthropic-ameliore-les-performances-et-restreint-les-usages-sensibles",
-          "source": "Le Monde Informatique – Données & IA",
-          "date": "2026-12-22T08:30:00+00:00"
         }
       ]
     },
     "cyber": {
       "titre": "Cybersécurité des applications web",
       "articles": [
+        {
+          "titre": "Comment les cybercriminels délèguent leurs attaques à des agents IA",
+          "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/comment-les-cybercriminels-deleguent-leurs-attaques-a-des-agents-ia",
+          "source": "Le Monde Informatique – Cybersécurité & Conformité",
+          "date": "2026-12-24T08:00:00+00:00"
+        },
         {
           "titre": "Noyau Linux : 548 CVE publiées en une journée, dont une faille vieille de 14 ans",
           "lien": "https://www.it-connect.fr/noyau-linux-548-cve-faille-tun-cve-2026-146388/",
@@ -86,12 +92,6 @@ window.VEILLE_FLUX = {
           "lien": "https://www.it-connect.fr/ccijp-cyberattaque-fuite-donnees-journalistes/",
           "source": "IT-Connect",
           "date": "2026-12-22T21:59:00+00:00"
-        },
-        {
-          "titre": "OpenWrt : cette faille vieille de 13 ans permet de prendre le contrôle d’un routeur sans mot de passe",
-          "lien": "https://www.it-connect.fr/faille-openwrt-uhttpd-acces-root/",
-          "source": "IT-Connect",
-          "date": "2026-12-22T16:15:00+00:00"
         },
         {
           "titre": "Android, l'IA s'invite dans les logiciels malveillants, selon Zscaler",
