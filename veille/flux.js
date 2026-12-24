@@ -1,9 +1,15 @@
 window.VEILLE_FLUX = {
-  "mis_a_jour": "2026-12-24T11:37:11.441437+00:00",
+  "mis_a_jour": "2026-12-24T18:51:00.216536+00:00",
   "categories": {
     "ia": {
       "titre": "Intelligence artificielle et développement",
       "articles": [
+        {
+          "titre": "Cohere finalise sa fusion avec l'allemand Aleph Alpha",
+          "lien": "https://www.lemondeinformatique.fr/donnees-ia/cohere-finalise-sa-fusion-avec-l-allemand-aleph-alpha",
+          "source": "Le Monde Informatique – Données & IA",
+          "date": "2026-12-24T12:30:00+00:00"
+        },
         {
           "titre": "OpenAI va reprendre les tests de son modèle IA dont les agents avaient planifié un mariage",
           "lien": "https://www.lemondeinformatique.fr/donnees-ia/openai-va-reprendre-les-tests-de-son-modele-ia-dont-les-agents-avaient-planifie-un-mariage",
@@ -57,18 +63,24 @@ window.VEILLE_FLUX = {
           "lien": "https://www.lemondeinformatique.fr/donnees-ia/openai-lance-gpt-6-2-cyber",
           "source": "Le Monde Informatique – Données & IA",
           "date": "2026-12-22T10:30:30+00:00"
-        },
-        {
-          "titre": "Avec Voxtral 3.1, Mistral AI talonne Microsoft dans la transcription en français",
-          "lien": "https://www.lemondeinformatique.fr/donnees-ia/avec-voxtral-3-1-mistral-ai-talonne-microsoft-dans-la-transcription-en-francais",
-          "source": "Le Monde Informatique – Données & IA",
-          "date": "2026-12-22T08:40:00+00:00"
         }
       ]
     },
     "cyber": {
       "titre": "Cybersécurité des applications web",
       "articles": [
+        {
+          "titre": "Amendes.gouv.fr : un pirate revendique la fuite de 2,7 millions d'amendes et de données bancaires",
+          "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/amendes-gouv-fr-un-pirate-revendique-la-fuite-de-2-7-millions-d-amendes-et-de-donnees-bancaires",
+          "source": "Le Monde Informatique – Cybersécurité & Conformité",
+          "date": "2026-12-24T18:19:58+00:00"
+        },
+        {
+          "titre": "BNP Paribas Factor suspend son portail après la détection d'opérations inhabituelles",
+          "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/bnp-paribas-factor-suspend-son-portail-apres-la-detection-d-operations-inhabituelles",
+          "source": "Le Monde Informatique – Cybersécurité & Conformité",
+          "date": "2026-12-24T15:21:41+00:00"
+        },
         {
           "titre": "Comment les cybercriminels délèguent leurs attaques à des agents IA",
           "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/comment-les-cybercriminels-deleguent-leurs-attaques-a-des-agents-ia",
@@ -116,18 +128,6 @@ window.VEILLE_FLUX = {
           "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberstrikeai-le-framework-ia-qui-accelere-les-operations-des-cybercriminels",
           "source": "Le Monde Informatique – Cybersécurité & Conformité",
           "date": "2026-12-22T09:14:46+00:00"
-        },
-        {
-          "titre": "Le PDG de Microsoft alerte sur le coût croissant de la cybersécurité face à l'IA",
-          "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/le-pdg-de-microsoft-alerte-sur-le-cout-croissant-de-la-cybersecurite-face-a-l-ia",
-          "source": "Le Monde Informatique – Cybersécurité & Conformité",
-          "date": "2026-12-21T16:00:57+00:00"
-        },
-        {
-          "titre": "Fnac Darty victime d'une cyberattaque : les données personnelles de clients dérobées",
-          "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/fnac-darty-victime-d-une-cyberattaque-les-donnees-personnelles-de-clients-derobees",
-          "source": "Le Monde Informatique – Cybersécurité & Conformité",
-          "date": "2026-12-21T15:31:28+00:00"
         }
       ]
     }
