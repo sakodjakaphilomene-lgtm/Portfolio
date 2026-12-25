@@ -1,5 +1,5 @@
 window.VEILLE_FLUX = {
-  "mis_a_jour": "2026-12-25T14:03:03.424554+00:00",
+  "mis_a_jour": "2026-12-25T19:55:20.834289+00:00",
   "categories": {
     "ia": {
       "titre": "Intelligence artificielle et développement",
@@ -70,6 +70,12 @@ window.VEILLE_FLUX = {
       "titre": "Cybersécurité des applications web",
       "articles": [
         {
+          "titre": "Cyberattaques en série à Noël, de la place Beauvau à Suez et TotalEnergies",
+          "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-en-serie-a-noel-de-la-place-beauvau-a-suez-et-totalenergies",
+          "source": "Le Monde Informatique – Cybersécurité & Conformité",
+          "date": "2026-12-25T15:27:38+00:00"
+        },
+        {
           "titre": "Amendes.gouv.fr : un pirate revendique la fuite de 2,7 millions d'amendes et de données bancaires",
           "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/amendes-gouv-fr-un-pirate-revendique-la-fuite-de-2-7-millions-d-amendes-et-de-donnees-bancaires",
           "source": "Le Monde Informatique – Cybersécurité & Conformité",
@@ -122,12 +128,6 @@ window.VEILLE_FLUX = {
           "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-agentiques-les-entreprises-invitees-a-se-preparer-a-une-deconnexion-d-internet",
           "source": "Le Monde Informatique – Cybersécurité & Conformité",
           "date": "2026-12-22T10:49:57+00:00"
-        },
-        {
-          "titre": "CyberStrikeAI, le framework IA qui accélère les opérations des cybercriminels",
-          "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberstrikeai-le-framework-ia-qui-accelere-les-operations-des-cybercriminels",
-          "source": "Le Monde Informatique – Cybersécurité & Conformité",
-          "date": "2026-12-22T09:14:46+00:00"
         }
       ]
     }
