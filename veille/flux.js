@@ -1,5 +1,5 @@
 window.VEILLE_FLUX = {
-  "mis_a_jour": "2026-12-26T06:03:23.038213+00:00",
+  "mis_a_jour": "2026-12-26T13:17:33.727886+00:00",
   "categories": {
     "ia": {
       "titre": "Intelligence artificielle et développement",
@@ -70,6 +70,12 @@ window.VEILLE_FLUX = {
       "titre": "Cybersécurité des applications web",
       "articles": [
         {
+          "titre": "Microsoft Patch Tuesday : retour sur 2026, une année exceptionnelle avec 6 498 failles corrigées",
+          "lien": "https://www.it-connect.fr/patch-tuesday-bilan-2026/",
+          "source": "IT-Connect",
+          "date": "2026-12-26T07:00:00+00:00"
+        },
+        {
           "titre": "Cyberattaques en série à Noël, de la place Beauvau à Suez et TotalEnergies",
           "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-en-serie-a-noel-de-la-place-beauvau-a-suez-et-totalenergies",
           "source": "Le Monde Informatique – Cybersécurité & Conformité",
@@ -122,12 +128,6 @@ window.VEILLE_FLUX = {
           "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/safepay-revendique-le-vol-de-schemas-techniques-et-de-rapports-de-bugs-d-apple",
           "source": "Le Monde Informatique – Cybersécurité & Conformité",
           "date": "2026-12-22T12:30:00+00:00"
-        },
-        {
-          "titre": "Cyberattaques agentiques : les entreprises invitées à se préparer à une déconnexion d'Internet",
-          "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-agentiques-les-entreprises-invitees-a-se-preparer-a-une-deconnexion-d-internet",
-          "source": "Le Monde Informatique – Cybersécurité & Conformité",
-          "date": "2026-12-22T10:49:57+00:00"
         }
       ]
     }
