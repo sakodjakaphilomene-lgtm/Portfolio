@@ -1,9 +1,15 @@
 {
-  "mis_a_jour": "2026-12-27T10:25:29.790087+00:00",
+  "mis_a_jour": "2026-12-27T17:25:03.708704+00:00",
   "categories": {
     "ia": {
       "titre": "Intelligence artificielle et développement",
       "articles": [
+        {
+          "titre": "Mistral AI prévient des utilisateurs de Vibe d'une intrusion survenue début novembre",
+          "lien": "https://www.actuia.com/actualite/mistral-ai-previent-des-utilisateurs-de-vibe-dune-intrusion-survenue-debut-novembre/",
+          "source": "ActuIA",
+          "date": "2026-12-27T15:54:17+00:00"
+        },
         {
           "titre": "Cohere finalise sa fusion avec l'allemand Aleph Alpha",
           "lien": "https://www.lemondeinformatique.fr/donnees-ia/cohere-finalise-sa-fusion-avec-l-allemand-aleph-alpha",
@@ -57,18 +63,30 @@
           "lien": "https://www.lemondeinformatique.fr/donnees-ia/meta-deploie-muse-network-pour-faire-collaborer-les-assistants-ia-entre-eux",
           "source": "Le Monde Informatique – Données & IA",
           "date": "2026-12-22T11:08:27+00:00"
-        },
-        {
-          "titre": "OpenAI lance GPT-6.2 Cyber",
-          "lien": "https://www.lemondeinformatique.fr/donnees-ia/openai-lance-gpt-6-2-cyber",
-          "source": "Le Monde Informatique – Données & IA",
-          "date": "2026-12-22T10:30:30+00:00"
         }
       ]
     },
     "cyber": {
       "titre": "Cybersécurité des applications web",
       "articles": [
+        {
+          "titre": "Cette faille corrigée par iOS 27.3.1 permettait de pirater un iPhone via AirDrop",
+          "lien": "https://www.it-connect.fr/airdrop-faille-zero-click-iphone-cve-2026-114015/",
+          "source": "IT-Connect",
+          "date": "2026-12-27T16:00:00+00:00"
+        },
+        {
+          "titre": "MongoDB (CVE-2026-155101) : cette faille critique permet de changer le mot de passe de l’administrateur",
+          "lien": "https://www.it-connect.fr/faille-mongodb-ops-manager-cve-2026-155101/",
+          "source": "IT-Connect",
+          "date": "2026-12-27T13:28:00+00:00"
+        },
+        {
+          "titre": "Faille SMB dans Windows (CVE-2026-126983) : pas encore de correctif, voici comment vous protéger",
+          "lien": "https://www.it-connect.fr/faille-smb-windows-cve-2026-126983/",
+          "source": "IT-Connect",
+          "date": "2026-12-27T12:00:00+00:00"
+        },
         {
           "titre": "Microsoft Patch Tuesday : retour sur 2026, une année exceptionnelle avec 6 498 failles corrigées",
           "lien": "https://www.it-connect.fr/patch-tuesday-bilan-2026/",
@@ -106,28 +124,10 @@
           "date": "2026-12-23T18:20:00+00:00"
         },
         {
-          "titre": "Proxmox VE : un simple accès à la console suffit pour prendre le contrôle de l’hyperviseur (CVE-2026-157312)",
-          "lien": "https://www.it-connect.fr/proxmox-ve-cve-2026-157312-console-acces-root/",
-          "source": "IT-Connect",
-          "date": "2026-12-22T23:15:02+00:00"
-        },
-        {
           "titre": "Android, l'IA s'invite dans les logiciels malveillants, selon Zscaler",
           "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/android-l-ia-s-invite-dans-les-logiciels-malveillants-selon-zscaler",
           "source": "Le Monde Informatique – Cybersécurité & Conformité",
           "date": "2026-12-22T13:55:30+00:00"
-        },
-        {
-          "titre": "SafePay revendique le vol de schémas techniques et de rapports de bugs d'Apple",
-          "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/safepay-revendique-le-vol-de-schemas-techniques-et-de-rapports-de-bugs-d-apple",
-          "source": "Le Monde Informatique – Cybersécurité & Conformité",
-          "date": "2026-12-22T12:30:00+00:00"
-        },
-        {
-          "titre": "Cyberattaques agentiques : les entreprises invitées à se préparer à une déconnexion d'Internet",
-          "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-agentiques-les-entreprises-invitees-a-se-preparer-a-une-deconnexion-d-internet",
-          "source": "Le Monde Informatique – Cybersécurité & Conformité",
-          "date": "2026-12-22T10:49:57+00:00"
         }
       ]
     }
