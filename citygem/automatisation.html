@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Automatiser un cycle de balades</title><link rel="stylesheet" href="style.css"></head><body>
+<header><div class="w"><nav><a href="index.html">Accueil</a><a href="suivi.html">1. Suivi des ateliers</a><a href="guide.html">2. Guide et checklist</a><a href="bilan.html">3. Bilan financeurs</a><a href="automatisation.html" aria-current=page>Automatisation</a></nav><h1>Automatiser un cycle de balades</h1><p>L'idée : l'outil prépare les tâches répétitives, l'équipe relit et décide. Le temps gagné va aux seniors et aux partenaires.</p></div></header>
+<div class="info"><div class="w">Maquette de candidature de Djaka Sako. Les personnes, les séances et les chiffres sont des exemples inventés. Ce site n'est pas un site officiel de CityGem.</div></div>
+<main class="w">
+<h2>Essayer : que se passe-t-il ce jour-là ?</h2><p>Choisissez un jour. La simulation lit le cycle de janvier du <a href="suivi.html">suivi des ateliers</a> et montre ce qui serait préparé. Aucun message n'est envoyé.</p>
+<div class="barre"><label>Jour <input type="date" id="jour"></label><button id="suiv">Prochain jour avec une action</button></div>
+<h3 id="quand" aria-live="polite"></h3><ul class="al" id="actions"></ul>
+<h2>Où en est chaque automatisation</h2>
+<div class="t"><table><thead><tr><th>Tâche</th><th>Déclencheur</th><th>Ce que l'outil prépare</th><th>État</th></tr></thead><tbody>
+<tr><td>Rappel aux participants</td><td>La veille de la séance</td><td>Le SMS, envoyé par mail à la coordination</td><td><span class="ok">Script écrit</span>, testé en simulation. <a href="bilan.html#gs">Voir le script</a></td></tr>
+<tr><td>Repérer ce qui manque</td><td>À chaque modification du suivi</td><td>Les alertes : intervenant, remplaçant, diplôme, repérage</td><td><span class="ok">Fonctionne</span> dans le <a href="suivi.html">suivi</a></td></tr>
+<tr><td>Bilan pour les financeurs</td><td>À chaque réponse au questionnaire</td><td>Le texte du bilan avec les chiffres à jour</td><td><span class="ok">Fonctionne</span> dans le <a href="bilan.html">bilan</a></td></tr>
+<tr><td>Alerte une semaine avant</td><td>7 jours avant la séance</td><td>La liste des points à régler, par mail</td><td><span class="av">Idée</span>, simulée sur cette page</td></tr>
+<tr><td>Envoi du questionnaire</td><td>Le lendemain de la séance</td><td>Le lien des 4 questions pour les participants</td><td><span class="av">Idée</span>, simulée sur cette page</td></tr>
+<tr><td>Envoi direct des SMS</td><td>La veille de la séance</td><td>Le SMS part sans copier-coller</td><td><span class="av">Idée</span>, demande un prestataire SMS</td></tr>
+</tbody></table></div>
+<h2>Par où je commencerais</h2><ol><li>Regarder avec l'équipe quelles tâches reviennent chaque semaine et combien de temps elles prennent.</li><li>En automatiser une seule, par exemple le rappel de la veille, sur un seul cycle.</li><li>Comparer la présence et le temps passé avant et après, puis décider de la suite.</li></ol>
+<h2>Ce qui reste humain</h2><p>Une personne relit chaque message avant l'envoi. Les seniors sans smartphone sont appelés. Les numéros de téléphone restent dans un fichier à accès limité, et l'accord des participants est demandé avant tout SMS.</p>
+</main>
+<script src="commun.js"></script><script>
+const c = lire('cycles', CYCLES).hiver, eapa = lire('eapa', EAPA);
+const plus = (d, n) => { const x = new Date(d + 'T12:00'); x.setDate(x.getDate() + n); return x.toLocaleDateString('sv-SE'); };
+const ok = n => eapa.find(e => e.nom === n)?.verifie;
+function actions(j) {
+  const l = [];
+  c.seances.forEach((x, i) => {
+    const n = `séance ${i + 1} (${x.parcours})`;
+    if (plus(x.date, -7) === j) {
+      const m = [!x.eapa ? 'trouver un intervenant' : !ok(x.eapa) && `vérifier le diplôme de ${x.eapa}`, !x.remplacant ? 'trouver un remplaçant' : !ok(x.remplacant) && `vérifier le diplôme de ${x.remplacant}`, !x.bancs && 'repérer les bancs', !x.wc && 'repérer les toilettes'].filter(Boolean);
+      l.push(['Alerte à une semaine, ' + n, m.length ? 'À faire : ' + m.join(', ') + '.' : 'Tout est prêt, aucun mail à envoyer.']);
+    }
+    if (plus(x.date, -1) === j) l.push(['Rappel de la veille, ' + n, `SMS prêt pour ${x.inscrits} inscrits : « Bonjour, votre balade CityGem a lieu demain à ${x.heure.replace(':', ' h ')}. Parcours : ${x.parcours}. Si vous ne pouvez pas venir, répondez NON. »`]);
+    if (plus(x.date, 1) === j) l.push(['Questionnaire, ' + n, 'Message prêt : « Merci pour votre participation hier. Donnez votre avis en 4 questions. »']);
+    if (i === c.seances.length - 1 && plus(x.date, 2) === j) l.push(['Bilan du cycle', 'Le cycle est terminé : le bilan est prêt à relire pour les financeurs.']);
+  });
+  return l;
+}
+function montrer() {
+  const j = $('#jour').value; if (!j) return;
+  const l = actions(j);
+  $('#quand').textContent = jour(j);
+  $('#actions').innerHTML = l.map(a => `<li><strong>${esc(a[0])}</strong><br>${esc(a[1])}</li>`).join('') || '<li>Rien à préparer ce jour-là.</li>';
+}
+$('#jour').onchange = montrer;
+$('#suiv').onclick = () => {
+  let d = $('#jour').value || '2026-12-28';
+  for (let k = 0; k < 60; k++) { d = plus(d, 1); if (actions(d).length) break; }
+  if (!actions(d).length) d = plus(c.seances[0].date, -7);
+  $('#jour').value = d; montrer();
+};
+$('#jour').value = plus(c.seances[0].date, -1); montrer();
+</script></body></html>
