@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Suivi du cycle d'ateliers</title><link rel="stylesheet" href="style.css"></head><body>
+<header><div class="w"><nav><a href="index.html">Accueil</a><a href="suivi.html" aria-current=page>1. Suivi des ateliers</a><a href="guide.html">2. Guide et checklist</a><a href="bilan.html">3. Bilan financeurs</a></nav><h1>Suivi du cycle d'ateliers</h1><p>Tout est modifiable. Changez un intervenant ou une présence : les alertes et les chiffres se recalculent.</p></div></header>
+<div class="info"><div class="w">Maquette de candidature de Djaka Sako. Les personnes, les séances et les chiffres sont des exemples inventés. Ce site n'est pas un site officiel de CityGem.</div></div>
+<main class="w">
+<div class="barre"><label>Cycle <select id="cycle"></select></label><button class="s" id="export">Exporter en CSV</button><button class="s" id="reset">Revenir à l'exemple</button></div>
+<div class="k" id="kpi"></div>
+<h2>À régler</h2><ul class="al" id="alertes" aria-live="polite"></ul>
+<h2>Les 5 séances</h2><div class="t"><table><thead><tr><th>Séance</th><th>Parcours</th><th>Repérage</th><th>Intervenant EAPA</th><th>Remplaçant</th><th>Inscrits</th><th>Présents</th><th>SMS J-1</th></tr></thead><tbody id="seances"></tbody></table></div>
+<div id="zonesms"></div>
+<h2>Les intervenants EAPA</h2><p>EAPA : enseignant en activité physique adaptée. Un intervenant dont le diplôme n'est pas vérifié déclenche une alerte.</p>
+<div class="t"><table><thead><tr><th>Nom</th><th>Secteur</th><th>Diplôme</th><th>Diplôme vérifié</th></tr></thead><tbody id="eapa"></tbody></table></div></main>
+<script src="commun.js"></script><script>
+let cycles = lire('cycles', CYCLES), eapa = lire('eapa', EAPA), id = 'hiver';
+const c = () => cycles[id];
+const sauver = () => { garder('cycles', cycles); garder('eapa', eapa); afficher(); };
+const valide = n => eapa.find(e => e.nom === n)?.verifie;
+// Remplaçant conseillé : diplôme vérifié, différent du titulaire, même secteur en priorité.
+const conseil = x => eapa.filter(e => e.verifie && e.nom !== x.eapa).sort((a, b) => (b.secteur === c().secteur) - (a.secteur === c().secteur))[0];
+function alertes() {
+  const l = [];
+  c().seances.forEach((x, i) => {
+    if (x.presents !== null) return;
+    const q = `Séance ${i + 1}, ${jour(x.date)}`, aj = (t, a, v) => l.push({ q, t, i, a, v });
+    if (!x.eapa) { const e = eapa.find(e => e.verifie && e.secteur === c().secteur && e.nom !== x.remplacant); aj('aucun intervenant.', e && 'eapa', e?.nom); }
+    else if (!valide(x.eapa)) aj(`le diplôme de ${x.eapa} n'est pas vérifié.`);
+    if (!x.remplacant) { const e = x.eapa && conseil(x); aj('aucun remplaçant.', e && 'remplacant', e?.nom); }
+    else if (x.remplacant === x.eapa) aj('le remplaçant est la même personne que l\'intervenant.');
+    else if (!valide(x.remplacant)) aj(`le diplôme du remplaçant ${x.remplacant} n'est pas vérifié.`);
+    if (!x.bancs || !x.wc) aj('repérage incomplet (' + [!x.bancs && 'bancs', !x.wc && 'toilettes'].filter(Boolean).join(' et ') + ').');
+  });
+  return l;
+}
+const choix = (i, ch, v) => `<select data-i="${i}" data-c="${ch}" aria-label="${ch === 'eapa' ? 'Intervenant' : 'Remplaçant'} séance ${i + 1}"><option value="">À trouver</option>${eapa.map(e => `<option ${e.nom === v ? 'selected' : ''}>${esc(e.nom)}</option>`).join('')}</select>`;
+function afficher() {
+  $('#cycle').innerHTML = Object.entries(cycles).map(([k, v]) => `<option value="${k}" ${k === id ? 'selected' : ''}>${esc(v.nom)}</option>`).join('');
+  const p = presence(c().seances), l = alertes();
+  $('#kpi').innerHTML = `<div><b>${p.faites} / ${c().seances.length}</b>séances réalisées</div><div><b>${p.faites ? nb(p.moyenne) : '–'}</b>présents par séance${p.faites ? ` sur ${nb(p.inscritsMoyen)} inscrits` : ''}</div><div><b>${p.faites ? nb(p.taux, 0) + ' %' : '–'}</b>de présence</div><div><b>${l.length}</b>${l.length > 1 ? 'points' : 'point'} à régler</div>`;
+  $('#alertes').innerHTML = l.map((a, n) => `<li><strong>${a.q} :</strong> ${esc(a.t)} ${a.a ? `<button class="p" data-n="${n}">Affecter ${esc(a.v)}</button>` : ''}</li>`).join('') || '<li class="ok">Rien à régler sur ce cycle.</li>';
+  $('#alertes').onclick = e => { const a = l[e.target.dataset.n]; if (a) { c().seances[a.i][a.a] = a.v; sauver(); } };
+  $('#seances').innerHTML = c().seances.map((x, i) => `<tr><td><strong>${i + 1}.</strong> ${jour(x.date)}<br>${x.heure.replace(':', ' h ')}</td><td>${esc(x.parcours)}</td>
+<td><label><input type="checkbox" data-i="${i}" data-c="bancs" ${x.bancs ? 'checked' : ''}> bancs</label><br><label><input type="checkbox" data-i="${i}" data-c="wc" ${x.wc ? 'checked' : ''}> toilettes</label></td>
+<td>${choix(i, 'eapa', x.eapa)}</td><td>${choix(i, 'remplacant', x.remplacant)}</td>
+<td><input type="number" min="0" max="99" data-i="${i}" data-c="inscrits" value="${x.inscrits}" aria-label="Inscrits séance ${i + 1}"></td>
+<td><input type="number" min="0" max="${x.inscrits}" data-i="${i}" data-c="presents" value="${x.presents ?? ''}" aria-label="Présents séance ${i + 1}"></td>
+<td>${x.sms ? '<span class="ok">Envoyé</span>' : `<button class="p" data-sms="${i}">Préparer</button>`}</td></tr>`).join('');
+  $('#eapa').innerHTML = eapa.map((e, i) => `<tr><td>${esc(e.nom)}</td><td>${esc(e.secteur)}</td><td>${esc(e.diplome)}</td><td><label><input type="checkbox" data-e="${i}" ${e.verifie ? 'checked' : ''}> ${e.verifie ? 'oui' : 'non'}</label></td></tr>`).join('');
+}
+$('#cycle').onchange = e => { id = e.target.value; $('#zonesms').innerHTML = ''; afficher(); };
+$('#seances').onchange = e => {
+  const { i, c: ch } = e.target.dataset, x = c().seances[i], v = e.target;
+  if (v.type === 'checkbox') x[ch] = v.checked;
+  else if (v.type === 'number') {
+    if (ch === 'presents' && v.value === '') x.presents = null;
+    else x[ch] = Math.max(0, Math.min(ch === 'presents' ? x.inscrits : 99, Math.round(+v.value) || 0));
+    if (x.presents !== null) x.presents = Math.min(x.presents, x.inscrits);
+  } else x[ch] = v.value;
+  sauver();
+};
+$('#eapa').onchange = e => { eapa[e.target.dataset.e].verifie = e.target.checked; sauver(); };
+$('#seances').onclick = e => {
+  const i = e.target.dataset.sms; if (i === undefined) return;
+  const x = c().seances[i], t = `Bonjour, votre balade CityGem a lieu demain, ${jour(x.date)}, à ${x.heure.replace(':', ' h ')}. Parcours : ${x.parcours}. Pensez à de bonnes chaussures et à une bouteille d'eau. Si vous ne pouvez pas venir, répondez NON à ce message. À demain !`;
+  $('#zonesms').innerHTML = `<h2>SMS à envoyer le ${jour(veille(x.date))}</h2><p>Pour les ${x.inscrits} inscrits de la séance ${+i + 1}.</p><div class="sms">${esc(t)}</div><div class="barre"><button id="cp">Copier le SMS</button><button class="s" id="fait">Marquer comme envoyé</button></div>`;
+  $('#cp').onclick = b => copier(t, b.target);
+  $('#fait').onclick = () => { x.sms = true; $('#zonesms').innerHTML = ''; sauver(); };
+  $('#zonesms').scrollIntoView({ block: 'center' });
+};
+$('#export').onclick = () => csv(`suivi-${id}.csv`, [['Séance', 'Date', 'Heure', 'Parcours', 'Bancs', 'Toilettes', 'Intervenant', 'Remplaçant', 'Inscrits', 'Présents', 'SMS J-1'], ...c().seances.map((x, i) => [i + 1, x.date, x.heure, x.parcours, x.bancs ? 'oui' : 'non', x.wc ? 'oui' : 'non', x.eapa, x.remplacant, x.inscrits, x.presents ?? '', x.sms ? 'envoyé' : 'à envoyer'])]);
+$('#reset').onclick = () => { cycles = structuredClone(CYCLES); eapa = structuredClone(EAPA); $('#zonesms').innerHTML = ''; sauver(); };
+afficher();
+</script></body></html>

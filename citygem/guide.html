@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Guide seniors et checklist terrain</title><link rel="stylesheet" href="style.css"></head><body>
+<header><div class="w"><nav><a href="index.html">Accueil</a><a href="suivi.html">1. Suivi des ateliers</a><a href="guide.html" aria-current=page>2. Guide et checklist</a><a href="bilan.html">3. Bilan financeurs</a></nav><h1>Guide seniors et checklist terrain</h1><p>D'un côté le guide remis aux participants, de l'autre la checklist que l'équipe remplit pendant le repérage du parcours.</p></div></header>
+<div class="info"><div class="w">Maquette de candidature de Djaka Sako. Les personnes, les séances et les chiffres sont des exemples inventés. Ce site n'est pas un site officiel de CityGem.</div></div>
+<main class="w">
+<div class="barre"><button id="og" aria-pressed="true">Guide seniors</button><button id="oc" class="s" aria-pressed="false">Checklist terrain</button><button class="s" onclick="print()">Imprimer</button></div>
+<section id="guide"><div class="barre"><button class="s" id="moins" aria-label="Réduire le texte">A −</button><button class="s" id="plus" aria-label="Agrandir le texte">A +</button><button class="s" id="ecouter">Écouter le guide</button></div>
+<div class="guide" id="texte">
+<h2>La veille</h2><ol><li>Vous recevez un SMS avec l'heure et le lieu du rendez-vous.</li><li>Vous ne pouvez pas venir ? Répondez NON au SMS.</li><li>Chargez votre téléphone.</li></ol>
+<h2>Dans votre sac</h2><ul><li>Une bouteille d'eau.</li><li>De bonnes chaussures, déjà portées.</li><li>Un vêtement chaud ou une casquette, selon le temps.</li><li>Vos médicaments habituels et le numéro d'un proche.</li></ul>
+<h2>Installer l'application CityGem</h2><ol><li>Ouvrez l'App Store (iPhone) ou le Play Store (Android).</li><li>Écrivez CityGem dans la recherche.</li><li>Appuyez sur Obtenir ou Installer.</li><li>Quand le téléphone demande votre position, acceptez : elle sert à vous guider pendant la balade.</li></ol><p>Pas de smartphone ? Venez quand même, l'animateur vous guide.</p>
+<h2>Pendant la balade</h2><ul><li>Marchez à votre rythme. Le groupe attend tout le monde.</li><li>Vous êtes fatigué ? Dites-le, on s'arrête sur un banc.</li><li>Vertige, douleur ou essoufflement : arrêtez-vous et prévenez l'animateur.</li><li>En cas d'urgence, le numéro est le 15 ou le 112.</li></ul>
+<h2>Après la balade</h2><ul><li>Buvez un peu d'eau et reposez-vous.</li><li>Répondez aux 4 questions sur la séance.</li><li>Notez la date de la prochaine balade.</li></ul></div></section>
+<section id="check" hidden><div class="barre"><label>Parcours <input id="parcours" maxlength="80"></label><label>Date du repérage <input type="date" id="date"></label></div>
+<p>Répondez à chaque point. Les points marqués « indispensable » bloquent le parcours s'ils sont absents.</p><ul class="points" id="points"></ul>
+<label for="notes"><strong>Remarques</strong></label><br><textarea id="notes" rows="3" style="width:100%" maxlength="600"></textarea>
+<h2>Résultat</h2><div id="res" aria-live="polite"></div><div class="barre"><button class="s" id="vider">Vider la checklist</button></div></section></main>
+<script src="commun.js"></script><script>
+const POINTS = [['Un banc au moins tous les 300 m environ', 1], ['Des toilettes accessibles au départ ou sur le trajet', 1], ['Un trajet sans escalier, ou avec un détour possible', 1], ['Un sol stable : ni pavés glissants ni racines', 1], ['Des traversées de rue avec feu ou passage piéton', 1], ['Un accès possible pour les secours', 1], ['Une distance adaptée au groupe', 1], ['Un arrêt de bus ou de métro proche du départ'], ['Un point d\'eau ou un café sur le trajet'], ['De l\'ombre ou un abri en cas de pluie'], ['Un point de rendez-vous facile à trouver'], ['Le réseau mobile passe sur tout le trajet'], ['Un endroit calme pour écouter les récits']];
+const VIDE = { parcours: 'Lac Daumesnil', date: '', notes: '', r: {} };
+let f = lire('checklist', VIDE), taille = 22;
+const vue = g => { $('#guide').hidden = !g; $('#check').hidden = g; $('#og').setAttribute('aria-pressed', g); $('#oc').setAttribute('aria-pressed', !g); if (!g) speechSynthesis?.cancel(); };
+$('#og').onclick = () => vue(true); $('#oc').onclick = () => vue(false);
+if (location.hash === '#checklist') vue(false);
+const police = d => { taille = Math.min(34, Math.max(18, taille + d)); $('#texte').style.setProperty('--g', taille + 'px'); };
+$('#plus').onclick = () => police(3); $('#moins').onclick = () => police(-3);
+if (!('speechSynthesis' in window)) $('#ecouter').hidden = true;
+$('#ecouter').onclick = e => {
+  if (speechSynthesis.speaking) { speechSynthesis.cancel(); e.target.textContent = 'Écouter le guide'; return; }
+  const lignes = [...document.querySelectorAll('#texte h2,#texte li,#texte p')];
+  lignes.forEach((n, i) => { const u = new SpeechSynthesisUtterance(n.textContent); u.lang = 'fr-FR'; u.rate = .85; if (i === lignes.length - 1) u.onend = () => e.target.textContent = 'Écouter le guide'; speechSynthesis.speak(u); });
+  e.target.textContent = 'Arrêter la lecture';
+};
+function resultat() {
+  const rep = POINTS.map((p, i) => f.r[i]), manque = rep.filter(x => !x).length, non = POINTS.filter((p, i) => f.r[i] === 'non'), bloc = non.filter(p => p[1]);
+  const li = l => '<ul>' + l.map(p => `<li>${esc(p[0])}</li>`).join('') + '</ul>';
+  $('#res').innerHTML = bloc.length ? `<p class="ko">Parcours à modifier : il manque un point indispensable.</p>${li(bloc)}`
+    : manque ? `<p class="av">Repérage en cours : encore ${manque} ${manque > 1 ? 'points' : 'point'} à vérifier.</p>`
+    : non.length ? `<p class="av">Parcours validé, avec des points à anticiper :</p>${li(non)}` : '<p class="ok">Parcours validé : tous les points sont bons.</p>';
+}
+function afficher() {
+  $('#parcours').value = f.parcours; $('#date').value = f.date; $('#notes').value = f.notes;
+  $('#points').innerHTML = POINTS.map((p, i) => `<li role="group" aria-label="${esc(p[0])}"><span>${esc(p[0])}${p[1] ? ' <strong>(indispensable)</strong>' : ''}</span><span>${['oui', 'non'].map(v => `<label style="margin-left:1rem"><input type="radio" name="p${i}" value="${v}" ${f.r[i] === v ? 'checked' : ''}> ${v}</label>`).join('')}</span></li>`).join('');
+  resultat();
+}
+$('#check').oninput = e => { if (e.target.type === 'radio') f.r[e.target.name.slice(1)] = e.target.value; else f[e.target.id] = e.target.value; garder('checklist', f); resultat(); };
+$('#vider').onclick = () => { f = structuredClone(VIDE); garder('checklist', f); afficher(); };
+afficher();
+</script></body></html>

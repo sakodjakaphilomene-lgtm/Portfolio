@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Bilan financeurs et automatisation</title><link rel="stylesheet" href="style.css"></head><body>
+<header><div class="w"><nav><a href="index.html">Accueil</a><a href="suivi.html">1. Suivi des ateliers</a><a href="guide.html">2. Guide et checklist</a><a href="bilan.html" aria-current=page>3. Bilan financeurs</a></nav><h1>Bilan financeurs et automatisation</h1><p>Le bilan reprend les présences du suivi et les réponses au questionnaire. Ajoutez une réponse : le texte se met à jour.</p></div></header>
+<div class="info"><div class="w">Maquette de candidature de Djaka Sako. Les personnes, les séances et les chiffres sont des exemples inventés. Ce site n'est pas un site officiel de CityGem.</div></div>
+<main class="w">
+<div class="k" id="kpi"></div>
+<h2 class="np">Le questionnaire : 4 questions</h2><form id="q" class="np">
+<fieldset><legend>1. Quelle note donnez-vous à la séance ?</legend><label><input type="radio" name="note" value="1" required> 1</label><label><input type="radio" name="note" value="2"> 2</label><label><input type="radio" name="note" value="3"> 3</label><label><input type="radio" name="note" value="4"> 4</label><label><input type="radio" name="note" value="5"> 5</label></fieldset>
+<fieldset><legend>2. Le rythme était-il adapté ?</legend><label><input type="radio" name="rythme" value="oui" required> Oui</label><label><input type="radio" name="rythme" value="non"> Non</label></fieldset>
+<fieldset><legend>3. Avez-vous fait de nouvelles rencontres ?</legend><label><input type="radio" name="lien" value="oui" required> Oui</label><label><input type="radio" name="lien" value="non"> Non</label></fieldset>
+<fieldset><legend>4. Avez-vous envie de continuer à marcher ?</legend><label><input type="radio" name="suite" value="oui" required> Oui</label><label><input type="radio" name="suite" value="non"> Non</label></fieldset>
+<button>Ajouter la réponse</button> <span id="merci" role="status"></span></form>
+<h2 class="np">Le bilan prêt à envoyer</h2><div class="barre"><button onclick="print()">Imprimer ou enregistrer en PDF</button><button class="s" id="cp">Copier le texte</button><button class="s" id="export">Exporter les réponses</button><button class="s" id="reset">Revenir à l'exemple</button></div>
+<article class="doc" id="doc"></article>
+<section class="np"><h2>Automatiser les rappels avec Google Sheets</h2><p>Chaque matin, ce script cherche les séances du lendemain et envoie par mail à la coordination le SMS prêt à transférer. L'envoi direct des SMS demande un prestataire payant : ce serait l'étape suivante.</p>
+<div class="barre"><button class="s" id="cgs">Copier le script</button></div><pre id="gs">// Rappels J-1 : à coller dans Google Sheets, menu Extensions &gt; Apps Script.
+// Feuille &quot;Séances&quot;, ligne 1 = titres :
+// A Date | B Heure | C Parcours | D Intervenant | E Inscrits | F Rappel
+const COORDINATION = &#x27;adresse@exemple.fr&#x27;; // à remplacer
+
+function rappelsVeille() {
+  const feuille = SpreadsheetApp.getActive().getSheetByName(&#x27;Séances&#x27;);
+  const zone = Session.getScriptTimeZone();
+  const jour = d =&gt; Utilities.formatDate(d, zone, &#x27;yyyy-MM-dd&#x27;);
+  const demain = new Date();
+  demain.setDate(demain.getDate() + 1);
+
+  feuille.getDataRange().getDisplayValues().slice(1).forEach((l, i) =&gt; {
+    const date = feuille.getRange(i + 2, 1).getValue();
+    if (!(date instanceof Date) || jour(date) !== jour(demain) || l[5]) return;
+    const sms = `Bonjour, votre balade CityGem a lieu demain à ${l[1]}. ` +
+      `Parcours : ${l[2]}. Si vous ne pouvez pas venir, répondez NON.`;
+    MailApp.sendEmail(COORDINATION, `SMS à envoyer aujourd&#x27;hui : ${l[2]}`,
+      `Intervenant : ${l[3]}\nInscrits : ${l[4]}\n\n${sms}`);
+    feuille.getRange(i + 2, 6).setValue(&#x27;Préparé&#x27;);
+  });
+}
+
+// À lancer une seule fois : le rappel tourne ensuite chaque matin vers 9 h.
+function installer() {
+  ScriptApp.newTrigger(&#x27;rappelsVeille&#x27;).timeBased().everyDays(1).atHour(9).create();
+}</pre></section></main>
+<script src="commun.js"></script><script>
+const R = (note, rythme, lien, suite) => ({ note, rythme, lien, suite });
+const REP = [R(5,'oui','oui','oui'), R(5,'oui','oui','oui'), R(4,'non','oui','oui'), R(5,'oui','oui','oui'), R(5,'oui','non','oui'), R(5,'oui','oui','oui'), R(4,'oui','oui','oui'), R(5,'oui','oui','oui'), R(5,'oui','oui','oui'), R(5,'oui','non','oui')];
+let rep = lire('reponses', REP);
+const part = ch => rep.filter(r => r[ch] === 'oui').length;
+function afficher() {
+  const c = lire('cycles', CYCLES).automne, p = presence(c.seances), n = rep.length, moy = rep.reduce((a, r) => a + r.note, 0) / n;
+  $('#kpi').innerHTML = `<div><b>${nb(p.taux, 0)} %</b>de présence</div><div><b>${nb(moy)} / 5</b>de satisfaction</div><div><b>${n}</b>réponses au questionnaire</div>`;
+  $('#doc').innerHTML = `<h2 style="margin-top:0">Bilan du cycle de balades, automne 2026</h2><p>Exemple pour un CCAS à Vincennes (données fictives)</p>
+<h3>L'action</h3><p>${p.faites} séances de marche encadrées par un enseignant en activité physique adaptée ont été réalisées. Les parcours ont été repérés avant chaque séance, avec des bancs et des toilettes sur le trajet.</p>
+<h3>La participation</h3><p>${p.total} présences pour ${p.inscrits} inscriptions, soit ${nb(p.moyenne)} participants en moyenne sur ${nb(p.inscritsMoyen)} inscrits (${nb(p.taux, 0)} %).</p>
+<div class="t"><table><thead><tr><th>Date</th><th>Parcours</th><th>Inscrits</th><th>Présents</th></tr></thead><tbody>${c.seances.map(x => `<tr><td>${jour(x.date)}</td><td>${esc(x.parcours)}</td><td>${x.inscrits}</td><td>${x.presents ?? 'à venir'}</td></tr>`).join('')}</tbody></table></div>
+<h3 style="margin-top:1.2em">L'avis des participants</h3><ul><li>Note moyenne : ${nb(moy)} sur 5 (${n} réponses).</li><li>Rythme jugé adapté : ${part('rythme')} sur ${n}.</li><li>Nouvelles rencontres : ${part('lien')} sur ${n}.</li><li>Envie de continuer à marcher : ${part('suite')} sur ${n}.</li></ul>
+<h3>La suite proposée</h3><p>${part('rythme') < n ? 'Prévoir deux rythmes de marche, car tous les participants n\'ont pas trouvé l\'allure adaptée. ' : ''}${p.taux < 80 ? 'Renforcer les rappels, car la présence est sous 80 %. ' : 'Garder le rappel de la veille. '}Proposer un nouveau cycle aux participants qui veulent continuer.</p>`;
+}
+$('#q').onsubmit = e => { e.preventDefault(); const d = Object.fromEntries(new FormData(e.target)); d.note = +d.note; rep.push(d); garder('reponses', rep); e.target.reset(); $('#merci').textContent = 'Réponse ajoutée au bilan.'; afficher(); };
+$('#cp').onclick = e => copier($('#doc').innerText, e.target);
+$('#cgs').onclick = e => copier($('#gs').textContent, e.target);
+$('#export').onclick = () => csv('reponses.csv', [['Note', 'Rythme adapté', 'Rencontres', 'Envie de continuer'], ...rep.map(r => [r.note, r.rythme, r.lien, r.suite])]);
+$('#reset').onclick = () => { rep = structuredClone(REP); garder('reponses', rep); $('#merci').textContent = ''; afficher(); };
+afficher();
+</script></body></html>
