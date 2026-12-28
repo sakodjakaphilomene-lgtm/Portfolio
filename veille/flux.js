@@ -1,5 +1,5 @@
 window.VEILLE_FLUX = {
-  "mis_a_jour": "2026-12-28T02:52:56.340650+00:00",
+  "mis_a_jour": "2026-12-28T11:42:29.662190+00:00",
   "categories": {
     "ia": {
       "titre": "Intelligence artificielle et développement",
@@ -70,6 +70,24 @@ window.VEILLE_FLUX = {
       "titre": "Cybersécurité des applications web",
       "articles": [
         {
+          "titre": "Semi-conducteurs : Donald Trump s'apprête à renforcer les restrictions américaines sur les exportations de puces vers la Chine",
+          "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/semi-conducteurs-donald-trump-s-apprete-a-renforcer-les-restrictions-americaines-sur-les-exportations-de-puces-vers-la-chine",
+          "source": "Le Monde Informatique – Cybersécurité & Conformité",
+          "date": "2026-12-28T10:33:47+00:00"
+        },
+        {
+          "titre": "Adminer : cette faille critique permet d’exécuter du code depuis la page de connexion",
+          "lien": "https://www.it-connect.fr/faille-critique-adminer-6-3-4/",
+          "source": "IT-Connect",
+          "date": "2026-12-28T10:00:00+00:00"
+        },
+        {
+          "titre": "authentik (CVE-2026-160086) : des exploits circulent, avez-vous installé le correctif de novembre ?",
+          "lien": "https://www.it-connect.fr/faille-authentik-cve-2026-160086/",
+          "source": "IT-Connect",
+          "date": "2026-12-28T05:00:00+00:00"
+        },
+        {
           "titre": "Cette faille corrigée par iOS 27.3.1 permettait de pirater un iPhone via AirDrop",
           "lien": "https://www.it-connect.fr/airdrop-faille-zero-click-iphone-cve-2026-114015/",
           "source": "IT-Connect",
@@ -110,24 +128,6 @@ window.VEILLE_FLUX = {
           "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/bnp-paribas-factor-suspend-son-portail-apres-la-detection-d-operations-inhabituelles",
           "source": "Le Monde Informatique – Cybersécurité & Conformité",
           "date": "2026-12-24T15:21:41+00:00"
-        },
-        {
-          "titre": "Comment les cybercriminels délèguent leurs attaques à des agents IA",
-          "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/comment-les-cybercriminels-deleguent-leurs-attaques-a-des-agents-ia",
-          "source": "Le Monde Informatique – Cybersécurité & Conformité",
-          "date": "2026-12-24T08:00:00+00:00"
-        },
-        {
-          "titre": "Noyau Linux : 548 CVE publiées en une journée, dont une faille vieille de 14 ans",
-          "lien": "https://www.it-connect.fr/noyau-linux-548-cve-faille-tun-cve-2026-146388/",
-          "source": "IT-Connect",
-          "date": "2026-12-23T18:20:00+00:00"
-        },
-        {
-          "titre": "Android, l'IA s'invite dans les logiciels malveillants, selon Zscaler",
-          "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/android-l-ia-s-invite-dans-les-logiciels-malveillants-selon-zscaler",
-          "source": "Le Monde Informatique – Cybersécurité & Conformité",
-          "date": "2026-12-22T13:55:30+00:00"
         }
       ]
     }
