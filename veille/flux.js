@@ -1,5 +1,5 @@
 window.VEILLE_FLUX = {
-  "mis_a_jour": "2026-12-28T11:42:29.662190+00:00",
+  "mis_a_jour": "2026-12-28T22:35:04.739667+00:00",
   "categories": {
     "ia": {
       "titre": "Intelligence artificielle et développement",
@@ -70,6 +70,42 @@ window.VEILLE_FLUX = {
       "titre": "Cybersécurité des applications web",
       "articles": [
         {
+          "titre": "Vim : un simple fichier texte peut exécuter des commandes à votre insu (CVE-2026-160591)",
+          "lien": "https://www.it-connect.fr/vim-faille-cve-2026-160591-fichier-texte/",
+          "source": "IT-Connect",
+          "date": "2026-12-28T22:18:00+00:00"
+        },
+        {
+          "titre": "Cyberattaque chez Mistral AI : le code et les secrets d’utilisateurs de Vibe potentiellement exposés",
+          "lien": "https://www.it-connect.fr/cyberattaque-mistral-ai-vibe/",
+          "source": "IT-Connect",
+          "date": "2026-12-28T21:35:52+00:00"
+        },
+        {
+          "titre": "XEFI visé par le groupe de hackers WASP, qui menace de publier des données",
+          "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/xefi-vise-par-le-groupe-de-hackers-wasp-qui-menace-de-publier-des-donnees",
+          "source": "Le Monde Informatique – Cybersécurité & Conformité",
+          "date": "2026-12-28T15:18:04+00:00"
+        },
+        {
+          "titre": "PaperCut NG et MF : des attaques assistées par IA exploitent plusieurs failles",
+          "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/papercut-ng-et-mf-des-attaques-assistees-par-ia-exploitent-plusieurs-failles",
+          "source": "Le Monde Informatique – Cybersécurité & Conformité",
+          "date": "2026-12-28T14:32:02+00:00"
+        },
+        {
+          "titre": "WhatsApp renforce son chiffrement avec une protection contre les futures attaques quantiques",
+          "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/whatsapp-renforce-son-chiffrement-avec-une-protection-contre-les-futures-attaques-quantiques",
+          "source": "Le Monde Informatique – Cybersécurité & Conformité",
+          "date": "2026-12-28T14:27:14+00:00"
+        },
+        {
+          "titre": "Cyberattaques de Noël : les accès aux SI et les prestataires en première ligne",
+          "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-de-noel-les-acces-aux-si-et-les-prestataires-en-premiere-ligne",
+          "source": "Le Monde Informatique – Cybersécurité & Conformité",
+          "date": "2026-12-28T14:12:00+00:00"
+        },
+        {
           "titre": "Semi-conducteurs : Donald Trump s'apprête à renforcer les restrictions américaines sur les exportations de puces vers la Chine",
           "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/semi-conducteurs-donald-trump-s-apprete-a-renforcer-les-restrictions-americaines-sur-les-exportations-de-puces-vers-la-chine",
           "source": "Le Monde Informatique – Cybersécurité & Conformité",
@@ -92,42 +128,6 @@ window.VEILLE_FLUX = {
           "lien": "https://www.it-connect.fr/airdrop-faille-zero-click-iphone-cve-2026-114015/",
           "source": "IT-Connect",
           "date": "2026-12-27T16:00:00+00:00"
-        },
-        {
-          "titre": "MongoDB (CVE-2026-155101) : cette faille critique permet de changer le mot de passe de l’administrateur",
-          "lien": "https://www.it-connect.fr/faille-mongodb-ops-manager-cve-2026-155101/",
-          "source": "IT-Connect",
-          "date": "2026-12-27T13:28:00+00:00"
-        },
-        {
-          "titre": "Faille SMB dans Windows (CVE-2026-126983) : pas encore de correctif, voici comment vous protéger",
-          "lien": "https://www.it-connect.fr/faille-smb-windows-cve-2026-126983/",
-          "source": "IT-Connect",
-          "date": "2026-12-27T12:00:00+00:00"
-        },
-        {
-          "titre": "Microsoft Patch Tuesday : retour sur 2026, une année exceptionnelle avec 6 498 failles corrigées",
-          "lien": "https://www.it-connect.fr/patch-tuesday-bilan-2026/",
-          "source": "IT-Connect",
-          "date": "2026-12-26T07:00:00+00:00"
-        },
-        {
-          "titre": "Cyberattaques en série à Noël, de la place Beauvau à Suez et TotalEnergies",
-          "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-en-serie-a-noel-de-la-place-beauvau-a-suez-et-totalenergies",
-          "source": "Le Monde Informatique – Cybersécurité & Conformité",
-          "date": "2026-12-25T15:27:38+00:00"
-        },
-        {
-          "titre": "Amendes.gouv.fr : un pirate revendique la fuite de 2,7 millions d'amendes et de données bancaires",
-          "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/amendes-gouv-fr-un-pirate-revendique-la-fuite-de-2-7-millions-d-amendes-et-de-donnees-bancaires",
-          "source": "Le Monde Informatique – Cybersécurité & Conformité",
-          "date": "2026-12-24T18:19:58+00:00"
-        },
-        {
-          "titre": "BNP Paribas Factor suspend son portail après la détection d'opérations inhabituelles",
-          "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/bnp-paribas-factor-suspend-son-portail-apres-la-detection-d-operations-inhabituelles",
-          "source": "Le Monde Informatique – Cybersécurité & Conformité",
-          "date": "2026-12-24T15:21:41+00:00"
         }
       ]
     }
