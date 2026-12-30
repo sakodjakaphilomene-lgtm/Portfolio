@@ -1,5 +1,5 @@
 window.VEILLE_FLUX = {
-  "mis_a_jour": "2026-12-29T21:15:33.834171+00:00",
+  "mis_a_jour": "2026-12-30T01:56:49.406403+00:00",
   "categories": {
     "ia": {
       "titre": "Intelligence artificielle et développement",
@@ -64,6 +64,18 @@ window.VEILLE_FLUX = {
       "titre": "Cybersécurité des applications web",
       "articles": [
         {
+          "titre": "PaperCut NG/MF : sept failles corrigées en urgence face à des attaques automatisées par IA",
+          "lien": "https://www.it-connect.fr/papercut-ng-mf-failles-cve-2026-160619-160620/",
+          "source": "IT-Connect",
+          "date": "2026-12-29T23:32:53+00:00"
+        },
+        {
+          "titre": "BunkerBuster : une faille du noyau Linux rend accessibles des services bloqués par le pare-feu",
+          "lien": "https://www.it-connect.fr/bunkerbuster-cve-2026-157642-faille-noyau-linux/",
+          "source": "IT-Connect",
+          "date": "2026-12-29T22:00:00+00:00"
+        },
+        {
           "titre": "GLPI : la CISA alerte sur deux failles exploitées, dont une corrigée en 2020",
           "lien": "https://www.it-connect.fr/glpi-failles-exploitees-cisa-cve-2026-52728/",
           "source": "IT-Connect",
@@ -110,18 +122,6 @@ window.VEILLE_FLUX = {
           "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/google-renforce-les-garde-fous-de-gemini-face-aux-risques-lies-a-la-cryptographie",
           "source": "Le Monde Informatique – Cybersécurité & Conformité",
           "date": "2026-12-29T09:14:34+00:00"
-        },
-        {
-          "titre": "Satya Nadella appelle à traiter les agents IA comme des risques internes",
-          "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/satya-nadella-appelle-a-traiter-les-agents-ia-comme-des-risques-internes",
-          "source": "Le Monde Informatique – Cybersécurité & Conformité",
-          "date": "2026-12-29T08:06:34+00:00"
-        },
-        {
-          "titre": "Vim : un simple fichier texte peut exécuter des commandes à votre insu (CVE-2026-160591)",
-          "lien": "https://www.it-connect.fr/vim-faille-cve-2026-160591-fichier-texte/",
-          "source": "IT-Connect",
-          "date": "2026-12-28T22:18:00+00:00"
         }
       ]
     }
