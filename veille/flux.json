@@ -1,9 +1,15 @@
 {
-  "mis_a_jour": "2026-12-30T09:26:11.695619+00:00",
+  "mis_a_jour": "2026-12-30T17:42:42.368117+00:00",
   "categories": {
     "ia": {
       "titre": "Intelligence artificielle et développement",
       "articles": [
+        {
+          "titre": "Alexandr Wang, patron de l'IA de Meta, s'excuse après ses propos sur les humains et l'emploi",
+          "lien": "https://www.lemondeinformatique.fr/donnees-ia/alexandr-wang-patron-de-l-ia-de-meta-s-excuse-apres-ses-propos-sur-les-humains-et-l-emploi",
+          "source": "Le Monde Informatique – Données & IA",
+          "date": "2026-12-30T13:00:00+00:00"
+        },
         {
           "titre": "Collecte de données dans Claude : Anthropic confirme une expérimentation sur iOS et Android",
           "lien": "https://www.lemondeinformatique.fr/donnees-ia/collecte-de-donnees-dans-claude-anthropic-confirme-une-experimentation-sur-ios-et-android",
@@ -39,18 +45,42 @@
           "lien": "https://www.lemondeinformatique.fr/donnees-ia/openai-va-reprendre-les-tests-de-son-modele-ia-dont-les-agents-avaient-planifie-un-mariage",
           "source": "Le Monde Informatique – Données & IA",
           "date": "2026-12-24T10:00:00+00:00"
-        },
-        {
-          "titre": "Identité numérique européenne : le portefeuille EUDI attendu en France courant 2027",
-          "lien": "https://www.lemondeinformatique.fr/donnees-ia/identite-numerique-europeenne-le-portefeuille-eudi-attendu-en-france-courant-2027",
-          "source": "Le Monde Informatique – Données & IA",
-          "date": "2026-12-23T09:34:43+00:00"
         }
       ]
     },
     "cyber": {
       "titre": "Cybersécurité des applications web",
       "articles": [
+        {
+          "titre": "Des milliers d'iPhone infectés : six mois de journaux réseau à examiner",
+          "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/des-milliers-d-iphone-infectes-six-mois-de-journaux-reseau-a-examiner",
+          "source": "Le Monde Informatique – Cybersécurité & Conformité",
+          "date": "2026-12-30T16:51:11+00:00"
+        },
+        {
+          "titre": "Microsoft Defender XDR surveille les échecs de remédiation automatisée",
+          "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-defender-xdr-surveille-les-echecs-de-remediation-automatisee",
+          "source": "Le Monde Informatique – Cybersécurité & Conformité",
+          "date": "2026-12-30T14:23:34+00:00"
+        },
+        {
+          "titre": "Cyberattaques : Canal+ et Monoprix rejoignent la liste des entreprises victimes de fuites de données",
+          "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-canal-et-monoprix-rejoignent-la-liste-des-entreprises-victimes-de-fuites-de-donnees",
+          "source": "Le Monde Informatique – Cybersécurité & Conformité",
+          "date": "2026-12-30T13:35:16+00:00"
+        },
+        {
+          "titre": "Cybersécurité : Sébastien Lecornu revoit les priorités informatiques de l'État",
+          "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurite-sebastien-lecornu-revoit-les-priorites-informatiques-de-l-etat",
+          "source": "Le Monde Informatique – Cybersécurité & Conformité",
+          "date": "2026-12-30T11:53:13+00:00"
+        },
+        {
+          "titre": "Cyberattaque : l’Assemblée nationale et le portail des législatives victimes d’un défaçage",
+          "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaque-l-assemblee-nationale-et-le-portail-des-legislatives-victimes-d-un-defacage",
+          "source": "Le Monde Informatique – Cybersécurité & Conformité",
+          "date": "2026-12-30T09:53:43+00:00"
+        },
         {
           "titre": "QEMU : cette faille permet de s’échapper d’une VM et menace Proxmox VE, KVM et les VPS (CVE-2026-137688)",
           "lien": "https://www.it-connect.fr/qemu-cve-2026-137688-proxmox-evasion-vm/",
@@ -80,36 +110,6 @@
           "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/google-confirme-le-vol-de-code-de-deux-modeles-gemini-4",
           "source": "Le Monde Informatique – Cybersécurité & Conformité",
           "date": "2026-12-29T16:07:58+00:00"
-        },
-        {
-          "titre": "Cyberattaques : Bercy et la Grande Loge de France victimes de vols de données",
-          "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-bercy-et-la-grande-loge-de-francevictimes-de-vols-de-donnees",
-          "source": "Le Monde Informatique – Cybersécurité & Conformité",
-          "date": "2026-12-29T14:56:49+00:00"
-        },
-        {
-          "titre": "Red Hat met Ansible Galaxy hors ligne après la compromission du registre",
-          "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/red-hat-met-ansible-galaxy-hors-ligne-apres-la-compromission-du-registre",
-          "source": "Le Monde Informatique – Cybersécurité & Conformité",
-          "date": "2026-12-29T14:45:00+00:00"
-        },
-        {
-          "titre": "Cybersécurité : comment les RSSI s'organisent face à l'accélération des attaques par IA",
-          "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurite-comment-les-rssi-s-organisent-face-a-l-acceleration-des-attaques-par-ia",
-          "source": "Le Monde Informatique – Cybersécurité & Conformité",
-          "date": "2026-12-29T14:00:00+00:00"
-        },
-        {
-          "titre": "Jeanne Heuré (Capgemini Invent) : « La remédiation devient l'axe majeur de la cybersécurité »",
-          "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/jeanne-heure-capgemini-invent-la-remediation-devient-l-axe-majeur-de-la-cybersecurite",
-          "source": "Le Monde Informatique – Cybersécurité & Conformité",
-          "date": "2026-12-29T12:10:15+00:00"
-        },
-        {
-          "titre": "Anthropic désactive un outil de surveillance caché dansClaude Desktop après sa découverte par des développeurs",
-          "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/anthropic-desactive-un-outil-de-surveillance-cache-dansclaude-desktop-apres-sa-decouverte-par-des-developpeurs",
-          "source": "Le Monde Informatique – Cybersécurité & Conformité",
-          "date": "2026-12-29T11:32:24+00:00"
         }
       ]
     }
