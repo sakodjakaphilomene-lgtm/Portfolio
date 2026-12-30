@@ -1,5 +1,5 @@
 window.VEILLE_FLUX = {
-  "mis_a_jour": "2026-12-30T01:56:49.406403+00:00",
+  "mis_a_jour": "2026-12-30T09:26:11.695619+00:00",
   "categories": {
     "ia": {
       "titre": "Intelligence artificielle et développement",
@@ -45,24 +45,18 @@ window.VEILLE_FLUX = {
           "lien": "https://www.lemondeinformatique.fr/donnees-ia/identite-numerique-europeenne-le-portefeuille-eudi-attendu-en-france-courant-2027",
           "source": "Le Monde Informatique – Données & IA",
           "date": "2026-12-23T09:34:43+00:00"
-        },
-        {
-          "titre": "Na-Young Choi (Microsoft France): « L'enjeu maintenant, c'est de faire rentrer l'IA dans les processus métiers »",
-          "lien": "https://www.lemondeinformatique.fr/donnees-ia/na-young-choi-l-enjeu-maintenant-c-est-de-faire-rentrer-l-ia-dans-les-processus-metiers",
-          "source": "Le Monde Informatique – Données & IA",
-          "date": "2026-12-23T08:00:00+00:00"
-        },
-        {
-          "titre": "Anthropic peine à contrôler ses propres agents IA, selon une évaluation indépendante",
-          "lien": "https://www.lemondeinformatique.fr/donnees-ia/anthropic-peine-a-controler-ses-propres-agents-ia-selon-une-evaluation-independante",
-          "source": "Le Monde Informatique – Données & IA",
-          "date": "2026-12-23T07:53:57+00:00"
         }
       ]
     },
     "cyber": {
       "titre": "Cybersécurité des applications web",
       "articles": [
+        {
+          "titre": "QEMU : cette faille permet de s’échapper d’une VM et menace Proxmox VE, KVM et les VPS (CVE-2026-137688)",
+          "lien": "https://www.it-connect.fr/qemu-cve-2026-137688-proxmox-evasion-vm/",
+          "source": "IT-Connect",
+          "date": "2026-12-30T05:00:00+00:00"
+        },
         {
           "titre": "PaperCut NG/MF : sept failles corrigées en urgence face à des attaques automatisées par IA",
           "lien": "https://www.it-connect.fr/papercut-ng-mf-failles-cve-2026-160619-160620/",
@@ -116,12 +110,6 @@ window.VEILLE_FLUX = {
           "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/anthropic-desactive-un-outil-de-surveillance-cache-dansclaude-desktop-apres-sa-decouverte-par-des-developpeurs",
           "source": "Le Monde Informatique – Cybersécurité & Conformité",
           "date": "2026-12-29T11:32:24+00:00"
-        },
-        {
-          "titre": "Google renforce les garde-fous de Gemini face aux risques liés à la cryptographie",
-          "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/google-renforce-les-garde-fous-de-gemini-face-aux-risques-lies-a-la-cryptographie",
-          "source": "Le Monde Informatique – Cybersécurité & Conformité",
-          "date": "2026-12-29T09:14:34+00:00"
         }
       ]
     }
