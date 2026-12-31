@@ -1,5 +1,5 @@
 window.VEILLE_FLUX = {
-  "mis_a_jour": "2026-12-30T23:41:14.677557+00:00",
+  "mis_a_jour": "2026-12-31T06:36:41.837244+00:00",
   "categories": {
     "ia": {
       "titre": "Intelligence artificielle et développement",
@@ -51,6 +51,12 @@ window.VEILLE_FLUX = {
     "cyber": {
       "titre": "Cybersécurité des applications web",
       "articles": [
+        {
+          "titre": "Faille du touchpad ASUS : non, il ne faut pas abandonner 239 modèles de PC portables",
+          "lien": "https://www.it-connect.fr/asus-faille-touchpad-cve-2026-137719/",
+          "source": "IT-Connect",
+          "date": "2026-12-31T06:00:00+00:00"
+        },
         {
           "titre": "VMware vCenter : une faille corrigée mi-décembre est désormais exploitée (CVE-2026-149566)",
           "lien": "https://www.it-connect.fr/vmware-vcenter-cve-2026-149566-faille-exploitee/",
@@ -104,12 +110,6 @@ window.VEILLE_FLUX = {
           "lien": "https://www.it-connect.fr/bunkerbuster-cve-2026-157642-faille-noyau-linux/",
           "source": "IT-Connect",
           "date": "2026-12-29T22:00:00+00:00"
-        },
-        {
-          "titre": "GLPI : la CISA alerte sur deux failles exploitées, dont une corrigée en 2020",
-          "lien": "https://www.it-connect.fr/glpi-failles-exploitees-cisa-cve-2026-52728/",
-          "source": "IT-Connect",
-          "date": "2026-12-29T20:48:00+00:00"
         }
       ]
     }
