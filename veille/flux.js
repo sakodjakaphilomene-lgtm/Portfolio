@@ -1,5 +1,5 @@
 window.VEILLE_FLUX = {
-  "mis_a_jour": "2026-12-31T15:22:07.282103+00:00",
+  "mis_a_jour": "2026-12-31T21:53:57.115268+00:00",
   "categories": {
     "ia": {
       "titre": "Intelligence artificielle et développement",
@@ -64,6 +64,18 @@ window.VEILLE_FLUX = {
       "titre": "Cybersécurité des applications web",
       "articles": [
         {
+          "titre": "GitHub Actions au ralenti ? GitHub corrigeait en urgence une faille de sécurité !",
+          "lien": "https://www.it-connect.fr/github-actions-faille-corrigee-perturbations/",
+          "source": "IT-Connect",
+          "date": "2026-12-31T19:35:54+00:00"
+        },
+        {
+          "titre": "TP-Link Omada : une faille critique permet d’exécuter du code à distance sur le contrôleur",
+          "lien": "https://www.it-connect.fr/tp-link-omada-controller-faille-cve-2026-126502/",
+          "source": "IT-Connect",
+          "date": "2026-12-31T15:24:39+00:00"
+        },
+        {
           "titre": "WhatsApp bloquera dès janvier 2027 l'accès à sa messagerie sur les iPhone vulnérables",
           "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/whatsapp-bloquera-des-janvier-2027-l-acces-a-sa-messagerie-sur-les-iphone-vulnerables",
           "source": "Le Monde Informatique – Cybersécurité & Conformité",
@@ -110,18 +122,6 @@ window.VEILLE_FLUX = {
           "lien": "https://www.it-connect.fr/asus-faille-touchpad-cve-2026-137719/",
           "source": "IT-Connect",
           "date": "2026-12-31T06:00:00+00:00"
-        },
-        {
-          "titre": "VMware vCenter : une faille corrigée mi-décembre est désormais exploitée (CVE-2026-149566)",
-          "lien": "https://www.it-connect.fr/vmware-vcenter-cve-2026-149566-faille-exploitee/",
-          "source": "IT-Connect",
-          "date": "2026-12-30T22:39:00+00:00"
-        },
-        {
-          "titre": "Des milliers d'iPhone infectés : six mois de journaux réseau à examiner",
-          "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/des-milliers-d-iphone-infectes-six-mois-de-journaux-reseau-a-examiner",
-          "source": "Le Monde Informatique – Cybersécurité & Conformité",
-          "date": "2026-12-30T16:51:11+00:00"
         }
       ]
     }
