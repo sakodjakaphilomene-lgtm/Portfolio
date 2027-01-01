@@ -1,5 +1,5 @@
 window.VEILLE_FLUX = {
-  "mis_a_jour": "2027-01-01T11:16:02.011505+00:00",
+  "mis_a_jour": "2027-01-01T18:55:38.653396+00:00",
   "categories": {
     "ia": {
       "titre": "Intelligence artificielle et développement",
@@ -64,6 +64,12 @@ window.VEILLE_FLUX = {
       "titre": "Cybersécurité des applications web",
       "articles": [
         {
+          "titre": "d0wnp0ur : ce kit de piratage cible les iPhone sous iOS 27 pour voler les cookies",
+          "lien": "https://www.it-connect.fr/d0wnp0ur-kit-exploitation-ios-27-iphone/",
+          "source": "IT-Connect",
+          "date": "2027-01-01T15:32:00+00:00"
+        },
+        {
           "titre": "GitHub Actions au ralenti ? GitHub corrigeait en urgence une faille de sécurité !",
           "lien": "https://www.it-connect.fr/github-actions-faille-corrigee-perturbations/",
           "source": "IT-Connect",
@@ -116,12 +122,6 @@ window.VEILLE_FLUX = {
           "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/apres-le-piratage-de-gemini-reuters-revele-des-tentatives-d-intrusion-chez-anthropic",
           "source": "Le Monde Informatique – Cybersécurité & Conformité",
           "date": "2026-12-31T07:45:00+00:00"
-        },
-        {
-          "titre": "Faille du touchpad ASUS : non, il ne faut pas abandonner 239 modèles de PC portables",
-          "lien": "https://www.it-connect.fr/asus-faille-touchpad-cve-2026-137719/",
-          "source": "IT-Connect",
-          "date": "2026-12-31T06:00:00+00:00"
         }
       ]
     }
