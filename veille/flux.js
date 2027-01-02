@@ -1,5 +1,5 @@
 window.VEILLE_FLUX = {
-  "mis_a_jour": "2027-01-02T00:46:22.397604+00:00",
+  "mis_a_jour": "2027-01-02T07:48:25.143114+00:00",
   "categories": {
     "ia": {
       "titre": "Intelligence artificielle et développement",
@@ -64,6 +64,12 @@ window.VEILLE_FLUX = {
       "titre": "Cybersécurité des applications web",
       "articles": [
         {
+          "titre": "Cyberattaque chez Foxit : des documents eSign téléchargés et des secrets Entra ID exposés",
+          "lien": "https://www.it-connect.fr/foxit-cyberattaque-esign-secrets-entra-id/",
+          "source": "IT-Connect",
+          "date": "2027-01-02T06:00:00+00:00"
+        },
+        {
           "titre": "Caisse d’Épargne, Banque Populaire : des IBAN de pros potentiellement exposés suite à une cyberattaque",
           "lien": "https://www.it-connect.fr/caisse-epargne-banque-populaire-ipaidthat-iban/",
           "source": "IT-Connect",
@@ -116,12 +122,6 @@ window.VEILLE_FLUX = {
           "lien": "https://www.it-connect.fr/unifi-os-faille-critique-cve-2026-162357/",
           "source": "IT-Connect",
           "date": "2026-12-31T09:00:00+00:00"
-        },
-        {
-          "titre": "Linux : une faille de glibc permet à un utilisateur local d'obtenir les privilèges root",
-          "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/linux-une-faille-de-glibc-permet-a-un-utilisateur-local-d-obtenir-les-privileges-root",
-          "source": "Le Monde Informatique – Cybersécurité & Conformité",
-          "date": "2026-12-31T08:07:28+00:00"
         }
       ]
     }
